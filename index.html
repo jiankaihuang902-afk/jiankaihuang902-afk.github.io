@@ -3,22 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="index">
 <title>愷哥 AI工具分享｜每天一個免費工具，幫你下班</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="愷哥 AI工具分享：影片裡的免費工具都在這裡，照片變清楚、手機傳電腦、勞保試算。每個都寫好三步怎麼用。">
-<meta name="theme-color" content="#4A4243">
+<meta name="theme-color" content="#141213">
 <link rel="canonical" href="https://jiankaihuang902-afk.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="愷哥 AI工具分享">
 <meta property="og:title" content="愷哥 AI工具分享｜每天一個免費工具，幫你下班">
 <meta property="og:description" content="好用的東西，沒道理只有我知道。">
-<meta property="og:image" content="https://jiankaihuang902-afk.github.io/assets/og.jpg?v=12292339">
+<meta property="og:image" content="https://jiankaihuang902-afk.github.io/assets/og.jpg?v=12300321">
 <meta property="og:url" content="https://jiankaihuang902-afk.github.io/">
-<link rel="icon" href="assets/icon.png?v=12292339">
-<link rel="preload" as="font" type="font/woff" href="assets/head.woff?v=12292339" crossorigin>
-<link rel="preload" as="image" href="assets/kai.webp?v=12292339">
+<link rel="icon" href="assets/icon.png?v=12300321">
+<link rel="preload" as="font" type="font/woff" href="assets/head.woff?v=12300321" crossorigin>
+<link rel="preload" as="image" href="assets/kai.webp?v=12300321">
+<script>(function(d){d.className='js';if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches))d.className+=' dark0'})(document.documentElement)</script>
 <style>
-@font-face{font-family:"KAI Head";src:url("assets/head.woff?v=12292339") format("woff");font-weight:900;font-display:swap}
+@font-face{font-family:"KAI Head";src:url("assets/head.woff?v=12300321") format("woff");font-weight:900;font-display:swap}
 :root{--mist:#E6DEDD;--studio:#B3AAA9;--deep:#4A4243;--ink:#141213;--cream:#F6E7CF;--on:#FF7A1A;--line:#06C755;--soft:#5A5051;
 --head:"KAI Head","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--body:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;--pad:20px;
 --panel:radial-gradient(120% 95% at 70% 12%,#A89D9C 0,#766B6A 46%,#4A4243 100%)}
@@ -62,169 +64,759 @@ footer{padding:34px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:15p
 footer p+p{margin-top:10px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media (min-width:900px){:root{--pad:40px}}
-.hero{position:relative;height:100vh;height:100svh;min-height:560px;max-height:880px;overflow:hidden;container-type:size;color:#fff;background:radial-gradient(130% 62% at 62% 30%,#D3CAC9 0,#A39998 42%,#5E5354 82%,#4A4243 100%)}
-.kai{position:absolute;left:14px;right:14px;width:calc(100% - 28px);top:62px;height:31vh;height:31cqh;overflow:visible;filter:drop-shadow(0 3px 5px rgba(20,18,19,.3))}
-.him{position:absolute;left:62%;top:calc(62px + 5vh);top:calc(62px + 5cqh);height:76vh;height:76cqh;width:auto;max-width:none;transform:translateX(-46%);filter:drop-shadow(-12px 10px 22px rgba(20,18,19,.4))}
-.hero::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(180deg,rgba(74,66,67,0) 0,rgba(74,66,67,.82) 46%,#4A4243 78%)}
-.top{position:absolute;z-index:2;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;color:var(--ink)}
-.top b{font-size:18px}
-.say{position:absolute;z-index:2;left:20px;right:20px;bottom:22px}
-.say h1{margin-top:6px;font-size:min(10.6vw,46px)}
-.say h1::after{height:6px;margin-top:10px}
-.say .ln{margin-top:18px}
-.say .sub{margin-top:12px;font-size:16px;line-height:1.4}
-@keyframes flip{from{transform:translateX(-34px)}}
-@keyframes warm{from{background-color:#8B807F}}
-@keyframes lit{from{filter:drop-shadow(0 3px 5px rgba(20,18,19,.3)) brightness(.66) saturate(.2)}}
-.say .tr{animation:warm .25s .55s both}
-.say .tr .kn{animation:flip .25s .5s both cubic-bezier(.3,.9,.4,1)}
-.kai{animation:lit .5s .7s both}
+:root{--bevel:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -2px 3px rgba(20,18,19,.28)}
+a,button,summary,[role=slider],[role=button]{-webkit-tap-highlight-color:transparent}
 
-.tools{padding:44px 0 10px}
-h2{font-size:min(9.6vw,52px);line-height:1.18}
+.hero{--h:min(12.4vw,56px);--top:calc(56px + var(--h)*2.3 + 14px);--bot:252px;--s:min(25vw,12.6svh,108px);position:relative;display:flex;flex-direction:column;height:100vh;height:100svh;min-height:580px;max-height:960px;overflow:hidden;isolation:isolate;color:#fff;background:#4A4243}
+.stage{position:absolute;inset:0;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.js .stage{cursor:grab}
+.bg{position:absolute;inset:0;background:radial-gradient(130% 62% at 62% 34%,#D3CAC9 0,#A39998 42%,#5E5354 82%,#4A4243 100%)}
+.hall{position:absolute;z-index:0;left:50%;top:calc(var(--top) - 6svh);width:120vw;max-width:900px;height:52svh;margin-left:max(-60vw,-450px);pointer-events:none;background:radial-gradient(closest-side,rgba(255,244,222,.95),rgba(255,190,120,.5) 46%,rgba(255,150,70,0))}
+.doors{position:absolute;z-index:1;left:14px;width:calc(100% - 28px);top:calc(var(--top) - 12px);height:31vh;height:31svh;perspective:900px;pointer-events:none}
+.door{position:absolute;top:0;height:100%;overflow:visible;will-change:transform;filter:drop-shadow(0 4px 6px rgba(20,18,19,.35))}
+.d1{left:0;width:39.0625%;transform-origin:0 50%}
+.d2{left:39.0625%;width:23.4375%;transform-origin:0 50%}
+.d3{left:62.5%;width:25.3%;transform-origin:100% 50%}
+.d4{left:87.89%;width:12.11%;transform-origin:100% 50%}
+.him{position:absolute;z-index:3;pointer-events:none;left:62%;top:calc(var(--top) + 14px);height:calc(100% - var(--top) - 14px);width:auto;max-width:none;transform:translateX(-46%);filter:drop-shadow(-12px 10px 22px rgba(20,18,19,.45))}
+.things{position:absolute;left:0;right:0;top:var(--top);bottom:var(--bot);pointer-events:none}
+.it{position:absolute;z-index:4;width:var(--s);height:var(--s);margin:calc(var(--s)/-2) 0 0 calc(var(--s)/-2);pointer-events:auto;touch-action:none;will-change:transform,opacity;-webkit-user-drag:none}
+.it.back{z-index:2}
+.js .it{cursor:grab}
+.it>span{display:block;width:100%;height:100%;transition:transform .3s cubic-bezier(.3,2,.45,1)}
+.it svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 10px 8px rgba(14,10,12,.45))}
+.it small{position:absolute;left:50%;top:calc(100% - 4px);transform:translateX(-50%);padding:1px 9px 3px;border-radius:99px;background:rgba(20,18,19,.82);color:#fff;font:900 12px/1.5 var(--head);white-space:nowrap;box-shadow:0 2px 4px rgba(0,0,0,.35)}
+.it.press>span{transform:scale(1.14)}
+.it-photo{left:17%;top:13%}
+.it-send{left:13.5%;top:47%}
+.it-size{left:88%;top:12%}
+.it-labor{left:19%;top:79%}
+.it-time{left:80%;top:77%}
+.night,.wave{position:absolute;pointer-events:none}
+.night{z-index:5;inset:0;background:#0d0b0e;opacity:0;will-change:opacity}
+.dark0 .night{opacity:.83}
+.wave{z-index:5;left:0;top:0;width:600px;height:600px;margin:-300px 0 0 -300px;border-radius:50%;opacity:0;will-change:transform,opacity;background:radial-gradient(closest-side,rgba(255,214,170,.05) 40%,rgba(255,176,102,.42) 72%,rgba(255,122,26,.18) 88%,rgba(255,122,26,0))}
+.fade{position:absolute;z-index:3;left:0;right:0;bottom:0;height:300px;pointer-events:none;background:linear-gradient(rgba(74,66,67,0),rgba(52,46,47,.86) 46%,#3b3435 74%)}
+.bar{position:relative;z-index:7;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;pointer-events:none}
+.bar b{font-size:18px}
+.bar .mini{pointer-events:auto;color:#fff}
+h1{position:relative;z-index:7;display:grid;padding:4px 20px 0;font-size:var(--h);line-height:1.16;pointer-events:none;text-shadow:0 3px 20px rgba(13,11,14,.6)}
+h1>span{grid-area:1/1}
+.js h1>span{animation:say .18s ease-out}
+@keyframes say{from{opacity:.55;transform:translateY(8px)}}
+h1 i{display:block}
+h1 i+i{color:var(--cream)}
+h1 .off,.hero:not(.lit) h1 .on,.dark0 h1 .on{visibility:hidden;animation:none!important}
+.hero:not(.lit) h1 .off,.dark0 h1 .off{visibility:visible;animation:say .18s ease-out!important}
+.sp{flex:1;pointer-events:none}
+
+.ctl{position:relative;z-index:7;padding:0 20px}
+html:not(.js) .ctl{display:none}
+.big{--kn:78px;position:relative;display:block;width:100%;height:94px;padding:0;border:0;border-radius:99px;cursor:grab;touch-action:pan-y;-webkit-user-select:none;user-select:none;color:#fff;
+ background:linear-gradient(180deg,#b9adac 0,#776c6c 14%,#4d4445 52%,#2c2728 88%,#6a5f60 100%);box-shadow:0 14px 24px rgba(10,8,9,.55),0 3px 5px rgba(10,8,9,.5),inset 0 1px 1px rgba(255,255,255,.65)}
+.big:focus-visible{border-radius:99px;outline:3px solid #fff;outline-offset:4px}
+.well{position:absolute;inset:8px;overflow:hidden;border-radius:99px;background:linear-gradient(#141112,#2a2526 60%,#3a3334);box-shadow:inset 0 6px 12px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.28)}
+.clip{position:absolute;inset:0;overflow:hidden;border-radius:99px}
+.fill{position:absolute;inset:0;border-radius:99px;will-change:transform;background:linear-gradient(#ffa95c 0,#ff7a1a 46%,#e0600a 100%);box-shadow:inset 0 5px 9px rgba(120,42,0,.45),inset 0 -2px 0 rgba(255,214,170,.55)}
+.dark0 .fill{transform:translateX(calc(-100% + var(--kn)))}
+.well::after{content:"";position:absolute;left:22px;right:22px;top:5px;height:30%;border-radius:99px;background:linear-gradient(rgba(255,255,255,.3),rgba(255,255,255,0))}
+.lab{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-family:var(--head);font-weight:900;font-size:23px;letter-spacing:.14em}
+.lab.l{left:34px;color:var(--ink)}
+.lab.r{right:34px;color:#cfc4c3;opacity:0}
+.dark0 .lab.r{opacity:1}.dark0 .lab.l{opacity:0}
+.knob{position:absolute;top:8px;left:8px;width:var(--kn);height:var(--kn);will-change:transform;transform:translateX(calc(var(--travel,0px)))}
+html:not(.dark0) .knob:not([style]){left:auto;right:8px;transform:none}
+.cap3d{position:absolute;inset:0;border-radius:50%;background:linear-gradient(160deg,#fff 0,#e9e3e2 38%,#a99e9d 72%,#d8d0cf 100%);box-shadow:0 10px 14px rgba(0,0,0,.5),0 3px 4px rgba(0,0,0,.4),inset 0 -3px 4px rgba(60,48,50,.35),inset 0 2px 1px #fff;transition:transform .34s cubic-bezier(.3,2,.45,1)}
+.cap3d::before{content:"";position:absolute;inset:9px;border-radius:50%;background:radial-gradient(circle at 50% 74%,#fff 0,#f1ecea 40%,#cbc1c0 100%);box-shadow:inset 0 4px 7px rgba(60,48,50,.35),0 1px 0 #fff}
+.cap3d::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:18px;margin:-9px;border-radius:50%;background:radial-gradient(circle at 38% 32%,#8b7f7f,#4a4243);box-shadow:0 0 0 3px rgba(255,255,255,.7)}
+.big.lit .cap3d::after{background:radial-gradient(circle at 38% 32%,#ffc48d,#ff7a1a 60%,#d65a05);box-shadow:0 0 0 3px #fff,0 0 14px 3px rgba(255,122,26,.75)}
+.knob svg{position:absolute;z-index:1;left:58%;top:58%;width:40px;height:50px;overflow:visible;filter:drop-shadow(0 4px 4px rgba(0,0,0,.45))}
+.big.press .cap3d{transform:scale(.92)}
+.cap{height:58px;padding-top:10px;font-size:15px;line-height:1.5;text-align:center;color:#e9e1e0}
+.cap b{color:var(--on)}
+.go{position:relative;z-index:7;padding:4px 20px calc(16px + env(safe-area-inset-bottom,0px))}
+.lbtn{display:flex;align-items:center;justify-content:center;gap:14px;min-height:66px;padding:8px 22px;border-radius:99px;background:linear-gradient(#1fd672,#06C755 55%,#05b44c);color:var(--ink);font-family:var(--head);font-weight:900;line-height:1.22;box-shadow:var(--bevel),0 8px 18px rgba(10,8,9,.35)}
+.lbtn svg{flex:none;width:38px;height:38px}
+.lbtn b{display:block;font-size:22px}
+.lbtn small{display:block;font-family:var(--body);font-weight:700;font-size:14px}
+.sw,.lbtn,.mini,.chips button,summary,.row,.key{transition:transform .14s cubic-bezier(.3,1.7,.5,1),filter .14s}
+.lbtn:active,.sw:active,.row:active{transform:translateY(2px) scale(.975);filter:brightness(.93)}
+.mini:active,summary:active,.chips button:active{transform:scale(.95)}
+.tool.ping .play{animation:ping .6s cubic-bezier(.3,1.8,.4,1) 1}
+@keyframes ping{35%{transform:scale(1.04)}}
+@media (max-height:700px){.hero{--h:min(10.6vw,40px);--bot:214px;--s:min(20vw,12svh)}.big{--kn:64px;height:80px}.cap3d::before{inset:7px}.cap{height:48px;padding-top:6px;font-size:13px;line-height:1.45}.go{padding-bottom:12px}.lbtn{min-height:58px}.fade{height:260px}.it small{font-size:11px;padding:0 7px 2px}}
+
+.night-sec{position:relative;padding:46px 0 52px;color:#fff;background:linear-gradient(#141213,#1b1719 70%,#141213)}
+.night-sec h2{font-size:min(9.6vw,56px);line-height:1.18}
+.night-sec h2 i{display:block}.night-sec h2 i+i{color:var(--on)}
+.night-sec .sub{margin-top:8px;font-size:15px;color:#cfc4c3}
+.nbox{margin:18px calc(8px - var(--pad)) 0}
+.nc{position:relative;overflow:hidden;padding:14px 12px 46px;border-radius:26px;background:#171b30;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;box-shadow:0 22px 40px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.3)}
+.js .nc{cursor:ew-resize}
+.sky{position:absolute;left:0;right:0;top:0;height:240px;pointer-events:none}
+.sk{position:absolute;inset:0;opacity:0}
+.dusk{background:linear-gradient(#5b3a6e,#d9694a 45%,rgba(217,105,74,0))}
+.dawn{background:linear-gradient(#5d9fd0,#ffd9a0 48%,rgba(255,217,160,0));opacity:1}
+.stars{position:absolute;left:0;top:0;width:100%;height:120px;fill:#fff;opacity:0}
+.moon,.sun{position:absolute;left:0;top:0;width:34px;height:34px;margin:-17px;border-radius:50%;will-change:transform,opacity;opacity:0}
+.moon{background:radial-gradient(circle at 34% 34%,#fffdf2,#e9e2c4 60%,#bdb59a);box-shadow:0 0 22px 6px rgba(255,246,205,.32)}
+.sun{background:radial-gradient(circle at 40% 36%,#fff6d0,#ffb347 62%,#ff7a1a);box-shadow:0 0 26px 10px rgba(255,160,70,.45)}
+.nt1{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;min-height:80px;text-shadow:0 2px 8px rgba(0,0,0,.55)}
+.clk{display:block;font:900 46px/1.05 var(--head);font-variant-numeric:tabular-nums}
+.nt1 span{font:900 15px/1.5 var(--head)}
+.chg{margin-right:48px;text-align:right;line-height:1.2;padding:4px 10px 6px;border-radius:14px;background:rgba(20,18,19,.55)}
+.chg small{display:block;font-size:12px;color:#e9e1e0}
+.chg b{display:block;font:900 26px/1.2 var(--head);font-variant-numeric:tabular-nums}
+.chg.up b{color:#ff7d72}.chg.dn b{color:#4ce094}
+.chg.off{visibility:hidden}
+.kc{position:relative;z-index:1;display:block;width:100%;height:auto;margin-top:6px;overflow:visible}
+.kc .slot{fill:rgba(255,255,255,.35)}
+.kc .slp rect{fill:rgba(8,7,16,.38);stroke:rgba(255,255,255,.14)}
+.kc .slp text{fill:#cfc4c3;font:700 11px var(--body)}
+.kc .glow{fill:#ffe9c4;opacity:0}
+.kc.ring .glow{animation:ring .9s ease-out 1}
+@keyframes ring{25%{opacity:.3}100%{opacity:0}}
+.kc .open path{stroke:#aca1a1;stroke-width:1.4}
+.kc .open text{fill:#cfc4c3;font:900 12px var(--head)}
+.kc .open.on path{stroke:#ffb066;stroke-width:2.4}.kc .open.on text{fill:#ffb066}
+.kc .ref{stroke:#f6e7cf;stroke-width:1.4;stroke-dasharray:5 5;opacity:.7;transition:opacity .2s}
+.kc .cd{will-change:transform,opacity}
+.nc .room{position:relative;z-index:1;display:flex;align-items:center;gap:10px;margin-top:10px}
+.room svg{flex:none;width:62%;max-width:280px;height:auto;border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.2)}
+.room .lamp,.room .bump{opacity:0;transition:opacity .25s}
+.room .pane{fill:#8fc4e8}
+.room.lit .lamp{opacity:1}
+.room.lit .shade{fill:#ffd27a}
+.room.lit.eve .pane{fill:#10152c}
+.room.sleep .pane{fill:#10152c}
+.room.sleep .bump{opacity:1}
+.room.sleep .flat{opacity:0}
+.z{position:absolute;left:19%;top:6px;font:900 20px/1 var(--head);color:#cfd6ff;opacity:0;transform:translate(-6px,8px);transition:opacity .25s,transform .4s}
+.z i{font-size:.75em;position:relative;top:-7px}.z i+i{font-size:.6em;top:-13px}
+.room.sleep .z{opacity:1;transform:none}
+.room em{font:normal 900 16px/1.45 var(--head)}
+.ai{position:relative;z-index:1;margin-top:10px;padding:10px 10px 11px;border-radius:16px;background:rgba(255,122,26,.13);box-shadow:inset 0 0 0 1px rgba(255,122,26,.55)}
+.ai p{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;padding-right:44px;line-height:1.3}
+.ai .tag{position:absolute;right:8px;top:8px;padding:1px 8px 2px;border-radius:99px;background:rgba(20,18,19,.72);font-size:12px;line-height:1.5}
+.ai b{font:900 18px/1.3 var(--head);color:var(--on);white-space:nowrap}
+.ai small{font-size:12px;color:#e9e1e0;white-space:nowrap}
+.cells{display:grid;grid-template-columns:repeat(13,1fr);gap:3px;margin-top:8px}
+.cells i{height:20px;border-radius:5px;background:rgba(255,255,255,.14);transform:scaleY(.55);transition:transform .22s cubic-bezier(.3,2.2,.45,1),background-color .15s}
+.cells i.on{background:linear-gradient(#ffb066,#ff7a1a);transform:none}
+.tl_{position:relative;z-index:1;margin:22px 4px 0}
+.nc .trk{position:relative;left:auto;right:auto;bottom:auto;height:22px}
+.nc .trk .kb{width:44px;height:44px;margin:-22px}
+.nc .trk .kb::after{inset:13px}
+.nc .trk .kb,.nc .trk .fill{left:calc(15px + var(--v,1)*(100% - 30px))}
+.nc .trk .fill{position:absolute;left:0;top:0;height:100%;border-radius:99px}
+.tl_ p{position:relative;height:18px;margin:14px 15px 0;font-size:12px;color:#cfc4c3}
+.tl_ p span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap}
+.nc .hint{bottom:8px;font-size:13px;background:var(--on);color:var(--ink);font-weight:700}
+html:not(.js) .nc .hint,html:not(.js) .nights,html:not(.js) .other,html:not(.js) .nc .trk{display:none}
+.nc .oh{top:14px;bottom:auto;left:12px;right:58px;padding:8px 6px 10px}
+.nc .oh b{font-size:28px}.nc .oh small{font:900 24px/1.3 var(--head)}
+.nc.aha .nt1,.nc.aha [data-opent]{visibility:hidden}
+.nights{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.nights button b{display:block;font-size:17px;margin-top:2px}
+.nights button{min-height:56px;border:0;border-radius:14px;background:rgba(255,255,255,.12);color:#fff;font:900 15px/1.2 var(--head);cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.nights button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.other{display:block;width:100%;min-height:52px;margin-top:10px;border:2px solid var(--on);border-radius:99px;background:transparent;color:#fff;font:900 16px/1.3 var(--head);cursor:pointer}
+.other[hidden]{display:none}
+.other:active{transform:scale(.97)}
+.nsrc{margin-top:12px;font-size:12px;line-height:1.7;color:#aca1a1}
+.pitch{margin-top:30px;font:900 min(6.4vw,30px)/1.5 var(--head)}
+.pitch+.lbtn{margin-top:18px;min-height:78px}
+.pitch+.lbtn b{font-size:24px}
+.fine{margin-top:12px;font-size:14px;line-height:1.7;color:#cfc4c3}
+.stick{display:none}
+.js .stick{display:block;position:fixed;z-index:20;left:0;right:0;bottom:0;padding:6px 12px calc(6px + env(safe-area-inset-bottom,0px));background:#141213;box-shadow:0 -4px 14px rgba(0,0,0,.35);transform:translateY(110%);visibility:hidden;transition:transform .22s,visibility .22s}
+.js .stick.show{transform:none;visibility:visible}
+.stick .lbtn{min-height:48px;gap:10px;padding:4px 14px;box-shadow:none}
+.stick .lbtn svg{width:28px;height:28px}.stick .lbtn b{font-size:17px}
+@media (min-width:900px){
+.js .stick,.stick{display:none}
+.night-sec{padding:84px 0 90px}
+.night-sec .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto 1fr;gap:0 64px;align-items:start}
+.nhead{grid-column:1}.nbox{grid-column:2;grid-row:1/span 3;margin:0}.npitch{grid-column:1}
+.night-sec h2{font-size:min(4.6vw,58px)}
+.pitch{margin-top:44px;font-size:28px}
+.nc{padding:22px 24px 48px}
+.clk{font-size:60px}.chg b{font-size:34px}
+}
+
+.gift{padding:52px 0 54px;color:#fff;background:radial-gradient(90% 60% at 82% 8%,#857A79 0,#5A5051 52%,#4A4243 100%)}
+.gift h2,.h2{font-size:min(9.2vw,52px);line-height:1.2}
+.gift h2 i{display:block}
+.keys{margin-top:24px}
+.keys li{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center;padding:13px 0;border-top:2px solid rgba(255,255,255,.18);line-height:1.5}
+.key{display:grid;place-items:center;height:60px;border-radius:16px;font-family:var(--head);font-weight:900;font-size:26px;color:var(--ink);background:linear-gradient(#ffa558,#ff7a1a 45%,#ea690c);box-shadow:var(--bevel),0 6px 0 #9c4708,0 12px 18px rgba(10,8,9,.45)}
+.js .keys:not(.in) .key{filter:grayscale(1) brightness(.62);transform:translateY(5px);box-shadow:var(--bevel),0 1px 0 #555,0 3px 6px rgba(10,8,9,.45)}
+.keys li:nth-child(2) .key{transition-delay:.14s}.keys li:nth-child(3) .key{transition-delay:.28s}.keys li:nth-child(4) .key{transition-delay:.42s}
+.keys b{display:block;font-size:19px}
+.keys small{font-size:15px;color:#ded5d4}
+.keys li.k2{grid-template-columns:1fr;gap:12px;padding:0 0 18px;border-top:0}
+.k2 .key{height:118px;font-size:76px;border-radius:24px;box-shadow:var(--bevel),0 9px 0 #9c4708,0 0 0 4px rgba(255,255,255,.85),0 0 34px 6px rgba(255,122,26,.55)}
+.keys .k2 b{font-size:26px;margin-top:8px}.keys .k2 small{font-size:16px}
+.who{margin-top:12px;font-size:14px;color:#ded5d4}
+.how{margin-top:26px}
+.steps{counter-reset:n;margin-bottom:22px}
+.steps li{counter-increment:n;position:relative;display:flex;align-items:center;min-height:46px;padding-left:50px;font:900 19px/1.35 var(--head)}
+.steps li::before{content:counter(n);position:absolute;z-index:1;left:0;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:linear-gradient(#fff,#d9d1d0);color:var(--ink);box-shadow:0 3px 6px rgba(10,8,9,.4)}
+.steps li+li::after{content:"";position:absolute;left:16px;top:-23px;height:46px;width:2px;background:rgba(255,255,255,.3)}
+.id{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin-top:14px;font-size:16px}
+.id b{font-size:19px;-webkit-user-select:all;user-select:all}
+
+.tools{padding:52px 0 6px}
+h2 i{display:inline-block}
 .ask{margin-top:18px}
 .ask label{display:block;font-family:var(--head);font-weight:900;font-size:18px}
-.ask input{width:100%;height:60px;margin-top:8px;padding:0 20px;border:3px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);font:600 18px/1 var(--body);-webkit-appearance:none;appearance:none}
+.ask input{width:100%;height:60px;margin-top:8px;padding:0 20px;border:3px solid var(--ink);border-radius:99px;background:#fff;color:var(--ink);font:600 18px/1 var(--body);-webkit-appearance:none;appearance:none}
 .ask input::placeholder{color:#756A6A;opacity:1}
 .cnt{margin-top:10px;font-size:15px;color:var(--soft)}
-.grid{display:grid;gap:52px;margin-top:26px}
-.tool{display:flex;flex-direction:column}
-.cv{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:284px;margin-inline:calc(var(--pad)*-1);padding:18px var(--pad) 22px;overflow:hidden;background:var(--panel);container-type:inline-size}
-.big{font-family:var(--head);font-weight:900;color:var(--cream);line-height:1;white-space:nowrap;letter-spacing:-.02em;font-size:var(--b);filter:drop-shadow(0 2px 3px rgba(20,18,19,.28))}
-.cv .ttl{margin-top:5px;font-size:36px;width:fit-content}
-.nm{margin-top:18px;font-family:var(--head);font-weight:900;font-size:23px;line-height:1.3}
-.one{margin-top:4px;font-size:18px;line-height:1.55}
-.st{margin-top:14px;counter-reset:s}
-.st li{position:relative;padding:9px 0 9px 42px;line-height:1.5;counter-increment:s;border-top:2px solid rgba(20,18,19,.14)}
-.st li::before{content:counter(s);position:absolute;left:4px;top:4px;font:900 24px/1.4 var(--head)}
-.nt{margin-top:8px;font-size:15px;line-height:1.65;color:var(--soft)}
-.go{margin-top:auto;padding-top:18px}
-.go .mini{margin-top:10px}
-.next .go{margin-top:0}
-.none{margin-top:26px;padding:26px 0 6px;max-width:560px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 14px;margin-top:24px}
+.tool{display:flex;flex-direction:column;min-width:0}
+.tool.new{grid-column:1/-1;margin-inline:calc(var(--pad)*-1)}
+.new .txt{padding:0 var(--pad)}
+.play{position:relative;container-type:inline-size}
+.toy{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:18px;background:var(--panel);color:#fff;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;box-shadow:0 10px 18px rgba(20,18,19,.22),inset 0 1px 0 rgba(255,255,255,.4)}
+.js .toy{cursor:ew-resize}
+.new .toy{aspect-ratio:1;border-radius:0}
+.demo{position:absolute;z-index:3;right:8px;top:8px;padding:1px 8px 2px;border-radius:99px;background:rgba(20,18,19,.72);color:#fff;font-size:12px;line-height:1.5;pointer-events:none}
+.art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hint{position:absolute;z-index:2;left:50%;bottom:8px;transform:translateX(-50%);padding:3px 11px 4px;border-radius:99px;background:rgba(20,18,19,.66);font-size:12px;line-height:1.4;white-space:nowrap;pointer-events:none;transition:opacity .2s}
+.toy.used .hint{opacity:0}
+html:not(.js) .cut,html:not(.js) .t-photo .chip.r{display:none}
+html:not(.js) .t-send .pic{display:none}
+html:not(.js) .t-send .got{opacity:1;transform:none}
+html:not(.js) .hint,html:not(.js) .trk,html:not(.js) .chips{display:none}
+.num{position:absolute;left:8cqw;top:6cqw;font-size:17cqw;line-height:1;color:var(--cream);filter:drop-shadow(0 2px 4px rgba(20,18,19,.55));pointer-events:none;font-variant-numeric:tabular-nums}
+.stamp{position:absolute;z-index:2;font-size:15cqw;line-height:1;color:var(--cream);filter:drop-shadow(0 2px 4px rgba(20,18,19,.7));pointer-events:none}
+.chip{position:absolute;z-index:2;padding:1px 8px 3px;border-radius:99px;background:rgba(255,255,255,.92);color:var(--ink);font:900 max(12px,4cqw)/1.5 var(--head);white-space:nowrap;pointer-events:none}
+.mk,.kb{position:absolute;width:30px;height:30px;margin:-15px;border-radius:50%;background:linear-gradient(160deg,#fff,#e5dedd 45%,#aea3a2 80%,#ddd6d5);box-shadow:0 4px 8px rgba(0,0,0,.5),inset 0 2px 1px #fff;transition:transform .24s cubic-bezier(.3,2,.45,1)}
+.mk::after,.kb::after{content:"";position:absolute;inset:9px;border-radius:50%;background:#ff7a1a;box-shadow:inset 0 1px 2px rgba(120,42,0,.6)}
+.press .mk,.press .kb{transform:scale(1.18)}
+.trk{position:absolute;z-index:2;left:8cqw;right:8cqw;bottom:36px;height:16px;border-radius:99px;background:#1d191a;box-shadow:inset 0 2px 4px rgba(0,0,0,.7),0 1px 0 rgba(255,255,255,.35)}
+.trk .fill{width:calc(15px + var(--v,1)*(100% - 30px));background:linear-gradient(#ffa95c,#ff7a1a 55%,#e0600a)}
+.trk .kb{left:calc(15px + var(--v,1)*(100% - 30px));top:50%}
+
+.t-photo .soft{filter:blur(2.6cqw)}
+.rv,.rv .in,.cut{position:absolute;inset:0;pointer-events:none;will-change:transform}
+.rv{overflow:hidden}
+.cut{z-index:2}
+.cut .cl{position:absolute;top:0;bottom:0;left:-1.5px;width:3px;background:#fff;box-shadow:0 0 8px rgba(0,0,0,.45)}
+.cut .mk{left:50%;top:70%;width:36px;height:36px;margin:-18px}
+.cut .mk::after{inset:11px}
+.t-photo .chip{top:8px}
+.t-photo .chip.l{left:8px}.t-photo .chip.r{left:auto;right:8px;top:auto;bottom:40px}
+.t-photo.aha .chip.r{opacity:0}
+.lens{position:absolute;z-index:3;left:50%;top:8%;width:62%;aspect-ratio:1;margin-left:-31%;overflow:hidden;border-radius:50%;border:3px solid #fff;box-shadow:0 8px 18px rgba(0,0,0,.55);opacity:0;transform:scale(.2);pointer-events:none;transition:opacity .2s,transform .45s cubic-bezier(.3,1.9,.45,1)}
+.aha .lens{opacity:1;transform:none}
+.t-photo.aha .cut{opacity:0}
+
+.flash{position:absolute;z-index:3;inset:0;background:#fff6e6;opacity:0;pointer-events:none}
+.oh{position:absolute;z-index:4;left:4%;right:4%;bottom:66px;padding:5px 4px 7px;border-radius:14px;background:var(--on);color:var(--ink);text-align:center;font-family:var(--head);font-weight:900;box-shadow:0 8px 16px rgba(0,0,0,.45),inset 0 2px 0 rgba(255,255,255,.45);opacity:0;transform:scale(.3) rotate(-8deg);visibility:hidden;pointer-events:none}
+.oh b{display:block;font-size:max(16px,11cqw);line-height:1.2}
+.oh small{display:block;font-family:var(--body);font-weight:700;font-size:max(11px,4.6cqw);line-height:1.35}
+.aha .oh{opacity:1;visibility:visible;transform:rotate(-3deg);transition:transform .45s cubic-bezier(.3,2.2,.45,1),opacity .12s}
+.aha .flash{animation:flash .5s ease-out 1}
+.aha{animation:bump .5s cubic-bezier(.3,1.8,.4,1) 1}
+.aha .hint{opacity:0}
+@keyframes flash{0%{opacity:.85}100%{opacity:0}}
+@keyframes bump{35%{transform:scale(1.045)}}
+
+.t-time .num{font-size:19cqw}
+.t-time .art .up,.t-time .art .in{transform-box:fill-box;transform-origin:50% 100%}
+.t-time .num{transition:opacity .15s}
+.t-time.aha .num{opacity:0}
+.t-time .oh{bottom:auto;top:5%;right:24%}
+.t-time .oh b{font-size:max(15px,9.4cqw)}
+.pip{position:absolute;z-index:3;left:5%;bottom:58px;width:32%;margin:0;border:3px solid #fff;border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 8px 16px rgba(0,0,0,.5);opacity:0;transform:translateX(-30px) rotate(-14deg) scale(.5);pointer-events:none;transition:opacity .2s,transform .45s cubic-bezier(.3,1.9,.45,1)}
+.pip svg{display:block;width:100%;aspect-ratio:10/9}
+.pip figcaption{color:var(--ink);text-align:center;font:900 max(12px,6cqw)/1.4 var(--head)}
+.aha .pip{opacity:1;transform:rotate(-6deg)}
+
+.t-labor{display:flex;flex-direction:column;align-items:flex-start;padding:6cqw 7cqw 56px}
+.t-labor .age{font:900 max(13px,6.2cqw)/1.3 var(--head)}
+.t-labor .age b{font-size:1.45em;color:var(--on)}
+.sum{display:flex;align-items:baseline;gap:1.5cqw;margin-top:2cqw}
+.sum small{font-size:max(10px,4.4cqw);color:#e9e1e0;white-space:nowrap}
+.t-labor .num{position:static;font-size:19cqw}
+.piles{align-self:stretch;margin-top:4cqw}
+.pile{display:flex;align-items:center;gap:2cqw;margin-top:2cqw}
+.pile em{flex:none;width:21cqw;font:normal 700 max(11px,4.6cqw)/1 var(--body);color:#e9e1e0;white-space:nowrap}
+.pile span{flex:1;display:flex}
+.pile i{flex:none;width:7.6cqw;height:7.6cqw;margin-right:-2.4cqw;border-radius:50%;background:radial-gradient(circle at 38% 32%,#fff0b8,#f0bb3c 55%,#b9821a);box-shadow:0 1px 3px rgba(0,0,0,.55),inset 0 0 0 1px #8a6010;transition:opacity .14s,transform .3s cubic-bezier(.3,1.9,.45,1)}
+.pile.ref i{background:radial-gradient(circle at 38% 32%,#fff,#c9bfbe 55%,#8e8382);box-shadow:0 1px 3px rgba(0,0,0,.55),inset 0 0 0 1px #6b6061}
+.pile i.off{opacity:0;transform:translateY(-14px) scale(.4)}
+.eg{margin-top:auto;align-self:center;font-size:max(10px,3.9cqw);color:#cfc4c3;white-space:nowrap}
+.t-labor .oh{bottom:60px}
+.phone{position:absolute;left:7%;top:38%;width:28%;aspect-ratio:9/18;border-radius:5cqw;background:linear-gradient(150deg,#4a4243,#141213 60%);box-shadow:0 8px 14px rgba(0,0,0,.5),inset 0 1px 1px rgba(255,255,255,.55)}
+.phone::before{content:"";position:absolute;inset:1.6cqw;border-radius:3.6cqw;background:linear-gradient(#e6dedd,#c4bab9)}
+.phone i{position:absolute;left:36%;width:28%;top:3cqw;height:1.6cqw;border-radius:9px;background:#141213}
+.pc{position:absolute;right:5%;top:43%;width:52%}
+.scr{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:3cqw 3cqw 0 0;background:linear-gradient(#e6dedd,#c4bab9);border:2cqw solid #141213;box-shadow:0 8px 14px rgba(0,0,0,.4)}
+.got{position:absolute;inset:0;opacity:0;transform:scale(.15);transition:opacity .18s,transform .45s cubic-bezier(.3,1.7,.45,1)}
+.got svg{width:100%;height:100%;display:block}
+.got svg{transform:scale(1.34)}
+.aha .got{opacity:1;transform:none}
+.base{height:3.2cqw;margin:0 -6%;border-radius:0 0 9px 9px;background:linear-gradient(#f4efee,#8e8382);box-shadow:0 5px 8px rgba(0,0,0,.45)}
+.pic{position:absolute;z-index:2;width:22%;aspect-ratio:1;left:10%;top:49%;border:2px solid #fff;border-radius:8px;overflow:hidden;box-shadow:0 5px 10px rgba(0,0,0,.45);background:#fff;will-change:transform;transition:transform .3s cubic-bezier(.3,.9,.4,1),opacity .15s}
+.pic svg{width:100%;height:100%}
+.js .t-send .pic{cursor:grab}
+.pic.drag{transition:none}
+.t-send.aha .pic{opacity:0}
+.t-send .oh{bottom:auto;top:13%}
+.t-send.hot .scr{background:linear-gradient(#ffd3ae,#ff9a45)}
+.again{position:absolute;z-index:5;left:50%;bottom:8px;transform:translateX(-50%);min-height:44px;padding:0 16px;border:0;border-radius:99px;background:#fff;color:var(--ink);font:900 13px/1 var(--head);cursor:pointer;white-space:nowrap}
+
+.t-size .land{fill:#e6dedd;stroke:#fff;stroke-width:1;stroke-linejoin:round;transform-origin:0 0}
+.t-size .land.no{display:none}
+.t-size .tw path{fill:rgba(255,122,26,.88);stroke:#141213;stroke-width:1.2;stroke-linejoin:round}
+.t-size .tw{transition:transform .28s cubic-bezier(.3,1.6,.45,1)}
+.t-size.drag .tw{transition:none}
+.t-size.aha .land{animation:land .7s cubic-bezier(.3,1.8,.4,1) 1}
+@keyframes land{40%{transform:scale(1.14)}}
+.t-size .tag{left:8px;top:8px;background:var(--on)}
+.t-size .tag2{right:8px;top:36px}
+.t-size .oh{bottom:auto;top:4%;right:4%}
+.t-size.aha .tag,.t-size.aha .tag2{opacity:0}
+.t-size .chips{bottom:6px}
+.t-size .hint{bottom:56px}
+.chips{position:absolute;z-index:2;left:6px;right:6px;bottom:34px;display:flex;gap:4px;justify-content:center}
+.chips button{flex:1;max-width:84px;min-height:44px;padding:0;border:0;border-radius:12px;background:rgba(255,255,255,.22);color:#fff;font:900 13px/1.2 var(--head);cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+.chips button[aria-pressed=true]{background:#fff;color:var(--ink)}
+
+.txt{display:flex;flex-direction:column;flex:1;padding-top:12px}
+.txt .lb{font-size:15px}
+h3{margin-top:2px;font:900 clamp(20px,6vw,26px)/1.22 var(--head)}
+h3 span{display:block}
+h3::after{content:"";display:block;width:2.6em;height:4px;margin-top:8px;border-radius:9px;background:var(--on)}
+.new h3{font-size:min(9.4vw,40px)}
+.nm{margin-top:10px;font:900 16px/1.35 var(--head)}
+.one{margin-top:2px;font-size:15px;line-height:1.6}
+.new .nm{font-size:21px}.new .one{font-size:17px}
+.src{margin-top:8px;font-size:12px;line-height:1.6;color:var(--soft)}
+.src a{text-decoration:underline;text-underline-offset:2px}
+details{margin-top:6px;border-bottom:2px solid rgba(20,18,19,.14)}
+summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;font:900 15px/1.3 var(--head);list-style:none;cursor:pointer}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-size:18px}
+details[open] summary::after{content:"－"}
+.st{counter-reset:s}
+.st li{position:relative;counter-increment:s;padding:7px 0 7px 24px;font-size:14px;line-height:1.55;border-top:2px solid rgba(20,18,19,.1)}
+.st li::before{content:counter(s);position:absolute;left:2px;top:6px;font:900 17px/1.3 var(--head)}
+.nt{padding:6px 0 12px;font-size:13px;line-height:1.65;color:var(--soft)}
+.act{margin-top:auto;padding-top:14px}
+.go-site{min-height:52px;padding:6px 6px 6px 18px;font-size:17px;background:linear-gradient(#ff9640,#ff7a1a 50%,#f46f10);box-shadow:var(--bevel),0 6px 12px rgba(20,18,19,.2)}
+.go-site .kn{width:38px;height:38px}
+.go-site .kn svg{width:30px;height:38px}
+.new .go-site{min-height:62px;font-size:21px;padding-left:26px}.new .go-site .kn{width:48px;height:48px}
+.host{margin:5px 0 0;font-size:12px;line-height:1.4;color:var(--soft);text-align:center;overflow-wrap:anywhere}
+.act .mini{font-size:14px;gap:8px}
+.act .mini .tr{width:40px;height:23px}.act .mini .kn{width:17px;height:17px}.act .mini .kn svg{width:16px;height:20px}
+@media (max-width:479px){.tool:not(.new) .go-site{justify-content:center;padding:6px 8px}.tool:not(.new) .go-site .kn{display:none}}
+.next .ncard{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:16px;min-height:220px;padding:16px;border-radius:18px;background:var(--panel);color:#fff;box-shadow:0 10px 18px rgba(20,18,19,.22),inset 0 1px 0 rgba(255,255,255,.4)}
+.next .ncard b{font-size:12.6vw;line-height:1;color:var(--cream)}
+.next .ncard p{font:900 16px/1.45 var(--head)}
+.tool.next{grid-column:1/-1}
+.next .act{padding-top:12px}
+.none{margin-top:26px;padding:6px 0;max-width:560px}
 .none p+p{margin-top:8px}
-.none .ln{margin-top:18px}
+.none .lbtn{margin-top:18px}
 [hidden]{display:none!important}
 
-.add{margin-top:56px;padding:46px 0 50px;color:#fff;background:radial-gradient(90% 80% at 78% 18%,#857A79 0,#5A5051 52%,#4A4243 100%)}
-.add h2{color:#fff}
-.say3{margin-top:24px}
-.say3 li{display:grid;grid-template-columns:156px 1fr;gap:14px;align-items:center;padding:14px 0;border-top:2px solid rgba(255,255,255,.22);line-height:1.45}
-.say3 b{font-size:26px;line-height:1.2;color:var(--cream);white-space:nowrap}
-.add .ln{margin-top:24px}
-.id{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:16px;font-size:16px}
-.id b{font-size:18px}
+.me{margin-top:56px;padding:46px 0 0}
+.pf{margin-top:22px}
+.row{display:flex;align-items:center;gap:14px;width:100%;min-height:80px;padding:12px 0;border:0;border-top:3px solid var(--ink);background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+.row .n{flex:1;min-width:0;line-height:1.4}
+.row b{display:block;font-size:22px}
+.row small{display:block;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
+.row .f{flex:none;padding:6px 14px 7px;border-radius:99px;background:var(--on);font:900 15px/1.3 var(--head);box-shadow:var(--bevel)}
+.me p.say{margin-top:14px}
+footer{margin-top:34px}
 
-.me{padding:44px 0 6px}
-.me dl{margin:16px 0 0}
-.me dl div{display:grid;grid-template-columns:4.2rem 1fr;gap:12px;padding:12px 0;border-top:2px solid rgba(20,18,19,.14)}
-.me dt{font-family:var(--head);font-weight:900;font-size:20px;line-height:1.5}
-.me dd{margin:0;overflow-wrap:anywhere}
-.me dd b{font-size:20px}
-.me p{margin-top:12px}
-
-@media (max-width:359px){.say3 li{grid-template-columns:132px 1fr}.say3 b{font-size:22px}}
 @media (min-width:640px){
-.grid{grid-template-columns:repeat(2,1fr);gap:56px 32px}
-.cv{margin-inline:0;padding:20px 24px 24px;min-height:300px}
-.say h1{font-size:min(6.4vw,46px)}.say{max-width:520px}
+.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:52px 20px}
+.tool.new{grid-column:span 2;grid-row:span 2;margin-inline:0}
+.new .txt{padding:0}
+.new .play{flex:1;display:flex;flex-direction:column;min-height:420px}
+.new .toy{flex:1;border-radius:22px;aspect-ratio:auto}
+.new .txt{flex:none}
+.next .ncard b{font-size:min(5vw,56px)}
+.tool.next{flex-direction:row;align-items:center;gap:20px}
+.next .ncard{flex-direction:row;align-items:center;justify-content:flex-start;gap:28px;min-height:0;padding:20px 28px}
+.next .ncard p br{display:none}
+.next .act{margin:0;padding:0;width:230px}
 }
-@media (min-width:900px){
-.hero{--kw:min(47vw,680px);min-height:620px;max-height:900px;background:radial-gradient(62% 92% at 74% 42%,#D3CAC9 0,#9B9190 46%,#5E5354 86%,#4A4243 100%)}
-.hero::after{display:none}
-.top{height:84px;padding:0 max(40px,calc(50vw - 560px));color:#fff}
-.top b{font-size:21px}.top .mini{color:var(--ink)}
-.kai{left:auto;right:max(40px,calc(50vw - 640px));width:var(--kw);top:13cqh;height:70cqh}
-.him{left:auto;right:max(40px,calc(50vw - 640px));top:19cqh;height:96cqh;transform:translateX(calc(var(--kw)*-.38 + 54%))}
-.say{left:max(40px,calc(50vw - 560px));right:auto;bottom:auto;top:50%;transform:translateY(-46%);width:min(33.5vw,484px);max-width:none}
-.say .lb{font-size:28px}
-.say h1{margin-top:10px;font-size:min(4.1vw,60px)}
-.say h1::after{height:10px;margin-top:18px}
-.say .ln{margin-top:34px;min-height:82px;font-size:min(2.6vw,32px);padding-inline:min(2.4vw,32px) 18px}
-.say .sub{margin-top:18px;font-size:19px}
-.tools{padding-top:72px}
+@media (min-width:900px),(min-width:640px) and (orientation:landscape){
+.hero{--h:min(5.2vw,11svh,74px);--s:min(10vw,17svh,150px);display:block;min-height:560px;max-height:940px}
+.bg{background:radial-gradient(60% 92% at 72% 42%,#D3CAC9 0,#9B9190 46%,#5E5354 86%,#4A4243 100%)}
+.hall{left:auto;right:calc(max(40px,50vw - 640px));top:2%;width:min(46vw,660px);height:80%;margin:0}
+.doors{left:auto;right:calc(max(40px,50vw - 640px));width:min(46vw,660px);top:13%;height:62%}
+.him{left:auto;right:calc(max(40px,50vw - 640px) + min(46vw,660px)*.5);top:9%;height:92%;transform:translateX(50%)}
+.things{left:auto;right:calc(max(20px,50vw - 660px));width:min(50vw,720px);top:9%;bottom:186px}
+.it-size{left:78%;top:19%}
+.fade{left:auto;width:58%;height:230px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.bar{position:absolute;inset:0 0 auto;height:88px;padding:0 max(40px,50vw - 600px)}
+.bar b{font-size:22px}
+h1{position:absolute;left:max(40px,50vw - 600px);bottom:52%;padding:0}
+h1::after{content:"";position:absolute;left:0;bottom:-26px;width:5.4em;height:9px;border-radius:9px;background:var(--on)}
+.go{position:absolute;left:max(40px,50vw - 600px);top:calc(48% + 52px);width:min(34vw,430px);padding:0}
+.lbtn{min-height:78px}.lbtn b{font-size:25px}.lbtn small{font-size:15px}
+.ctl{position:absolute;right:calc(max(40px,50vw - 640px) + min(46vw,660px)*.5);transform:translateX(50%);bottom:max(20px,4svh);width:min(36vw,440px);padding:0}
+.gift .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 80px;align-items:center}
+.gift h2{grid-column:1/-1;font-size:min(4.4vw,52px)}.gift h2 i{display:inline-block}
+.gift .how{margin-top:24px}
+.tools{padding-top:96px}
 .lead{display:grid;grid-template-columns:1fr 460px;gap:40px;align-items:end}
 .ask{margin-top:0}
-.grid{grid-template-columns:repeat(3,1fr);gap:64px 36px;margin-top:40px}
-.add{margin-top:84px;padding:78px 0 84px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
-.say3{margin-top:0}
-.say3 li{grid-template-columns:216px 1fr;gap:20px;padding:22px 0;font-size:19px}
-.say3 b{font-size:36px}
-.me{padding:70px 0 10px}
+.me{margin-top:100px}
 .me .in{display:grid;grid-template-columns:1fr 1fr;gap:72px}
-.me dl{margin-top:6px}
+.pf{margin-top:6px}
 }
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header class="hero dark">
-<svg class="kai" viewBox="0 0 256 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D9C5A6"/></linearGradient></defs><path fill="url(#kg)" fill-rule="evenodd" d="M0 0H31V37L57 0H95L61 45L98 100H60L39 66L31 77V100H0ZM139 0H179L216 100H182L176 81H142L136 100H102ZM159 27L168 58H150ZM225 0H256V100H225Z"/></svg>
-<img class="him" src="assets/kai.webp?v=12292339" width="465" height="1056" alt="愷哥本人，黑色短髮、黑色皮衣，側身看著鏡頭" fetchpriority="high">
-<div class="top"><b>愷哥-AI工具分享</b><a class="mini" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener" aria-label="追蹤愷哥的 IG"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>IG</span></a></div>
-<div class="say">
-<p class="lb">免費工具</p>
-<h1 class="ttl"><span>好用的東西，</span><span>沒道理只有我知道</span></h1>
-<a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a>
-<p class="sub">我是愷哥，每天一個，幫你下班。</p>
+<header class="hero lit" id="hero">
+<div class="stage" id="stage">
+<div class="bg"></div>
+<div class="hall" id="hall"></div>
+<div class="doors" id="doors" aria-hidden="true"><svg class="door d1" viewBox="0 0 100 100" preserveAspectRatio="none"><defs><linearGradient id="dg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D2BC9B"/></linearGradient></defs><path fill="#9d8b6e" transform="translate(2.6 1)" d="M0 0H31V37L57 0H95L61 45L98 100H60L39 66L31 77V100H0Z"/><path fill="url(#dg1)" d="M0 0H31V37L57 0H95L61 45L98 100H60L39 66L31 77V100H0Z"/></svg><svg class="door d2" viewBox="100 0 60 100" preserveAspectRatio="none"><defs><linearGradient id="dg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D2BC9B"/></linearGradient></defs><path fill="#9d8b6e" transform="translate(2.6 1)" d="M139 0H159V27L150 58H159V81H142L136 100H102Z"/><path fill="url(#dg2)" d="M139 0H159V27L150 58H159V81H142L136 100H102Z"/></svg><svg class="door d3" viewBox="159 0 64.8 100" preserveAspectRatio="none"><defs><linearGradient id="dg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D2BC9B"/></linearGradient></defs><path fill="#9d8b6e" transform="translate(-2.6 1)" d="M159 0H179L216 100H182L176 81H159V58H168L159 27Z"/><path fill="url(#dg3)" d="M159 0H179L216 100H182L176 81H159V58H168L159 27Z"/></svg><svg class="door d4" viewBox="225 0 31 100" preserveAspectRatio="none"><defs><linearGradient id="dg4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D2BC9B"/></linearGradient></defs><path fill="#9d8b6e" transform="translate(-2.6 1)" d="M225 0H256V100H225Z"/><path fill="url(#dg4)" d="M225 0H256V100H225Z"/></svg></div>
+<img class="him" id="him" src="assets/kai.webp?v=12300321" width="465" height="1056" alt="愷哥本人，黑色短髮、黑色皮衣，側身看著鏡頭" fetchpriority="high" draggable="false">
+<div class="things" id="things"><a class="it it-photo" href="#t-photo" aria-label="照片變清楚：去下面玩" draggable="false"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset="1" stop-color="#d9cfc9"/></linearGradient><linearGradient id="p2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fd0e6"/><stop offset="1" stop-color="#2d7f9c"/></linearGradient></defs><rect x="12" y="15" width="78" height="78" rx="7" fill="#8d817d"/><rect x="9" y="10" width="78" height="78" rx="7" fill="url(#p1)"/><rect x="15" y="16" width="66" height="54" rx="3" fill="url(#p2)"/><circle cx="64" cy="30" r="8" fill="#ffd884"/><path d="M15 62L35 37L51 55L60 46L81 66V70H15Z" fill="#35604a"/><path d="M35 37L42 45L37 44L33 48L29 44Z" fill="#f4efe8"/><path d="M15 66Q33 57 49 65T81 66V70H15Z" fill="#cfe7e4"/><path d="M15 16H50L22 70H15Z" fill="#fff" opacity=".16"/><rect x="15" y="16" width="66" height="54" rx="3" fill="none" stroke="#5a4c46" stroke-width=".8"/><rect x="22" y="77" width="34" height="3.4" rx="1.7" fill="#b9aca5"/><circle cx="73" cy="79" r="3.4" fill="#ff7a1a"/></svg></span><small>照片變清楚</small></a><a class="it it-send" href="#t-pairdrop" aria-label="傳照片：去下面玩" draggable="false"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="f1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6b6062"/><stop offset="1" stop-color="#100e0f"/></linearGradient><linearGradient id="f2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb36b"/><stop offset="1" stop-color="#d9540a"/></linearGradient></defs><rect x="30" y="7" width="48" height="90" rx="11" fill="#0c0a0b"/><rect x="25" y="4" width="48" height="90" rx="11" fill="url(#f1)"/><rect x="26" y="5" width="46" height="88" rx="10" fill="none" stroke="#c9bfbd" stroke-width="1.1"/><rect x="28.5" y="7.5" width="41" height="83" rx="8" fill="url(#f2)"/><rect x="41" y="10" width="16" height="4.6" rx="2.3" fill="#141213"/><rect x="35" y="28" width="28" height="28" rx="5" fill="#fff"/><rect x="37.5" y="30.500" width="23" height="23" rx="3" fill="#57b3c9"/><path d="M37.500 49L45 40L51 47L55 44L60.500 50V53.500H37.500Z" fill="#35604a"/><path d="M49 80V64M42 71L49 63.500L56 71" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M28.500 16Q28.500 8 36 7.500H52L28.500 62Z" fill="#fff" opacity=".18"/><rect x="73" y="28" width="2.6" height="16" rx="1.3" fill="#a89d9c"/></svg></span><small>傳照片</small></a><a class="it it-size" href="#t-truesize" aria-label="台灣多大：去下面玩" draggable="false"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="w0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fd0e6"/><stop offset="1" stop-color="#1f6480"/></linearGradient><linearGradient id="w1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9e07a"/><stop offset="1" stop-color="#3f8f4a"/></linearGradient></defs><circle cx="51" cy="54" r="46" fill="#123f52"/><circle cx="50" cy="49" r="46" fill="url(#w0)" stroke="#fff" stroke-width="2.5"/><g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".55"><path d="M10 34q5-4 10 0t10 0M70 66q5-4 10 0t10 0M16 72q4-3 8 0t8 0"/></g><g transform="translate(55 48) scale(.5)"><path d="M32.8 -51.6L31.6 -52.2L29.9 -52.3L29.3 -53.9L29.5 -55.4L22.7 -57.2L21.7 -58L20.9 -58.7L18.5 -61.8L15.8 -61.7L13.7 -60.3L12.3 -58.2L13.9 -56.5L12.9 -57.2L11.7 -57.3L10.1 -56.3L6.1 -55.5L1 -53.3L-0.8 -51.5L-2.2 -49.3L-2.6 -48L-3.5 -47.3L-4.3 -45.5L-5.4 -42.1L-7 -39.9L-8.5 -39.2L-10.2 -37.3L-12.8 -32.6L-15.9 -29L-17.4 -25.7L-18.1 -23.3L-20.5 -20.4L-20.8 -18.4L-22.9 -16.3L-24.8 -11.6L-26 -10.4L-26.6 -8.8L-27.3 -8.2L-28.5 -6.2L-28.9 -3.8L-29.8 -1.6L-29.9 2.1L-30.5 2.7L-29.4 3.8L-30.3 5.2L-30.1 6.2L-29.1 8.5L-30.3 8.5L-30.6 9.3L-29.7 10L-31 10.6L-32 14.2L-31.7 15.1L-32.6 15.7L-31.7 17.4L-32.7 17.7L-31.3 18.2L-32.7 19L-32.8 20.1L-31.6 19.7L-30.8 21.5L-29.9 20.5L-29 21.3L-29.9 22.5L-29.2 23.4L-28.7 26L-27.8 27.6L-27.9 29.4L-26.4 32.4L-26.6 34.2L-24.1 37.2L-23.4 39.1L-25.1 37.1L-23.5 39.3L-21.8 40.6L-20.8 40.7L-17.4 42.8L-15.5 44.7L-13.8 47.6L-11.2 54.2L-11.7 55.5L-11.7 57.5L-11 59.1L-11.1 60.3L-9.9 60.4L-8.9 59.9L-7 61L-6.4 61.8L-6.5 58.8L-5.6 58L-5.1 56.3L-5 45.7L-3.6 42.8L-2.8 39.1L-1.3 37L-0 34.3L4.9 29.8L5.4 29L5.4 27.5L7.6 25.5L9.1 23.2L10.7 18.7L11.8 17.7L12.5 16.4L12.8 12.4L14.5 9.2L16.5 -2.4L17.2 -3.6L19.6 -14.2L20.2 -15.4L19.4 -17.7L20.6 -19.6L21.3 -21.9L22.5 -22.9L25 -26.2L24.5 -27L25.3 -29.4L25.2 -30.7L27.3 -32.5L26.9 -33.9L27.7 -34.3L27.3 -36.5L28.7 -36.8L26.9 -37.7L26.4 -38.4L26.6 -40.5L26.2 -43.4L26.7 -46.2L29.5 -49.6Z" transform="translate(3 5)" fill="#0f3a4a" opacity=".55"/><path d="M32.8 -51.6L31.6 -52.2L29.9 -52.3L29.3 -53.9L29.5 -55.4L22.7 -57.2L21.7 -58L20.9 -58.7L18.5 -61.8L15.8 -61.7L13.7 -60.3L12.3 -58.2L13.9 -56.5L12.9 -57.2L11.7 -57.3L10.1 -56.3L6.1 -55.5L1 -53.3L-0.8 -51.5L-2.2 -49.3L-2.6 -48L-3.5 -47.3L-4.3 -45.5L-5.4 -42.1L-7 -39.9L-8.5 -39.2L-10.2 -37.3L-12.8 -32.6L-15.9 -29L-17.4 -25.7L-18.1 -23.3L-20.5 -20.4L-20.8 -18.4L-22.9 -16.3L-24.8 -11.6L-26 -10.4L-26.6 -8.8L-27.3 -8.2L-28.5 -6.2L-28.9 -3.8L-29.8 -1.6L-29.9 2.1L-30.5 2.7L-29.4 3.8L-30.3 5.2L-30.1 6.2L-29.1 8.5L-30.3 8.5L-30.6 9.3L-29.7 10L-31 10.6L-32 14.2L-31.7 15.1L-32.6 15.7L-31.7 17.4L-32.7 17.7L-31.3 18.2L-32.7 19L-32.8 20.1L-31.6 19.7L-30.8 21.5L-29.9 20.5L-29 21.3L-29.9 22.5L-29.2 23.4L-28.7 26L-27.8 27.6L-27.9 29.4L-26.4 32.4L-26.6 34.2L-24.1 37.2L-23.4 39.1L-25.1 37.1L-23.5 39.3L-21.8 40.6L-20.8 40.7L-17.4 42.8L-15.5 44.7L-13.8 47.6L-11.2 54.2L-11.7 55.5L-11.7 57.5L-11 59.1L-11.1 60.3L-9.9 60.4L-8.9 59.9L-7 61L-6.4 61.8L-6.5 58.8L-5.6 58L-5.1 56.3L-5 45.7L-3.6 42.8L-2.8 39.1L-1.3 37L-0 34.3L4.9 29.8L5.4 29L5.4 27.5L7.6 25.5L9.1 23.2L10.7 18.7L11.8 17.7L12.5 16.4L12.8 12.4L14.5 9.2L16.5 -2.4L17.2 -3.6L19.6 -14.2L20.2 -15.4L19.4 -17.7L20.6 -19.6L21.3 -21.9L22.5 -22.9L25 -26.2L24.5 -27L25.3 -29.4L25.2 -30.7L27.3 -32.5L26.9 -33.9L27.7 -34.3L27.3 -36.5L28.7 -36.8L26.9 -37.7L26.4 -38.4L26.6 -40.5L26.2 -43.4L26.7 -46.2L29.5 -49.6Z" fill="url(#w1)" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/><path d="M16 -58Q10 -30 4 -8T-12 46M10 -30l14 6M0 2l14 8M-6 24l-14 2" fill="none" stroke="#2f6b39" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="#b9e07a" stroke="#fff" stroke-width="1"><circle cx="24" cy="53" r="3"/><circle cx="20" cy="49" r="2"/><circle cx="27" cy="58" r="1.6"/><circle cx="72" cy="72" r="2.2"/><circle cx="68" cy="84" r="2.4"/></g></svg></span><small>台灣多大</small></a><a class="it it-labor" href="#t-labor" aria-label="勞保試算：去下面玩" draggable="false"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="l1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#e4d2b4"/></linearGradient><linearGradient id="l2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa558"/><stop offset="1" stop-color="#e8630a"/></linearGradient><linearGradient id="l3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe6a3"/><stop offset="1" stop-color="#c98d1d"/></linearGradient></defs><rect x="7" y="27" width="86" height="58" rx="8" fill="#8f7d63"/><rect x="5" y="22" width="86" height="58" rx="8" fill="url(#l1)"/><path d="M5 30Q5 22 13 22H83Q91 22 91 30V40H5Z" fill="url(#l2)"/><text x="14" y="36" font-family="KAI Head,sans-serif" font-weight="900" font-size="13" fill="#141213">勞保</text><rect x="70" y="28" width="13" height="6" rx="3" fill="#fff" opacity=".8"/><rect x="13" y="47" width="14" height="17" rx="3" fill="#b3a693"/><circle cx="20" cy="53" r="3.6" fill="#f3ead8"/><path d="M14.500 64Q20 55 25.500 64Z" fill="#f3ead8"/><g stroke="#a89877" stroke-width="3" stroke-linecap="round"><path d="M33 50H58M33 57H52M13 72H46"/></g><path d="M62 72V66M69 72V61M76 72V56M83 72V50" stroke="#e8630a" stroke-width="4.5"/><circle cx="80" cy="82" r="13" fill="#8a6010"/><circle cx="79" cy="79" r="13" fill="url(#l3)"/><circle cx="79" cy="79" r="8.5" fill="none" stroke="#a87615" stroke-width="1.6"/><path d="M79 73V85M75.500 76.500Q79 73 82.500 76.500Q79 79.500 75.500 82Q79 86 82.500 82" fill="none" stroke="#8a6010" stroke-width="1.8" stroke-linecap="round"/></svg></span><small>勞保試算</small></a><a class="it it-time" href="#ai" aria-label="AI 看盤：去下面玩" draggable="false"><span><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a4243"/><stop offset="1" stop-color="#141213"/></linearGradient></defs><rect x="10" y="16" width="86" height="76" rx="12" fill="#6b3505"/><rect x="6" y="11" width="86" height="76" rx="12" fill="#ff7a1a"/><rect x="10" y="15" width="78" height="68" rx="8" fill="url(#b1)"/><path d="M14 34H84M14 50H84M14 66H84" stroke="#fff" stroke-width=".6" opacity=".18"/><path d="M22 50V80" stroke="#2fc77a" stroke-width="2.4" stroke-linecap="round"/><rect x="18" y="58" width="8" height="16" rx="1.6" fill="#2fc77a"/><path d="M35 44V72" stroke="#ff5a4e" stroke-width="2.4" stroke-linecap="round"/><rect x="31" y="49" width="8" height="17" rx="1.6" fill="#ff5a4e"/><path d="M48 36V62" stroke="#ff5a4e" stroke-width="2.4" stroke-linecap="round"/><rect x="44" y="40" width="8" height="15" rx="1.6" fill="#ff5a4e"/><path d="M61 40V66" stroke="#2fc77a" stroke-width="2.4" stroke-linecap="round"/><rect x="57" y="45" width="8" height="13" rx="1.6" fill="#2fc77a"/><path d="M74 24V54" stroke="#ff5a4e" stroke-width="2.4" stroke-linecap="round"/><rect x="70" y="29" width="8" height="19" rx="1.6" fill="#ff5a4e"/><rect x="14" y="17" width="28" height="14" rx="7" fill="#ff7a1a"/><text x="28" y="28" text-anchor="middle" font-family="KAI Head,sans-serif" font-weight="900" font-size="11" fill="#141213">AI</text><circle cx="80" cy="23" r="3.4" fill="#ff7a1a"/><circle cx="80" cy="23" r="6.5" fill="#ff7a1a" opacity=".3"/><path d="M10 40Q10 16 26 15H54L10 70Z" fill="#fff" opacity=".1"/></svg></span><small>AI 看盤</small></a></div>
 </div>
+<div class="night" id="night"></div><div class="wave" id="wave"></div><div class="fade"></div>
+<div class="bar"><b>愷哥-AI工具分享</b><a class="mini" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener" aria-label="追蹤愷哥的 IG"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>IG</span></a></div>
+<h1 id="h1"><span class="off" data-a="都幾點了，|還在加班？" data-b="又要搞到|半夜喔？"><i>都幾點了，</i><i>還在加班？</i></span><span class="on" data-a="好東西，|全部拿走！" data-b="三步搞定，|走人！"><i>好東西，</i><i>全部拿走！</i></span></h1>
+<div class="sp"></div>
+<div class="ctl">
+<button type="button" class="big lit" id="big" role="switch" aria-checked="true" aria-label="下班開關">
+<span class="well" aria-hidden="true"><span class="clip"><span class="fill" id="fill"></span></span><span class="lab l">收工</span><span class="lab r">下班</span></span>
+<span class="knob" id="knob" aria-hidden="true"><span class="cap3d"></span><svg viewBox="0 0 80 100"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span>
+</button>
+<p class="cap" id="cap" aria-live="polite">好用的東西，沒道理只有我知道</p>
+</div>
+<div class="go"><a class="lbtn" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#141213" d="M12 2.6c5.6 0 10 3.6 10 8.1 0 1.8-.7 3.4-2.1 5-2.1 2.4-6.700000 5.3-7.900 5.8-1.100.5-.9-.3-.9-.6l.15-.9c0-.3.1-.7-.1-.9-.2-.3-.8-.4-1.2-.5C5.300 17.900 2 14.700 2 10.700c0-4.500 4.400-8.100 10-8.100z"/></svg><span><b>加愷哥 LINE</b><small>AI 看盤、講義、工具包</small></span></a></div>
 </header>
+
 <main>
+<section class="night-sec" id="ai" aria-labelledby="h-night"><div class="wrap">
+<div class="nhead"><h2 id="h-night"><i>你下班了，</i><i>美股才要開盤</i></h2>
+<p class="sub">往右拖，過一次你睡覺的那幾個小時。</p></div>
+<div class="nbox"><div class="nc" data-toy="night" tabindex="0" role="slider" aria-label="往右拖時間，從晚上六點到早上七點" aria-valuemin="18" aria-valuemax="31" aria-valuenow="31" aria-valuetext="07:00"><div class="sky" aria-hidden="true"><i class="sk dusk"></i><i class="sk dawn"></i><svg class="stars" viewBox="0 0 343 120" preserveAspectRatio="xMidYMid slice"><circle cx="6" cy="6" r="1.6"/><circle cx="89" cy="53" r="0.9"/><circle cx="172" cy="100" r="0.9"/><circle cx="255" cy="39" r="0.9"/><circle cx="7" cy="86" r="1.6"/><circle cx="90" cy="25" r="0.9"/><circle cx="173" cy="72" r="0.9"/><circle cx="256" cy="11" r="0.9"/><circle cx="8" cy="58" r="1.6"/><circle cx="91" cy="105" r="0.9"/><circle cx="174" cy="44" r="0.9"/><circle cx="257" cy="91" r="0.9"/><circle cx="9" cy="30" r="1.6"/><circle cx="92" cy="77" r="0.9"/><circle cx="175" cy="16" r="0.9"/><circle cx="258" cy="63" r="0.9"/><circle cx="10" cy="110" r="1.6"/><circle cx="93" cy="49" r="0.9"/><circle cx="176" cy="96" r="0.9"/><circle cx="259" cy="35" r="0.9"/><circle cx="11" cy="82" r="1.6"/><circle cx="94" cy="21" r="0.9"/><circle cx="177" cy="68" r="0.9"/><circle cx="260" cy="7" r="0.9"/><circle cx="12" cy="54" r="1.6"/><circle cx="95" cy="101" r="0.9"/><circle cx="178" cy="40" r="0.9"/><circle cx="261" cy="87" r="0.9"/></svg><i class="moon"></i><i class="sun"></i></div><div class="nt1"><div><b class="clk" data-clk>07:00</b><span data-who>起床</span></div><p class="chg" data-chg><small>你睡著之後</small><b data-pct></b></p></div><div class="oh" role="status"><b>哦！你睡一覺</b><small data-oh>它跌了 4.0%</small></div><i class="flash" aria-hidden="true"></i><svg class="kc" viewBox="0 -20 312 204" aria-hidden="true"><rect class="glow" x="0" y="0" width="312" height="172" rx="8"/><g class="slot"><circle cx="12" cy="178" r="2.5"/><circle cx="36" cy="178" r="2.5"/><circle cx="60" cy="178" r="2.5"/><circle cx="84" cy="178" r="2.5"/><circle cx="108" cy="178" r="2.5"/><circle cx="132" cy="178" r="2.5"/><circle cx="156" cy="178" r="2.5"/><circle cx="180" cy="178" r="2.5"/><circle cx="204" cy="178" r="2.5"/><circle cx="228" cy="178" r="2.5"/><circle cx="252" cy="178" r="2.5"/><circle cx="276" cy="178" r="2.5"/><circle cx="300" cy="178" r="2.5"/></g><g class="slp"><rect x="120" y="2" width="192" height="180" rx="8"/><text x="128" y="17">你睡著的時候</text></g><g class="open" data-open style="transform:translateX(108px)"><path d="M0 -2V172"/><text y="-8" text-anchor="middle" data-opent>22:30 開盤</text></g><path class="ref" data-ref d="M120 0H312" style="transform:translateY(29.6px)"/><g data-candles><g class="cd" style="transform-origin:12px 28.4px"><path d="M12 16.9V29.9" stroke="#ff5a4e" stroke-width="2.5" stroke-linecap="round"/><rect x="4" y="21.2" width="16" height="7.2" rx="3" fill="#ff5a4e"/></g><g class="cd" style="transform-origin:36px 21.2px"><path d="M36 13.3V21.9" stroke="#ff5a4e" stroke-width="2.5" stroke-linecap="round"/><rect x="28" y="18.2" width="16" height="3.0" rx="3" fill="#ff5a4e"/></g><g class="cd" style="transform-origin:60px 18.2px"><path d="M60 17.4V28.4" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="52" y="18.2" width="16" height="4.6" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:84px 22.9px"><path d="M84 16.4V34.0" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="76" y="22.9" width="16" height="5.6" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:108px 28.4px"><path d="M108 12.0V36.3" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="100" y="28.4" width="16" height="2.5" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:132px 29.6px"><path d="M132 20.4V100.7" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="124" y="29.6" width="16" height="45.4" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:156px 74.9px"><path d="M156 57.2V108.8" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="148" y="74.9" width="16" height="31.2" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:180px 106.2px"><path d="M180 90.6V141.0" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="172" y="106.2" width="16" height="12.5" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:204px 118.7px"><path d="M204 112.4V137.6" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="196" y="118.7" width="16" height="11.2" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:228px 129.9px"><path d="M228 118.5V143.8" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="220" y="129.9" width="16" height="11.7" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:252px 141.6px"><path d="M252 136.9V154.4" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="244" y="141.6" width="16" height="9.2" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:276px 150.8px"><path d="M276 149.0V168.0" stroke="#2fc77a" stroke-width="2.5" stroke-linecap="round"/><rect x="268" y="150.8" width="16" height="9.3" rx="3" fill="#2fc77a"/></g><g class="cd" style="transform-origin:300px 159.8px"><path d="M300 150.2V159.8" stroke="#ff5a4e" stroke-width="2.5" stroke-linecap="round"/><rect x="292" y="152.7" width="16" height="7.1" rx="3" fill="#ff5a4e"/></g></g></svg><div class="room" aria-hidden="true"><svg viewBox="0 0 220 112"><rect width="220" height="112" rx="12" fill="#0c0a0b"/><rect x="5" y="5" width="210" height="102" rx="8" fill="#262b40"/><g class="lamp"><rect x="5" y="5" width="210" height="102" rx="8" fill="#e8b87a"/><path d="M166 45L196 45L216 88H146Z" fill="#fff0cc" opacity=".75"/></g><rect x="66" y="14" width="56" height="40" rx="3" fill="#f6e7cf"/><rect class="pane" x="69" y="17" width="50" height="34" fill="#10152c"/><path d="M94 17V51M69 34H119" stroke="#f6e7cf" stroke-width="3"/><rect x="5" y="94" width="210" height="13" fill="#4a3428"/><rect x="14" y="44" width="14" height="56" rx="6" fill="#7a4a2a"/><rect x="24" y="72" width="118" height="18" rx="5" fill="#f4efee"/><rect x="24" y="86" width="118" height="9" fill="#7a4a2a"/><path d="M28 95v8M136 95v8" stroke="#7a4a2a" stroke-width="6"/><rect x="28" y="62" width="34" height="14" rx="7" fill="#fff" stroke="#b9aeac" stroke-width="1.5"/><g class="flat"><rect x="66" y="68" width="78" height="12" rx="6" fill="#ff7a1a"/></g><g class="bump"><circle cx="46" cy="60" r="11" fill="#e9b48f"/><path d="M35 60q-1-14 13-13q11 1 10 11q-8-6-15-4q-5 2-8 6Z" fill="#1a120e"/><path d="M56 76Q58 56 76 58Q92 52 110 62Q130 62 140 70Q146 74 144 80H56Z" fill="#ff7a1a"/><path d="M62 68Q90 62 138 74" fill="none" stroke="#ffb066" stroke-width="3" stroke-linecap="round"/></g><rect x="160" y="78" width="42" height="22" rx="3" fill="#7a4a2a"/><path d="M172 89h18" stroke="#f6e7cf" stroke-width="3" stroke-linecap="round"/><rect x="169" y="73" width="24" height="6" rx="3" fill="#8f8584"/><rect x="178" y="50" width="6" height="24" fill="#8f8584"/><path class="shade" d="M169 27H193Q196 27 197 30L204 50Q205 53 201 53H161Q157 53 158 50L165 30Q166 27 169 27Z" fill="#8f8584"/></svg><span class="z">Z<i>z</i><i>z</i></span><em data-room>天亮了</em></div><div class="ai"><span class="tag">示意</span><p><b>AI 看盤</b><small>每小時掃一遍，醒來看結果</small></p><div class="cells" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div></div><div class="tl_" aria-hidden="true"><div class="trk"><i class="fill"></i><i class="kb"></i></div><p><span style="left:0">18:00</span><span style="left:38.5%">23:00 睡</span><span style="left:100%">07:00</span></p></div><span class="hint">往右拖，過一個晚上</span></div><div class="nights" role="group" aria-label="換一個晚上"><button type="button" data-n="0" aria-pressed="true"><span>11/19 晚上</span><b>？</b></button><button type="button" data-n="1" aria-pressed="false"><span>4/7 晚上</span><b>？</b></button><button type="button" data-n="2" aria-pressed="false"><span>12/10 晚上</span><b>？</b></button></div><button type="button" class="other" data-other hidden>不是每晚都跌。換一晚看看</button><p class="nsrc">真的行情：追蹤那斯達克 100 的 QQQ 合約，每小時一根，資料來源幣安，11/19 到 11/20、4/7 到 4/8、12/10 到 12/11。漲跌從 23:00 算到隔天 07:00。這是過去的一晚，不是 AI 當時的紀錄，也不代表之後會怎樣。</p><script type="application/json" id="nightdata">[{"d":"11/19","k":[[672.86,675.36,672.53,674.43],[674.43,676.15,674.27,675.08],[675.08,675.26,672.85,674.07],[674.06,675.47,671.64,672.84],[672.85,676.43,671.13,672.58],[672.6,674.6,657.11,662.71],[662.72,666.58,655.35,655.93],[655.92,659.31,648.33,653.19],[653.19,654.55,649.07,650.74],[650.75,653.23,647.73,648.2],[648.2,649.22,645.41,646.2],[646.2,646.58,642.45,644.18],[644.24,646.32,644.23,645.78]],"g":"<g class=\"cd\" style=\"transform-origin:12px 28.4px\"><path d=\"M12 16.9V29.9\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"21.2\" width=\"16\" height=\"7.2\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:36px 21.2px\"><path d=\"M36 13.3V21.9\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"18.2\" width=\"16\" height=\"3.0\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:60px 18.2px\"><path d=\"M60 17.4V28.4\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"18.2\" width=\"16\" height=\"4.6\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:84px 22.9px\"><path d=\"M84 16.4V34.0\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"22.9\" width=\"16\" height=\"5.6\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:108px 28.4px\"><path d=\"M108 12.0V36.3\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"28.4\" width=\"16\" height=\"2.5\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:132px 29.6px\"><path d=\"M132 20.4V100.7\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"29.6\" width=\"16\" height=\"45.4\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:156px 74.9px\"><path d=\"M156 57.2V108.8\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"148\" y=\"74.9\" width=\"16\" height=\"31.2\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:180px 106.2px\"><path d=\"M180 90.6V141.0\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"172\" y=\"106.2\" width=\"16\" height=\"12.5\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:204px 118.7px\"><path d=\"M204 112.4V137.6\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"118.7\" width=\"16\" height=\"11.2\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:228px 129.9px\"><path d=\"M228 118.5V143.8\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"129.9\" width=\"16\" height=\"11.7\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:252px 141.6px\"><path d=\"M252 136.9V154.4\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"141.6\" width=\"16\" height=\"9.2\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:276px 150.8px\"><path d=\"M276 149.0V168.0\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"268\" y=\"150.8\" width=\"16\" height=\"9.3\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:300px 159.8px\"><path d=\"M300 150.2V159.8\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"292\" y=\"152.7\" width=\"16\" height=\"7.1\" rx=\"3\" fill=\"#ff5a4e\"/></g>","b":29.6,"o":22.5},{"d":"4/7","k":[[589.45,589.65,584.77,585.2],[585.2,586.34,582.66,584.92],[584.83,586.73,583.26,585.59],[585.59,587.16,583.12,583.12],[583.12,583.91,580.15,580.74],[580.76,583.4,578.91,582.74],[582.74,586.04,582.69,585.74],[585.73,587.62,584.62,585.79],[585.8,586.19,582.39,583.0],[582.97,589.36,582.59,589.36],[589.29,591.34,588.73,589.85],[589.85,591.1,589.83,591.1],[591.12,602.86,589.81,602.64]],"g":"<g class=\"cd\" style=\"transform-origin:12px 99.3px\"><path d=\"M12 98.0V129.8\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"99.3\" width=\"16\" height=\"27.7\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:36px 127.0px\"><path d=\"M36 119.6V143.6\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"127.0\" width=\"16\" height=\"2.5\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:60px 129.4px\"><path d=\"M60 117.1V139.7\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"124.5\" width=\"16\" height=\"4.9\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:84px 124.5px\"><path d=\"M84 114.3V140.6\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"124.5\" width=\"16\" height=\"16.1\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:108px 140.6px\"><path d=\"M108 135.4V159.9\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"140.6\" width=\"16\" height=\"15.5\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:132px 155.9px\"><path d=\"M132 138.8V168.0\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"143.1\" width=\"16\" height=\"12.8\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:156px 143.1px\"><path d=\"M156 121.6V143.4\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"148\" y=\"123.5\" width=\"16\" height=\"19.6\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:180px 123.6px\"><path d=\"M180 111.3V130.8\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"172\" y=\"123.2\" width=\"16\" height=\"2.5\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:204px 123.1px\"><path d=\"M204 120.6V145.3\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"123.1\" width=\"16\" height=\"18.3\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:228px 141.6px\"><path d=\"M228 99.9V144.0\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"99.9\" width=\"16\" height=\"41.7\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:252px 100.4px\"><path d=\"M252 87.0V104.0\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"96.7\" width=\"16\" height=\"3.7\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:276px 96.7px\"><path d=\"M276 88.6V96.9\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"268\" y=\"88.6\" width=\"16\" height=\"8.1\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:300px 88.5px\"><path d=\"M300 12.0V97.0\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"292\" y=\"13.4\" width=\"16\" height=\"75.1\" rx=\"3\" fill=\"#ff5a4e\"/></g>","b":155.9,"o":21.5},{"d":"12/10","k":[[646.68,648.44,646.53,648.38],[648.38,651.79,648.26,649.2],[649.19,649.45,647.44,649.2],[649.2,653.07,645.09,646.19],[646.2,657.91,644.59,655.42],[655.44,655.56,641.53,641.7],[641.7,644.02,639.88,640.98],[640.92,642.5,637.86,638.0],[637.99,638.4,634.49,635.89],[635.87,637.48,634.58,635.25],[635.27,637.05,632.29,632.97],[632.95,633.78,630.55,631.58],[631.59,632.94,630.77,630.82]],"g":"<g class=\"cd\" style=\"transform-origin:12px 76.0px\"><path d=\"M12 66.0V76.9\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"4\" y=\"66.3\" width=\"16\" height=\"9.7\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:36px 66.3px\"><path d=\"M36 46.9V67.0\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"28\" y=\"61.7\" width=\"16\" height=\"4.6\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:60px 61.7px\"><path d=\"M60 60.2V71.7\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"52\" y=\"61.7\" width=\"16\" height=\"2.5\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:84px 61.7px\"><path d=\"M84 39.6V85.1\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"76\" y=\"61.7\" width=\"16\" height=\"17.1\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:108px 78.8px\"><path d=\"M108 12.0V87.9\" stroke=\"#ff5a4e\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"26.2\" width=\"16\" height=\"52.6\" rx=\"3\" fill=\"#ff5a4e\"/></g><g class=\"cd\" style=\"transform-origin:132px 26.1px\"><path d=\"M132 25.4V105.4\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"124\" y=\"26.1\" width=\"16\" height=\"78.3\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:156px 104.4px\"><path d=\"M156 91.2V114.8\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"148\" y=\"104.4\" width=\"16\" height=\"4.1\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:180px 108.9px\"><path d=\"M180 99.9V126.3\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"172\" y=\"108.9\" width=\"16\" height=\"16.6\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:204px 125.6px\"><path d=\"M204 123.2V145.5\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"196\" y=\"125.6\" width=\"16\" height=\"12.0\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:228px 137.7px\"><path d=\"M228 128.5V145.0\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"220\" y=\"137.7\" width=\"16\" height=\"3.5\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:252px 141.1px\"><path d=\"M252 130.9V158.1\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"244\" y=\"141.1\" width=\"16\" height=\"13.1\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:276px 154.3px\"><path d=\"M276 149.6V168.0\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"268\" y=\"154.3\" width=\"16\" height=\"7.8\" rx=\"3\" fill=\"#2fc77a\"/></g><g class=\"cd\" style=\"transform-origin:300px 162.1px\"><path d=\"M300 154.4V166.7\" stroke=\"#2fc77a\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><rect x=\"292\" y=\"162.1\" width=\"16\" height=\"4.4\" rx=\"3\" fill=\"#2fc77a\"/></g>","b":26.1,"o":22.5}]</script></div>
+<div class="npitch"><p class="pitch">AI 每小時掃一遍，美股、加密貨幣都看，你睡你的。</p>
+<a class="lbtn" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#141213" d="M12 2.6c5.6 0 10 3.6 10 8.1 0 1.8-.7 3.4-2.1 5-2.1 2.4-6.700000 5.3-7.900 5.8-1.100.5-.9-.3-.9-.6l.15-.9c0-.3.1-.7-.1-.9-.2-.3-.8-.4-1.2-.5C5.300 17.900 2 14.700 2 10.700c0-4.500 4.400-8.100 10-8.100z"/></svg><span><b>加 LINE，打「2」</b></span></a>
+<p class="fine">現在免費，要先辦一個合作的帳號，步驟在 LINE 裡一步一步寫。AI 也會看錯。</p></div>
+</div></section>
+
+<section class="gift" id="line" aria-labelledby="t2"><div class="wrap">
+<h2 id="t2"><i>加 LINE，</i><i>打幾個字就給你</i></h2>
+<ul class="keys" id="keys">
+<li class="k2"><span class="key" aria-hidden="true">2</span><span><b>打「2」，叫 AI 先幫你看盤</b><small>美股、加密貨幣，每小時掃一遍</small></span></li>
+<li><span class="key" aria-hidden="true">講義</span><span><b>打「講義」</b><small>看盤講義 4 本、175 頁</small></span></li>
+<li><span class="key" aria-hidden="true">工具包</span><span><b>打「工具包」</b><small>看盤、選股的免費工具 9 個</small></span></li>
+<li><span class="key" aria-hidden="true">1</span><span><b>打「1」</b><small>影片裡的工具，給你連結</small></span></li>
+</ul>
+<div class="how">
+<ol class="steps"><li>按下面加好友</li><li>傳上面其中一個</li><li>東西就給你</li></ol>
+<a class="lbtn" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#141213" d="M12 2.6c5.6 0 10 3.6 10 8.1 0 1.8-.7 3.4-2.1 5-2.1 2.4-6.700000 5.3-7.900 5.8-1.100.5-.9-.3-.9-.6l.15-.9c0-.3.1-.7-.1-.9-.2-.3-.8-.4-1.2-.5C5.300 17.900 2 14.700 2 10.700c0-4.500 4.400-8.100 10-8.100z"/></svg><span><b>加愷哥 LINE</b></span></a>
+<p class="who">講義、工具包、1 不用辦帳號。2 要先辦一個合作的帳號。</p>
+<div class="id"><span>打不開？在 LINE 搜尋 <b>@638ynqpl</b></span><button class="mini" type="button" data-copy="@638ynqpl"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span aria-live="polite">複製 ID</span></button></div>
+</div>
+</div></section>
+
 <section class="tools" aria-labelledby="t1"><div class="wrap">
 <div class="lead">
-<h2 id="t1">影片裡的工具，<i>自己拿</i></h2>
+<h2 class="h2" id="t1">影片裡的工具，<i>先玩再拿</i></h2>
 <form class="ask" role="search" id="f"><label for="q">打影片裡的關鍵字</label><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="照片、勞保、傳檔案"></form>
 </div>
 <p class="cnt" id="cnt" role="status">5 個，12/29 都打開看過，免費、不用登入。</p>
 <ul class="grid" id="grid">
-<li class="tool" data-k="模糊照片變清楚 inpaint-web 糊掉的照片放大 4 倍，還能把路人塗掉。 照片放大 模糊 清晰 糊 修圖 高清 去路人 塗掉 inpaint 放大 inpaintweb.lxfater.com"><div class="cv"><p class="big" style="--b:min(53.9cqw,118px)">4 倍</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>模糊照片</span><span>變清楚</span></h3></div></div><p class="nm">Inpaint-web</p><p class="one">糊掉的照片放大 4 倍，還能把路人塗掉。</p><ol class="st"><li>打開網站，選一張照片</li><li>按下面的「4 倍放大」，等它跑完</li><li>按「下載」存起來</li></ol><p class="nt">照片在你自己的電腦裡算，不用上傳。第一次要先下載約 70MB 的模型。多出來的細節是 AI 補的，證件別這樣用。介面是簡體字，右上角可以換英文。</p><div class="go"><a class="sw" href="https://inpaintweb.lxfater.com/" target="_blank" rel="noopener" aria-label="打開 Inpaint-web（inpaintweb.lxfater.com）"><span>打開網站<br><small>inpaintweb.lxfater.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhfc_gupf-O/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/28 那支影片</span></a></div></li>
-<li class="tool" data-k="38 年海上長出工廠 google earth 縮時 打地名，看那塊地從 1984 變到 2022 年。 縮時 地圖 衛星 空拍 以前 老家 工廠 海上 填海 google earth timelapse 變化 earthengine.google.com"><div class="cv"><p class="big" style="--b:min(41.4cqw,118px)">1984</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>38 年海上</span><span>長出工廠</span></h3></div></div><p class="nm">Google Earth 縮時</p><p class="one">打地名，看那塊地從 1984 變到 2022 年。</p><ol class="st"><li>按搜尋框右邊的 X，把數字清掉</li><li>打中文地名，像「淡水區」，點第一個</li><li>下面的年份會自己跑，看它怎麼變</li></ol><p class="nt">手機先按清單旁邊的小箭頭，把清單收起來。看街區很清楚，單棟房子會糊。</p><div class="go"><a class="sw" href="https://earthengine.google.com/timelapse/" target="_blank" rel="noopener" aria-label="打開 Google Earth 縮時（earthengine.google.com）"><span>打開網站<br><small>earthengine.google.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhc4TeABMIY/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/27 那支影片</span></a></div></li>
-<li class="tool" data-k="勞保晚領85 歲追上 勞保局 老年年金試算 晚一年領，每月多 4%，最多多 20%。 勞保 年金 退休 老年 試算 勞退 晚領 幾歲領 勞保局 bli.gov.tw"><div class="cv"><p class="big" style="--b:min(45.3cqw,118px)">+4%</p><div><p class="lb">免費工具</p><h3 class="ttl"><span>勞保晚領</span><span>85 歲追上</span></h3></div></div><p class="nm">勞保局 老年年金試算</p><p class="one">晚一年領，每月多 4%，最多多 20%。</p><ol class="st"><li>填出生年度（民國）和打算幾歲領</li><li>填平均投保薪資，還有年資</li><li>按「試算」，看每個月領多少</li></ol><p class="nt">例如投保 4 萬、年資 30 年：60 歲領每月 14,880，65 歲 18,600，70 歲 22,320。這是勞保年金，跟勞退個人專戶是兩筆錢，實際以勞保局核定為準。</p><div class="go"><a class="sw" href="https://www.bli.gov.tw/0100398.html" target="_blank" rel="noopener" aria-label="打開 勞保局 老年年金試算（bli.gov.tw）"><span>打開網站<br><small>bli.gov.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhaTYRvhGnZ/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/26 那支影片</span></a></div></li>
-<li class="tool" data-k="手機照片傳電腦 pairdrop iphone 傳 windows 也可以，不用裝程式。 傳檔案 傳照片 手機傳電腦 airdrop iphone windows android 檔案 wifi pairdrop pairdrop.net"><div class="cv"><p class="big" style="--b:min(49.0cqw,118px)">原檔</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>手機照片</span><span>傳電腦</span></h3></div></div><p class="nm">PairDrop</p><p class="one">iPhone 傳 Windows 也可以，不用裝程式。</p><ol class="st"><li>手機和電腦都打開這個網站</li><li>在手機上點電腦的圖示，選照片</li><li>電腦按「接受」</li></ol><p class="nt">兩台不在同一個 Wi-Fi，就按配對圖示，輸入六位數代碼。</p><div class="go"><a class="sw" href="https://pairdrop.net/" target="_blank" rel="noopener" aria-label="打開 PairDrop（pairdrop.net）"><span>打開網站<br><small>pairdrop.net</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhXuowOuBSm/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/25 那支影片</span></a></div></li>
-<li class="tool" data-k="台灣到底多大 the true size of 把台灣拖到別的國家上面，直接比。 台灣多大 台灣 地圖 國家 面積 比大小 大小 true size 世界地圖 thetruesize.com"><div class="cv"><p class="big" style="--b:min(24.0cqw,118px)">TAIWAN</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>台灣</span><span>到底多大</span></h3></div></div><p class="nm">The True Size Of</p><p class="one">把台灣拖到別的國家上面，直接比。</p><ol class="st"><li>按右上角的 Search</li><li>打英文國名，像 Taiwan，點第一個</li><li>按住那一塊，拖到別的國家上面</li></ol><p class="nt">手機也能拖。平常的地圖會把靠近南北極的地方畫大，拖一下就看得出來。</p><div class="go"><a class="sw" href="https://thetruesize.com/" target="_blank" rel="noopener" aria-label="打開 The True Size Of（thetruesize.com）"><span>打開網站<br><small>thetruesize.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhVJy40tw1D/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/24 那支影片</span></a></div></li>
-<li class="tool next"><div class="cv"><p class="big" style="--b:min(28cqw,122px)">明天</p><div><p class="lb">每天一個</p><h3 class="ttl"><span>下一個，</span><span>先追蹤才看得到</span></h3></div></div>
-<div class="go"><a class="sw" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener"><span>追蹤愷哥 IG</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li id="t-photo" class="tool new" data-k="模糊照片變清楚 inpaint-web 糊掉的照片放大 4 倍，還能把路人塗掉。 照片放大 模糊 清晰 糊 修圖 高清 去路人 塗掉 inpaint 放大 inpaintweb.lxfater.com"><div class="play"><div class="toy t-photo" data-toy="photo" tabindex="0" role="slider" aria-label="往右拖，把照片變清楚" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><svg class="art soft" viewBox="0 -130 200 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="-140" width="200" height="390" fill="#39414a"/><path d="M0 28Q52 62 100 36T200 34" fill="none" stroke="#161a1e" stroke-width="1.4"/><g fill="#ffd27a"><circle cx="14" cy="39" r="3.2"/><circle cx="39" cy="35" r="3.2"/><circle cx="64" cy="43" r="3.2"/><circle cx="89" cy="39" r="3.2"/><circle cx="114" cy="35" r="3.2"/><circle cx="139" cy="43" r="3.2"/><circle cx="164" cy="39" r="3.2"/><circle cx="189" cy="35" r="3.2"/></g><rect y="190" width="200" height="60" fill="#7a5a45"/><path d="M0 190H200M0 214H200M46 190V214M130 214V250" stroke="#4a3428" stroke-width="2"/><path d="M52 194C48 146 70 128 100 128s52 18 48 66Z" fill="#e8953f"/><path d="M82 140q18 24 36 0q4 34-18 54q-22-20-18-54Z" fill="#fbead2"/><path d="M56 108L58 52L88 74ZM144 108L142 52L112 74Z" fill="#e8953f"/><path d="M62 92L63 63L80 76ZM138 92L137 63L120 76Z" fill="#f3b7a2"/><ellipse cx="100" cy="108" rx="49" ry="43" fill="#f0a24a"/><ellipse cx="100" cy="127" rx="27" ry="19" fill="#fdf0dc"/><g stroke="#b9621f" stroke-width="3" stroke-linecap="round" fill="none"><path d="M78 78q-1.6 8 -2.4 15"/><path d="M89 78q-0.8 8 -1.2 15"/><path d="M100 78q0.0 8 0.0 15"/><path d="M111 78q0.8 8 1.2 15"/><path d="M122 78q1.6 8 2.4 15"/><path d="M78 84q-1.6 8 -2.4 15"/><path d="M89 84q-0.8 8 -1.2 15"/><path d="M100 84q0.0 8 0.0 15"/><path d="M111 84q0.8 8 1.2 15"/><path d="M122 84q1.6 8 2.4 15"/></g><g fill="#e9f08a" stroke="#241a14" stroke-width="2"><ellipse cx="80" cy="105" rx="9.5" ry="11"/><ellipse cx="120" cy="105" rx="9.5" ry="11"/></g><g fill="#1a120e"><ellipse cx="80" cy="106" rx="3.6" ry="8.5"/><ellipse cx="120" cy="106" rx="3.6" ry="8.5"/></g><g fill="#fff"><circle cx="83" cy="101" r="2.6"/><circle cx="123" cy="101" r="2.6"/></g><path d="M95 119h10l-5 6Z" fill="#c9605a"/><path d="M100 125q-2 8-10 6M100 125q2 8 10 6" fill="none" stroke="#5a3420" stroke-width="1.6" stroke-linecap="round"/><g stroke="#fff6e6" stroke-width=".9" stroke-linecap="round" fill="none"><path d="M76 124Q52 118 30 119M76 129Q54 129 33 136M78 133Q60 140 44 151M124 124Q148 118 170 119M124 129Q146 129 167 136M122 133Q140 140 156 151"/></g></svg><div class="rv"><div class="in"><svg class="art sharp" viewBox="0 -130 200 380" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="-140" width="200" height="390" fill="#39414a"/><path d="M0 28Q52 62 100 36T200 34" fill="none" stroke="#161a1e" stroke-width="1.4"/><g fill="#ffd27a"><circle cx="14" cy="39" r="3.2"/><circle cx="39" cy="35" r="3.2"/><circle cx="64" cy="43" r="3.2"/><circle cx="89" cy="39" r="3.2"/><circle cx="114" cy="35" r="3.2"/><circle cx="139" cy="43" r="3.2"/><circle cx="164" cy="39" r="3.2"/><circle cx="189" cy="35" r="3.2"/></g><rect y="190" width="200" height="60" fill="#7a5a45"/><path d="M0 190H200M0 214H200M46 190V214M130 214V250" stroke="#4a3428" stroke-width="2"/><path d="M52 194C48 146 70 128 100 128s52 18 48 66Z" fill="#e8953f"/><path d="M82 140q18 24 36 0q4 34-18 54q-22-20-18-54Z" fill="#fbead2"/><path d="M56 108L58 52L88 74ZM144 108L142 52L112 74Z" fill="#e8953f"/><path d="M62 92L63 63L80 76ZM138 92L137 63L120 76Z" fill="#f3b7a2"/><ellipse cx="100" cy="108" rx="49" ry="43" fill="#f0a24a"/><ellipse cx="100" cy="127" rx="27" ry="19" fill="#fdf0dc"/><g stroke="#b9621f" stroke-width="3" stroke-linecap="round" fill="none"><path d="M78 78q-1.6 8 -2.4 15"/><path d="M89 78q-0.8 8 -1.2 15"/><path d="M100 78q0.0 8 0.0 15"/><path d="M111 78q0.8 8 1.2 15"/><path d="M122 78q1.6 8 2.4 15"/><path d="M78 84q-1.6 8 -2.4 15"/><path d="M89 84q-0.8 8 -1.2 15"/><path d="M100 84q0.0 8 0.0 15"/><path d="M111 84q0.8 8 1.2 15"/><path d="M122 84q1.6 8 2.4 15"/></g><g fill="#e9f08a" stroke="#241a14" stroke-width="2"><ellipse cx="80" cy="105" rx="9.5" ry="11"/><ellipse cx="120" cy="105" rx="9.5" ry="11"/></g><g fill="#1a120e"><ellipse cx="80" cy="106" rx="3.6" ry="8.5"/><ellipse cx="120" cy="106" rx="3.6" ry="8.5"/></g><g fill="#fff"><circle cx="83" cy="101" r="2.6"/><circle cx="123" cy="101" r="2.6"/></g><path d="M95 119h10l-5 6Z" fill="#c9605a"/><path d="M100 125q-2 8-10 6M100 125q2 8 10 6" fill="none" stroke="#5a3420" stroke-width="1.6" stroke-linecap="round"/><g stroke="#fff6e6" stroke-width=".9" stroke-linecap="round" fill="none"><path d="M76 124Q52 118 30 119M76 129Q54 129 33 136M78 133Q60 140 44 151M124 124Q148 118 170 119M124 129Q146 129 167 136M122 133Q140 140 156 151"/></g></svg></div></div><div class="cut" aria-hidden="true"><i class="cl"><i class="mk"></i></i></div><span class="chip l">清楚</span><span class="chip r">原本</span><div class="lens" aria-hidden="true"><svg class="art zoom" viewBox="56 78 88 88" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect y="-140" width="200" height="390" fill="#39414a"/><path d="M0 28Q52 62 100 36T200 34" fill="none" stroke="#161a1e" stroke-width="1.4"/><g fill="#ffd27a"><circle cx="14" cy="39" r="3.2"/><circle cx="39" cy="35" r="3.2"/><circle cx="64" cy="43" r="3.2"/><circle cx="89" cy="39" r="3.2"/><circle cx="114" cy="35" r="3.2"/><circle cx="139" cy="43" r="3.2"/><circle cx="164" cy="39" r="3.2"/><circle cx="189" cy="35" r="3.2"/></g><rect y="190" width="200" height="60" fill="#7a5a45"/><path d="M0 190H200M0 214H200M46 190V214M130 214V250" stroke="#4a3428" stroke-width="2"/><path d="M52 194C48 146 70 128 100 128s52 18 48 66Z" fill="#e8953f"/><path d="M82 140q18 24 36 0q4 34-18 54q-22-20-18-54Z" fill="#fbead2"/><path d="M56 108L58 52L88 74ZM144 108L142 52L112 74Z" fill="#e8953f"/><path d="M62 92L63 63L80 76ZM138 92L137 63L120 76Z" fill="#f3b7a2"/><ellipse cx="100" cy="108" rx="49" ry="43" fill="#f0a24a"/><ellipse cx="100" cy="127" rx="27" ry="19" fill="#fdf0dc"/><g stroke="#b9621f" stroke-width="3" stroke-linecap="round" fill="none"><path d="M78 78q-1.6 8 -2.4 15"/><path d="M89 78q-0.8 8 -1.2 15"/><path d="M100 78q0.0 8 0.0 15"/><path d="M111 78q0.8 8 1.2 15"/><path d="M122 78q1.6 8 2.4 15"/><path d="M78 84q-1.6 8 -2.4 15"/><path d="M89 84q-0.8 8 -1.2 15"/><path d="M100 84q0.0 8 0.0 15"/><path d="M111 84q0.8 8 1.2 15"/><path d="M122 84q1.6 8 2.4 15"/></g><g fill="#e9f08a" stroke="#241a14" stroke-width="2"><ellipse cx="80" cy="105" rx="9.5" ry="11"/><ellipse cx="120" cy="105" rx="9.5" ry="11"/></g><g fill="#1a120e"><ellipse cx="80" cy="106" rx="3.6" ry="8.5"/><ellipse cx="120" cy="106" rx="3.6" ry="8.5"/></g><g fill="#fff"><circle cx="83" cy="101" r="2.6"/><circle cx="123" cy="101" r="2.6"/></g><path d="M95 119h10l-5 6Z" fill="#c9605a"/><path d="M100 125q-2 8-10 6M100 125q2 8 10 6" fill="none" stroke="#5a3420" stroke-width="1.6" stroke-linecap="round"/><g stroke="#fff6e6" stroke-width=".9" stroke-linecap="round" fill="none"><path d="M76 124Q52 118 30 119M76 129Q54 129 33 136M78 133Q60 140 44 151M124 124Q148 118 170 119M124 129Q146 129 167 136M122 133Q140 140 156 151"/></g></svg></div><i class="flash" aria-hidden="true"></i><div class="oh" role="status"><b>哦！清楚了</b><small>連鬍鬚都數得出來</small></div><span class="hint">往右拖</span></div><span class="demo">示意</span></div><div class="txt"><p class="lb">免費網站</p><h3><span>模糊照片</span><span>變清楚</span></h3><p class="nm">Inpaint-web</p><p class="one">糊掉的照片放大 4 倍，還能把路人塗掉。</p><details><summary>三步怎麼用</summary><ol class="st"><li>打開網站，選一張照片</li><li>按下面的「4 倍放大」，等它跑完</li><li>按「下載」存起來</li></ol><p class="nt">照片在你自己的電腦裡算，不用上傳。第一次要先下載約 70MB 的模型。多出來的細節是 AI 補的，證件別這樣用。介面是簡體字，右上角可以換英文。</p></details><div class="act"><a class="sw go-site" href="https://inpaintweb.lxfater.com/" target="_blank" rel="noopener" aria-label="打開 Inpaint-web（inpaintweb.lxfater.com）"><span>打開網站</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><p class="host">inpaintweb.lxfater.com</p><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhfc_gupf-O/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/28 那支</span></a></div></div></li>
+<li id="t-timelapse" class="tool" data-k="38 年海上長出工廠 google earth 縮時 打地名，看那塊地從 1984 變到 2022 年。 縮時 地圖 衛星 空拍 以前 老家 工廠 海上 填海 google earth timelapse 變化 earthengine.google.com"><div class="play"><div class="toy t-time" data-toy="time" tabindex="0" role="slider" aria-label="拖年份，看海上長出工廠" aria-valuemin="1984" aria-valuemax="2022" aria-valuenow="2022"><svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="250" fill="#56717d"/><g fill="none" stroke="#8fa8b1" stroke-width="1.5" stroke-linecap="round"><path d="M150 190q6-4 12 0t12 0"/><path d="M20 196q6-4 12 0t12 0"/><path d="M96 204q6-4 12 0t12 0"/><path d="M170 70q6-4 12 0t12 0"/><path d="M164 166q6-4 12 0t12 0"/><path d="M40 178q6-4 12 0t12 0"/></g><path d="M0 0H200V52C168 66 150 54 118 70S60 66 0 84Z" fill="#7d8a6c"/><path d="M0 84C60 66 86 86 118 70S168 66 200 52" fill="none" stroke="#e8ddc2" stroke-width="3"/><g class="in" data-at="0.04"><path d="M0 74L62 82L58 122L0 132Z" fill="#c9bfa8" stroke="#efe6cf" stroke-width="2" stroke-linejoin="round"/></g><g class="in" data-at="0.12"><path d="M62 82L122 88L116 128L58 122Z" fill="#c9bfa8" stroke="#efe6cf" stroke-width="2" stroke-linejoin="round"/></g><g class="in" data-at="0.2"><path d="M58 122L116 128L112 168L44 160Z" fill="#c9bfa8" stroke="#efe6cf" stroke-width="2" stroke-linejoin="round"/></g><g class="in" data-at="0.28"><path d="M122 88L182 96L172 138L116 128Z" fill="#c9bfa8" stroke="#efe6cf" stroke-width="2" stroke-linejoin="round"/></g><g class="in" data-at="0.36"><path d="M116 128L172 138L164 176L112 168Z" fill="#c9bfa8" stroke="#efe6cf" stroke-width="2" stroke-linejoin="round"/></g><g class="in" data-at="0.4"><path d="M2 130L60 120L176 138M62 82L44 160M122 88L112 168" fill="none" stroke="#6b6061" stroke-width="3"/></g><g class="up" data-at="0.3"><path d="M14 98h34v16h-34Z" fill="#8f8584"/><path d="M14 98l5-6h34l-5 6Z" fill="#f6e7cf"/><path d="M48 98l5-6v16l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.42"><path d="M70 104h38v18h-38Z" fill="#8f8584"/><path d="M70 104l5-6h38l-5 6Z" fill="#ffb066"/><path d="M108 104l5-6v18l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.5"><path d="M66 138h36v16h-36Z" fill="#8f8584"/><path d="M66 138l5-6h36l-5 6Z" fill="#f6e7cf"/><path d="M102 138l5-6v16l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.58"><path d="M130 112h30v16h-30Z" fill="#8f8584"/><path d="M130 112l5-6h30l-5 6Z" fill="#ffb066"/><path d="M160 112l5-6v16l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.66"><path d="M122 146h34v18h-34Z" fill="#8f8584"/><path d="M122 146l5-6h34l-5 6Z" fill="#f6e7cf"/><path d="M156 146l5-6v18l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.72"><path d="M16 116h26v9h-26Z" fill="#8f8584"/><path d="M16 116l5-6h26l-5 6Z" fill="#f6e7cf"/><path d="M42 116l5-6v9l-5 6Z" fill="#5e5354"/></g><g class="up" data-at="0.62"><path d="M88 136h8v-34h-8Z" fill="#ece3e1"/><path d="M88 102h8v7h-8Z" fill="#ff7a1a"/><circle cx="96" cy="92" r="6" fill="#fff" opacity=".8"/><circle cx="106" cy="84" r="8" fill="#fff" opacity=".6"/></g><g class="up" data-at="0.74"><path d="M104 138h8v-34h-8Z" fill="#ece3e1"/><path d="M104 104h8v7h-8Z" fill="#ff7a1a"/><circle cx="112" cy="94" r="6" fill="#fff" opacity=".8"/><circle cx="122" cy="86" r="8" fill="#fff" opacity=".6"/></g><g class="up" data-at="0.86"><path d="M142 160h8v-34h-8Z" fill="#ece3e1"/><path d="M142 126h8v7h-8Z" fill="#ff7a1a"/><circle cx="150" cy="116" r="6" fill="#fff" opacity=".8"/><circle cx="160" cy="108" r="8" fill="#fff" opacity=".6"/></g><g class="up" data-at="0.8"><ellipse cx="150" cy="134" rx="9" ry="6" fill="#f6e7cf"/><ellipse cx="150" cy="131" rx="9" ry="5" fill="#fff"/><ellipse cx="166" cy="122" rx="9" ry="6" fill="#f6e7cf"/><ellipse cx="166" cy="119" rx="9" ry="5" fill="#fff"/></g><g class="in" data-at="0.9"><path d="M30 160l34 4-4 9-26-3Z" fill="#ff7a1a"/><path d="M42 160v-9h9v10" fill="#fff"/></g></svg><b class="num" data-out>2022</b><figure class="pip" aria-hidden="true"><svg viewBox="0 30 200 180" preserveAspectRatio="xMidYMid slice"><rect width="200" height="250" fill="#56717d"/><g fill="none" stroke="#8fa8b1" stroke-width="3" stroke-linecap="round"><path d="M150 190q6-4 12 0t12 0"/><path d="M20 196q6-4 12 0t12 0"/><path d="M96 204q6-4 12 0t12 0"/><path d="M170 70q6-4 12 0t12 0"/><path d="M164 166q6-4 12 0t12 0"/><path d="M40 178q6-4 12 0t12 0"/></g><path d="M0 0H200V52C168 66 150 54 118 70S60 66 0 84Z" fill="#7d8a6c"/><path d="M0 84C60 66 86 86 118 70S168 66 200 52" fill="none" stroke="#e8ddc2" stroke-width="5"/></svg><figcaption>1984</figcaption></figure><i class="flash" aria-hidden="true"></i><div class="oh" role="status"><b>哦！海不見了</b><small>海上長出工廠</small></div><div class="trk" aria-hidden="true"><i class="fill"></i><i class="kb"></i></div><span class="hint">往右拖年份</span></div><span class="demo">示意</span></div><div class="txt"><p class="lb">免費網站</p><h3><span>38 年海上</span><span>長出工廠</span></h3><p class="nm">Google Earth 縮時</p><p class="one">打地名，看那塊地從 1984 變到 2022 年。</p><details><summary>三步怎麼用</summary><ol class="st"><li>按搜尋框右邊的 X，把數字清掉</li><li>打中文地名，像「淡水區」，點第一個</li><li>下面的年份會自己跑，看它怎麼變</li></ol><p class="nt">手機先按清單旁邊的小箭頭，把清單收起來。看街區很清楚，單棟房子會糊。</p></details><div class="act"><a class="sw go-site" href="https://earthengine.google.com/timelapse/" target="_blank" rel="noopener" aria-label="打開 Google Earth 縮時（earthengine.google.com）"><span>打開網站</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><p class="host">earthengine.google.com</p><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhc4TeABMIY/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/27 那支</span></a></div></div></li>
+<li id="t-labor" class="tool" data-k="勞保幾歲領差很多 勞保局 老年年金試算 晚一年領，每月多 4%，最多多 20%。 勞保 年金 退休 老年 試算 勞退 晚領 幾歲領 勞保局 bli.gov.tw"><div class="play"><div class="toy t-labor" data-toy="labor" tabindex="0" role="slider" aria-label="拖幾歲開始領勞保年金" aria-valuemin="60" aria-valuemax="70" aria-valuenow="70" aria-valuetext="70 歲開始領，每月 22,320 元"><span class="age"><b data-age>70</b> 歲開始領</span><p class="sum"><b class="num" data-out>22,320</b><small>元／月</small></p><div class="piles" aria-hidden="true"><div class="pile ref"><em>65 歲</em><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class=off></i><i class=off></i></span></div><div class="pile you"><em data-em>你選</em><span><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div><i class="flash" aria-hidden="true"></i><div class="oh" role="status"><b>哦！多 3,720</b><small>活過 95 歲才追上</small></div><span class="eg">例子：投保薪資 4 萬、年資 30 年</span><div class="trk" aria-hidden="true"><i class="fill"></i><i class="kb"></i></div><span class="hint">拖歲數</span></div><span class="demo">示意</span></div><div class="txt"><p class="lb">免費工具</p><h3><span>勞保幾歲領</span><span>差很多</span></h3><p class="nm">勞保局 老年年金試算</p><p class="one">晚一年領，每月多 4%，最多多 20%。</p><p class="src">金額用第 2 式（投保薪資 × 年資 × 1.55%）。展延每年多 4%、提前每年少 4%，最多 5 年。65 歲是民國 51 年次以後。依勞保局<a href="https://www.bli.gov.tw/0100398.html" target="_blank" rel="noopener">試算頁</a>和<a href="https://www.bli.gov.tw/0019821.html" target="_blank" rel="noopener">請領年齡表</a>，12/29 讀。</p><details><summary>三步怎麼用</summary><ol class="st"><li>填出生年度（民國）和打算幾歲領</li><li>填平均投保薪資，還有年資</li><li>按「試算」，看每個月領多少</li></ol><p class="nt">例如投保 4 萬、年資 30 年：60 歲領每月 14,880，65 歲 18,600，70 歲 22,320。總共領到的錢，60 歲領和 65 歲領到 85 歲打平，65 歲領和 70 歲領到 95 歲打平。這是勞保年金，跟勞退個人專戶是兩筆錢，實際以勞保局核定為準。</p></details><div class="act"><a class="sw go-site" href="https://www.bli.gov.tw/0100398.html" target="_blank" rel="noopener" aria-label="打開 勞保局 老年年金試算（bli.gov.tw）"><span>打開網站</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><p class="host">bli.gov.tw</p><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhaTYRvhGnZ/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/26 那支</span></a></div></div></li>
+<li id="t-pairdrop" class="tool" data-k="手機照片傳電腦 pairdrop iphone 傳 windows 也可以，不用裝程式。 傳檔案 傳照片 手機傳電腦 airdrop iphone windows android 檔案 wifi pairdrop pairdrop.net"><div class="play"><div class="toy t-send done" data-toy="send" tabindex="0" role="button" aria-label="把照片從手機傳到電腦"><div class="phone" aria-hidden="true"><i></i></div><div class="pc" aria-hidden="true"><div class="scr"><div class="got"><svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#57b3c9"/><circle cx="44" cy="16" r="8" fill="#ffd27a"/><path d="M0 46L20 24L36 42L44 34L60 50V60H0Z" fill="#3f6b53"/><path d="M0 52Q18 44 34 52T60 52V60H0Z" fill="#e6dedd"/></svg></div></div><div class="base"></div></div><div class="pic" aria-hidden="true"><svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" fill="#57b3c9"/><circle cx="44" cy="16" r="8" fill="#ffd27a"/><path d="M0 46L20 24L36 42L44 34L60 50V60H0Z" fill="#3f6b53"/><path d="M0 52Q18 44 34 52T60 52V60H0Z" fill="#e6dedd"/></svg></div><i class="flash" aria-hidden="true"></i><div class="oh" role="status"><b>哦！原檔到了</b><small>不用裝任何程式</small></div><span class="hint">把照片拖到電腦</span></div><span class="demo">示意</span></div><div class="txt"><p class="lb">免費網站</p><h3><span>手機照片</span><span>傳電腦</span></h3><p class="nm">PairDrop</p><p class="one">iPhone 傳 Windows 也可以，不用裝程式。</p><details><summary>三步怎麼用</summary><ol class="st"><li>手機和電腦都打開這個網站</li><li>在手機上點電腦的圖示，選照片</li><li>電腦按「接受」</li></ol><p class="nt">兩台不在同一個 Wi-Fi，就按配對圖示，輸入六位數代碼。</p></details><div class="act"><a class="sw go-site" href="https://pairdrop.net/" target="_blank" rel="noopener" aria-label="打開 PairDrop（pairdrop.net）"><span>打開網站</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><p class="host">pairdrop.net</p><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhXuowOuBSm/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/25 那支</span></a></div></div></li>
+<li id="t-truesize" class="tool" data-k="台灣到底多大 the true size of 把台灣拖到別的國家上面，直接比。 台灣多大 台灣 地圖 國家 面積 比大小 大小 true size 世界地圖 thetruesize.com"><div class="play"><div class="toy t-size" data-toy="size" tabindex="0" role="application" aria-label="拖台灣，疊到別的國家上面。也可以用方向鍵"><svg class="art" viewBox="0 0 200 250" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><g transform="translate(122 124)"><path class="land" data-c="荷蘭" d="M39.7 -42.5L39.5 -43.6L38.3 -44L35.7 -45.6L34.9 -48.6L34 -49.3L31.8 -49.6L26.5 -48.8L22.4 -47.4L21.5 -47.9L14.9 -47.6L8.4 -44.8L7.6 -44.2L6.1 -43.8L2.8 -40.8L1.3 -36.3L-0.2 -35.8L-5.5 -31.1L-7.7 -30.4L-9.2 -29.3L-11 -29.5L-11.6 -30.2L-11.2 -31.3L-13 -31.6L-13.4 -30.5L-13.7 -27.7L-14.7 -25.3L-16.3 -14.7L-18.3 -8.4L-20.6 -4.3L-23.4 -0.3L-26.6 3.6L-27.4 4.2L-29.4 4.3L-28.8 7.2L-29.1 8.2L-28 9.6L-30.6 9.5L-32.9 10.6L-32.7 11.6L-30.2 10.8L-29 11.8L-28.2 14.2L-26.6 14.7L-25.8 15.4L-27.3 15.9L-27.3 17.1L-26.7 17.8L-25.5 17.9L-25.1 18.9L-26.3 18.2L-28.3 18.1L-30.1 18.9L-27.8 20.9L-26.4 20.9L-23.8 21.9L-23.1 23.2L-23.4 24.1L-25.3 24.4L-27.4 24.1L-28.5 21.9L-29.4 21L-32.7 20.4L-31.9 19.6L-32.5 18.7L-33.2 18.1L-39.7 18.7L-42 20.2L-42.2 21.1L-40.3 23.7L-38.6 24.2L-36.8 23.9L-33.7 26.2L-32 25.6L-30.8 23.8L-27.3 25.6L-25.3 25.6L-24.5 25.1L-23.9 27L-21 27.7L-20.4 26.8L-21.2 25.5L-21 24.5L-18.9 23.1L-17.8 23.3L-18 24.8L-15.6 25.2L-13.3 22.7L-12.2 22.4L-11.2 23L-11.4 24.7L-12.6 25.4L-9.3 26.1L-8.2 25.4L-7 23.1L-5.9 23.6L-5.4 24.4L-5.8 25.6L-5.7 26.7L-4.9 27.6L-4.5 29L-2.8 29.2L-2.4 31L1.5 31L3.4 29.9L4.8 30.9L5.1 32.4L7.6 33.9L9.3 33.7L10.4 34.9L11.5 34.8L11.3 36.1L11.8 36.7L11.1 37.5L10.2 38.4L10.3 39.6L9 42L9 43.7L6.8 45.9L7.2 47.2L8.6 47.9L8.3 49.2L9.2 49.5L9.7 48.8L10.6 49.6L15.2 49.6L14.6 48L15.5 46.3L16.6 45.9L16.6 44.5L15.3 43.1L15.4 41.4L13.7 41.3L12.5 41.8L12 38.9L13.5 39.4L14.9 37.7L18.6 34.9L18.9 33.9L17.2 34.5L16.6 32.7L18.7 28.8L19.7 27.8L20 26.3L19.9 23.7L19.7 21.8L17.3 18.7L17.6 16.9L16 16.2L15.5 15.5L15.8 14.5L13.9 13.7L14.5 12.8L13.7 10.9L17.2 9.2L18.8 9.6L17.4 8.1L18.2 7.6L20.4 8.9L21.8 9.5L23 9.8L23.9 10.2L23.8 9L25.8 9.4L27.3 8.4L29.5 7.6L31.5 7.6L33.6 5.3L32.9 3.8L30.6 2.6L31.4 1.4L32.2 0.1L34.1 -0.3L35.3 -2L36.3 -2.4L37.5 -4L38.5 -4.6L38.2 -6.6L38.8 -8.2L39 -9.5L37.3 -12.6L35.6 -12L31.5 -13.1L30.5 -16L32.1 -16.6L31.2 -17.5L31.2 -18.8L31.9 -19.4L34.8 -19.6L38.3 -19.1L38.7 -19.8L39.3 -26.3L39.7 -27.4L41.5 -30.3L42.2 -32.7L42.1 -36.6L41.8 -37.8L42.3 -39.5L42.3 -41.7ZM-44.3 28.1L-44.4 29.9L-43.5 31.4L-42.1 31.8L-41.1 31.7L-41 30.4L-38.6 29.9L-34.9 31.1L-34.7 32.4L-34.1 33L-31 32.8L-27.1 30.5L-25.1 28.4L-24.8 27L-25.7 26.7L-26.3 27.4L-28.2 26.9L-29.2 25.7L-30.2 25.5L-30.8 26.9L-33.6 27.9L-35.3 27.7L-40.2 25.2L-44.5 26.7ZM-30.7 13.5L-34 13.1L-36 13.4L-36.8 13.9L-36.9 15.1L-36.1 15.7L-34.1 14.8L-32.4 16L-32 17L-30.7 17.6L-28.6 17.3L-27.6 16.5L-29 15.4ZM-9.3 -37.1L-9.8 -38.8L-10.5 -39.6L-11.6 -37.6L-13.2 -35.8L-13.8 -33.8L-13.4 -32.9L-12.6 -32.5L-11.3 -33.7L-9.7 -35.5L-9.2 -36.6ZM-1.6 -47.6L-3.2 -46.8L-2.5 -45.7L3.3 -47.7L5.4 -48.6L6 -49.4L2.3 -48.5ZM7.2 -49.7L8.1 -48.5L9.7 -49.1L12.1 -49.1L14.3 -49.6L13.4 -50.1L8 -49.9ZM18.1 -50.4L18.3 -49.4L23 -51.1L22.3 -51.6L20.1 -51.4ZM-9.3 -40.5L-6.4 -43.4L-4.9 -44.1L-6 -44.2L-7.5 -43.4L-10 -40.8Z"/><path class="land no" data-c="瑞士" d="M56.5 -4.6L54.5 -6.8L52.9 -5.6L52.4 -4.1L50.9 -4.1L50 -2.1L47.8 -1.3L46.1 -2L45.2 -2.9L41.8 -4.2L41.7 -6.9L36.7 -9L34 -8.8L31.8 -9.3L32.7 -10.9L32 -13.4L32.1 -14.6L32.5 -15.9L34.6 -18.9L35 -20.1L35.9 -21.4L36.2 -23.5L34.6 -24.5L33.6 -26.5L26.7 -30.7L24.8 -30.9L20.3 -31.8L18.5 -30.9L16.9 -30.9L15.8 -31.9L14.8 -33.3L13.9 -32.6L12.7 -32.4L12.3 -33.4L12.8 -34.3L11.9 -34.7L10.9 -35.9L10.2 -34.6L9.8 -36L8.7 -36.2L6.4 -34.9L5.7 -33.4L4.6 -32.5L4.5 -31.3L6.2 -30.4L9 -31.2L10 -30.9L9.3 -30.3L9.3 -28.9L7.8 -29.7L6.3 -29.1L6 -28.3L3.6 -28.2L2.4 -28.6L2 -29.5L0.6 -29.7L-0.8 -29.5L-3.1 -27.7L-4.2 -27.5L-7.5 -27.5L-7.9 -28.4L-9.8 -28.7L-11.2 -27.3L-13.3 -26.8L-15.1 -27.6L-14.2 -27.9L-13.8 -28.8L-16.6 -28L-18.3 -26.8L-17.8 -25.8L-18.3 -25L-20 -24.9L-19.6 -23.9L-20.2 -23L-24.5 -22.2L-26.2 -23.2L-25.9 -24.8L-30.2 -25.2L-31.1 -24.8L-30.7 -23.5L-32.3 -22.5L-33.4 -20.9L-33.8 -19.9L-30.3 -20.4L-29.3 -19.4L-31.5 -17.6L-31.5 -15.9L-33.3 -14.6L-36.1 -11.6L-36.8 -10.7L-38.2 -9.8L-38.3 -8.5L-38.9 -7.7L-40.5 -6.4L-44.4 -4.9L-44.8 -3.6L-44.3 -1.7L-45.1 0.3L-44.8 1.8L-47.1 3.8L-48.9 4.8L-52.6 8.3L-51.9 9.5L-54 12.4L-53.9 13.8L-52.9 15.2L-52.2 16.5L-53 18.7L-53.3 20.7L-54.5 20.8L-56.6 21.9L-56 23.4L-56.6 24.9L-54.9 24.3L-52.9 24.6L-48.5 20.9L-49.6 19.9L-50.2 18.2L-48.8 16L-48 15.3L-45.6 14.8L-43.4 13.3L-40.1 13L-36.4 14L-35.8 14.5L-35.9 15.9L-36.7 17L-34.8 19.8L-36.1 22.9L-36.3 24.1L-33.7 25.6L-34.2 26.6L-34.2 27.9L-32.6 27.9L-30.7 29.9L-30.1 32.1L-28.7 33.7L-26.6 34.2L-23.2 32.9L-21.3 33.1L-17.8 31.3L-16.8 30.3L-14.3 30.9L-13 32.3L-9.5 32.8L-9.1 31.9L-8.5 31.2L-7.9 30.4L-5.6 29.7L-5 28.6L-4.7 26.4L-3.6 26L-2.5 25L-2 23.9L-2 22.5L-3.5 20.4L-0.4 18.4L0.8 16.7L1.8 16.1L1.9 14.9L2.7 13.8L4.7 13.1L5.9 14.6L5.3 19.6L5.7 21.1L7.5 22.1L9.8 25.2L11.7 26.2L12.9 25.7L13.5 26.3L15 26.4L15.7 27.3L14 30.3L16.6 31.6L17.6 34L17.3 36.1L18.3 35.7L19.9 36.2L20.7 35.3L21.4 33.4L20.1 32.4L19.4 31L20.3 29.9L19.8 28.7L21.3 27.4L21.7 25.3L22.1 24.6L23.9 23.4L24.4 22.2L25.5 21.2L26.8 17.6L26.4 14.4L25.8 13.7L26.5 11.9L28.2 11.3L29.5 12.6L30.8 11.5L31 16L32 16.6L32.5 17.9L33.3 18.7L36.8 19L37.7 18.3L37.7 17.2L39.2 17.3L41.3 16.3L42.9 16.1L44.1 16.7L44.4 18.8L45.8 20.2L46.1 21.6L48 21.2L49 20.1L47.6 18.4L47.3 17.3L48.5 14.9L46 13.8L46.1 12.6L45.8 10.2L46.8 9L47.2 7.6L49.8 6.7L50.9 7.1L50.9 8.6L52.4 9.5L56.2 10L56.7 8.5L56.5 6.8L54.9 6.3L54.3 5.1L54.9 4L55 2.7L55.8 2L55.5 0.4L56.2 -0.4L56.4 -1.9Z"/><path class="land no" data-c="比利時" d="M-44.2 -18.5L-43 -17.1L-43.7 -15.3L-43.3 -13.7L-43.5 -12.8L-42.7 -11.8L-41 -11.5L-38.8 -8.3L-36.5 -7.4L-35.5 -8.8L-34.5 -9.6L-31.4 -10.6L-29.4 -8.1L-28.4 -7.4L-28.1 -6.5L-27.7 -2.7L-27.5 -1.2L-26.8 -0.4L-25.4 0.2L-22.7 -0.9L-22.5 0.1L-19.6 0.7L-18.8 1.8L-18.4 6.4L-17.6 7.2L-16.7 5.8L-14.2 5.5L-12.9 6.2L-10.4 5.5L-8.2 7.3L-7.6 8.7L-6.7 8.1L-5.9 8.7L-6.9 10.6L-7.5 13.4L-6.3 13.5L-5.6 15.9L-7.3 17.2L-7.2 19L-5.8 19.8L-4 19.6L-0.3 20.6L4.9 18.5L5.2 17.5L5.5 15L8 12.5L9.7 12.7L9.7 15L8.8 15.8L7.8 19.7L9.3 20.6L9.6 22.1L9 23.5L9.4 24.3L9.4 25.7L12.2 25.6L13.5 26.7L14.8 27.2L16.8 29.6L18.9 29.4L19.9 30.5L19.7 31.8L20.4 32.3L22.3 32.7L23.4 34.7L23.5 36.5L25.7 35.6L27 35.9L27.4 35.1L29.5 35.3L30.3 34.6L31.4 35L32.4 34.2L33.6 31.2L32.7 30.3L32.9 29.1L31.7 28.3L31.1 26.4L29.9 25.4L30.1 24L30.6 23.3L29.6 22.4L30.7 20.1L31.9 18.9L32.4 17.4L32.5 16.4L33.1 15.7L33.3 14.6L34.9 13.4L35.4 12L36.2 11.7L36.6 12.5L38.2 12.3L38.7 13.5L39.1 12.1L40.1 11.5L39.7 10.3L40.7 9.2L42.6 8.3L42.9 7L44.7 6.9L44.2 4.6L44.5 2.2L43.8 1.1L42.2 0L41.1 0.3L40.5 -0.4L40 -1.8L41.7 -3.4L42.1 -4.4L40 -4.6L38.6 -7.5L36.5 -7.8L36.5 -8.9L31.4 -9.4L30.5 -10.2L29.9 -9.5L29.2 -11L27.9 -11.7L27.4 -13.1L29.1 -15L30.7 -17L31.1 -19.4L30.9 -20.6L31.9 -21.5L32.7 -22.3L32.1 -22.8L32.5 -23.6L31.1 -24.1L30 -25.2L28.3 -25L27.5 -25.7L26.2 -26.1L25.4 -28.1L24.4 -29L22 -28L17.9 -28L17.9 -29.3L15.8 -29.9L15.3 -31.3L14.5 -32.2L14.4 -33.4L14.8 -34.6L14.3 -35.4L13.5 -36L11.9 -33.5L10.8 -32.8L7.3 -33.6L8.8 -33.6L8.8 -35.9L7.7 -36.6L6.6 -36.3L4.8 -34.1L2.2 -33.9L2 -35.6L-0.5 -35.4L-1.7 -34.7L-1.6 -33.5L-0.8 -32.2L-2.4 -31.4L-4.4 -32L-3.9 -31.3L-3.7 -29.8L-2.7 -29.3L-3.3 -28.4L-4.5 -30.5L-4.8 -31.6L-5.6 -30.6L-6.5 -29.4L-12.2 -26L-14.9 -26L-15.6 -26.5L-15.7 -27.8L-19.6 -29.1L-21.8 -28.8L-22.1 -27.3L-23.2 -27.1L-24.7 -27.5L-25.3 -28.1L-25.6 -29.1L-25.5 -30.8L-25.7 -32.2L-30.9 -30.6L-45 -21.7Z"/></g><g class="tw" transform="translate(122 124)"><path d="M32.8 -51.6L31.6 -52.2L29.9 -52.3L29.3 -53.9L29.5 -55.4L22.7 -57.2L21.7 -58L20.9 -58.7L18.5 -61.8L15.8 -61.7L13.7 -60.3L12.3 -58.2L13.9 -56.5L12.9 -57.2L11.7 -57.3L10.1 -56.3L6.1 -55.5L1 -53.3L-0.8 -51.5L-2.2 -49.3L-2.6 -48L-3.5 -47.3L-4.3 -45.5L-5.4 -42.1L-7 -39.9L-8.5 -39.2L-10.2 -37.3L-12.8 -32.6L-15.9 -29L-17.4 -25.7L-18.1 -23.3L-20.5 -20.4L-20.8 -18.4L-22.9 -16.3L-24.8 -11.6L-26 -10.4L-26.6 -8.8L-27.3 -8.2L-28.5 -6.2L-28.9 -3.8L-29.8 -1.6L-29.9 2.1L-30.5 2.7L-29.4 3.8L-30.3 5.2L-30.1 6.2L-29.1 8.5L-30.3 8.5L-30.6 9.3L-29.7 10L-31 10.6L-32 14.2L-31.7 15.1L-32.6 15.7L-31.7 17.4L-32.7 17.7L-31.3 18.2L-32.7 19L-32.8 20.1L-31.6 19.7L-30.8 21.5L-29.9 20.5L-29 21.3L-29.9 22.5L-29.2 23.4L-28.7 26L-27.8 27.6L-27.9 29.4L-26.4 32.4L-26.6 34.2L-24.1 37.2L-23.4 39.1L-25.1 37.1L-23.5 39.3L-21.8 40.6L-20.8 40.7L-17.4 42.8L-15.5 44.7L-13.8 47.6L-11.2 54.2L-11.7 55.5L-11.7 57.5L-11 59.1L-11.1 60.3L-9.9 60.4L-8.9 59.9L-7 61L-6.4 61.8L-6.5 58.8L-5.6 58L-5.1 56.3L-5 45.7L-3.6 42.8L-2.8 39.1L-1.3 37L-0 34.3L4.9 29.8L5.4 29L5.4 27.5L7.6 25.5L9.1 23.2L10.7 18.7L11.8 17.7L12.5 16.4L12.8 12.4L14.5 9.2L16.5 -2.4L17.2 -3.6L19.6 -14.2L20.2 -15.4L19.4 -17.7L20.6 -19.6L21.3 -21.9L22.5 -22.9L25 -26.2L24.5 -27L25.3 -29.4L25.2 -30.7L27.3 -32.5L26.9 -33.9L27.7 -34.3L27.3 -36.5L28.7 -36.8L26.9 -37.7L26.4 -38.4L26.6 -40.5L26.2 -43.4L26.7 -46.2L29.5 -49.6Z"/></g></svg><span class="chip l tag">台灣</span><span class="chip r tag2" data-out>疊在 荷蘭 上</span><i class="flash" aria-hidden="true"></i><div class="oh" role="status"><b>哦！差不多大</b><small>台灣跟整個荷蘭</small></div><div class="chips"><button type="button" data-c="荷蘭" aria-pressed="true">荷蘭</button><button type="button" data-c="瑞士" aria-pressed="false">瑞士</button><button type="button" data-c="比利時" aria-pressed="false">比利時</button></div><span class="hint">拖橘色的台灣</span></div><span class="demo">示意</span></div><div class="txt"><p class="lb">免費網站</p><h3><span>台灣</span><span>到底多大</span></h3><p class="nm">The True Size Of</p><p class="one">把台灣拖到別的國家上面，直接比。</p><p class="src">輪廓：Natural Earth（公有領域）。大小照輪廓估算，12/30 算。</p><details><summary>三步怎麼用</summary><ol class="st"><li>按右上角的 Search</li><li>打英文國名，像 Taiwan，點第一個</li><li>按住那一塊，拖到別的國家上面</li></ol><p class="nt">手機也能拖。平常的地圖會把靠近南北極的地方畫大，拖一下就看得出來。</p></details><div class="act"><a class="sw go-site" href="https://thetruesize.com/" target="_blank" rel="noopener" aria-label="打開 The True Size Of（thetruesize.com）"><span>打開網站</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><p class="host">thetruesize.com</p><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhVJy40tw1D/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/24 那支</span></a></div></div></li>
+<li class="tool next"><div class="ncard"><b>明天</b><p>下一個，<br>先追蹤才看得到</p></div>
+<div class="act"><a class="sw go-site" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener"><span>追蹤 IG</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
 </ul>
-<div class="none" id="none" hidden><p class="h" style="font-size:24px;line-height:1.35">這裡還沒有「<span id="w"></span>」</p><p>加 LINE 跟我說是哪一支影片，我翻給你。</p><a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a></div>
-</div></section>
-
-<section class="add dark" id="line" aria-labelledby="t2"><div class="wrap two">
-<div>
-<h2 id="t2"><i>加 LINE，</i><i>打幾個字就給你</i></h2>
-<a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a>
-<div class="id"><span>打不開？在 LINE 搜尋 <b>@638ynqpl</b></span><button class="mini" type="button" id="cp"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span id="cpt" aria-live="polite">複製 ID</span></button></div>
-</div>
-<ul class="say3">
-<li><b>打「1」</b><span>影片裡的工具，給你連結</span></li>
-<li><b>打「講義」</b><span>看盤講義四本，從零開始</span></li>
-<li><b>打「工具包」</b><span>看盤、選股的免費工具</span></li>
-</ul>
+<div class="none" id="none" hidden><p class="h" style="font-size:24px;line-height:1.35">這裡還沒有「<span id="w"></span>」</p><p>加 LINE 跟我說是哪一支影片，我翻給你。</p><a class="lbtn" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#141213" d="M12 2.6c5.6 0 10 3.6 10 8.1 0 1.8-.7 3.4-2.1 5-2.1 2.4-6.700000 5.3-7.900 5.8-1.100.5-.9-.3-.9-.6l.15-.9c0-.3.1-.7-.1-.9-.2-.3-.8-.4-1.2-.5C5.300 17.900 2 14.700 2 10.700c0-4.500 4.400-8.100 10-8.100z"/></svg><span><b>加愷哥 LINE</b></span></a></div>
 </div></section>
 
 <section class="me" aria-labelledby="t3"><div class="wrap in">
-<h2 id="t3">認明這兩個，<i>其他都不是我</i></h2>
+<h2 class="h2" id="t3">認明這兩個，<i>其他都不是我</i></h2>
 <div>
-<dl><div><dt>IG</dt><dd><b>aka__0914</b></dd></div><div><dt>LINE</dt><dd><b>@638ynqpl</b><br>名字是「愷哥-AI工具分享」</dd></div></dl>
-<p>我不賣課程。看到別的帳號用我的名字，那不是我。</p>
+<ul class="pf">
+<li><a class="row" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener"><span class="n"><b>Instagram</b><small>aka__0914</small></span><span class="f">追蹤</span></a></li>
+<li><button class="row" type="button" data-copy="@638ynqpl"><span class="n"><b>LINE @638ynqpl</b><small>名字是「愷哥-AI工具分享」</small></span><span class="f"><span aria-live="polite">複製 ID</span></span></button></li>
+</ul>
+<p class="say">我不賣課程。看到別的帳號用我的名字，那不是我。</p>
 </div>
 </div></section>
 </main>
+<div class="stick" id="stick"><a class="lbtn" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#141213" d="M12 2.6c5.6 0 10 3.6 10 8.1 0 1.8-.7 3.4-2.1 5-2.1 2.4-6.700000 5.3-7.900 5.8-1.100.5-.9-.3-.9-.6l.15-.9c0-.3.1-.7-.1-.9-.2-.3-.8-.4-1.2-.5C5.300 17.900 2 14.700 2 10.700c0-4.500 4.400-8.100 10-8.100z"/></svg><span><b>加 LINE，打「2」叫 AI 看盤</b></span></a></div>
 <footer><div class="wrap">
-<p>工具都是別人做的，畫面和數字以對方網站為準。</p>
+<p>工具都是別人做的，畫面和數字以對方網站為準。卡片上能玩的部分是示意。</p>
 <p class="warn">不是投資建議｜過去績效不代表未來成效｜僅供參考｜本作品僅分享工具內容</p>
 <p>© 愷哥</p>
 </div></footer>
 <script>
-(function(){var q=document.getElementById('q'),L=[].slice.call(document.querySelectorAll('#grid .tool[data-k]')),nx=document.querySelector('.next'),c=document.getElementById('cnt'),n=document.getElementById('none'),w=document.getElementById('w'),c0=c.textContent;
+(function(){
+var D=document,H=D.documentElement,$=function(i){return D.getElementById(i)},all=function(s,c){return [].slice.call((c||D).querySelectorAll(s))};
+var still=!!(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches);
+var clamp=function(v,a,b){return Math.max(a===undefined?0:a,Math.min(b===undefined?1:b,v))};
+
+var hero=$('hero'),big=$('big'),stage=$('stage'),cap=$('cap'),knob=$('knob'),fill=$('fill'),well=big.querySelector('.well'),night=$('night'),wave=$('wave'),hall=$('hall'),things=$('things'),him=$('him');
+var labL=big.querySelector('.lab.l'),labR=big.querySelector('.lab.r'),doors=all('.door'),items=all('.it'),desk=window.matchMedia('(min-width:900px),(min-width:640px) and (orientation:landscape)');
+var cur=still?1:0,vel=0,to=cur,drag=false,touched=false,raf=0,last=0,said=-1,lit=null,shown=null;
+var G={},P={x:0,y:0,tx:0,ty:0},held=null;
+if(/[?&]b\b/.test(location.search))all('#h1>span').forEach(function(s){var p=s.getAttribute('data-b').split('|');all('i',s).forEach(function(x,i){x.textContent=p[i]})});
+var smooth=function(a,b,v){var t=clamp((v-a)/(b-a));return t*t*(3-2*t)},back=function(t){var c=1.5;return t<=0?0:t>=1?1:1+(c+1)*Math.pow(t-1,3)+c*Math.pow(t-1,2)};
+var BASE=[-11,-7,0,6,-4],Z=[1,1,1.14,1,1],DEPTH=[1.5,1.1,.45,1.8,.6],BACK={};
+var bodies=items.map(function(el,i){if(BACK[i])el.classList.add('back');return {el:el,i:i,x:0,y:0,vx:0,vy:0,a:0,va:0,hx:0,hy:0,r:40}});
+function measure(){
+ var h=hero.getBoundingClientRect(),w=well.getBoundingClientRect(),t=things.getBoundingClientRect(),d=$('doors').getBoundingClientRect(),kw=knob.offsetWidth;
+ G={w:h.width,h:h.height,travel:w.width-kw,sx:w.left-h.left+kw/2,sy:w.top-h.top+w.height/2,tw:t.width,th:t.height,tx:t.left-h.left,ty:t.top-h.top,ox:d.left-h.left+d.width*.5,oy:d.top-h.top+d.height*.55,dw:d.width};
+ G.far=Math.max(Math.hypot(G.sx,G.sy),Math.hypot(G.w-G.sx,G.sy))+60;
+ bodies.forEach(function(b){var el=b.el,nx=el.offsetLeft+el.offsetWidth*(0.5)-el.offsetWidth/2,ny=el.offsetTop+el.offsetHeight/2;
+  nx=el.offsetLeft+el.offsetWidth/2;ny=el.offsetTop+el.offsetHeight/2;
+  b.x+=nx-b.hx;b.y+=ny-b.hy;b.hx=nx;b.hy=ny;b.r=el.offsetWidth*.46*Z[b.i]});
+}
+function tf(el,v){el.style.transform=v}
+function paint(){
+ var p=clamp(cur),k=clamp(cur,-.012,1.012);
+ tf(knob,'translateX('+(k*G.travel).toFixed(1)+'px)');tf(fill,'translateX('+(-(1-k)*G.travel).toFixed(1)+'px)');
+ labL.style.opacity=clamp(p*2.4-1.4);labR.style.opacity=clamp(1-p*2.2);
+ night.style.opacity=(.83*(1-smooth(.04,.62,p))).toFixed(3);
+ var ws=.15+p*(G.far/250);tf(wave,'translate('+(G.sx+p*G.travel).toFixed(0)+'px,'+G.sy.toFixed(0)+'px) scale('+ws.toFixed(3)+')');wave.style.opacity=(Math.sin(Math.PI*clamp(p/.8))*.9).toFixed(3);
+ var o=smooth(.12,.72,p),ang=[-50,-38,38,50],mv=[-.075,-.15,.15,.075];
+ doors.forEach(function(d,i){tf(d,'translateX('+(mv[i]*G.dw*o+P.x*5).toFixed(1)+'px) rotateY('+(ang[i]*o).toFixed(1)+'deg)')});
+ hall.style.opacity=smooth(.1,.55,p).toFixed(3);tf(hall,'scale('+(.25+.75*smooth(.12,.7,p)).toFixed(3)+',1)');
+ tf(him,desk.matches?'translateX(calc(50% + '+(P.x*9).toFixed(1)+'px))':'translateX(calc(-46% + '+(P.x*7).toFixed(1)+'px))');
+ var any=p>.34;
+ bodies.forEach(function(b){
+  var t=clamp((p-.34-b.i*.045)/.46),e=back(t),ox=G.ox-G.tx,oy=G.oy-G.ty;
+  var x=ox+(b.x-ox)*e+P.x*14*DEPTH[b.i]*t,y=oy+(b.y-oy)*e+P.y*10*DEPTH[b.i]*t-Math.sin(Math.PI*t)*(b.i===2?4:46),s=(.18+.82*e)*Z[b.i],r=b.a+BASE[b.i]+(1-t)*(b.i===2?-40:b.i%2?-150:150);
+  tf(b.el,'translate3d('+(x-b.hx).toFixed(1)+'px,'+(y-b.hy).toFixed(1)+'px,0) rotate('+r.toFixed(1)+'deg) scale('+s.toFixed(3)+')');
+  b.el.style.opacity=clamp(t*3).toFixed(2);b.el.style.visibility=t>0?'':'hidden';
+  b.el.style.zIndex=held===b?6:(BACK[b.i]&&!b.front)||t<.3?2:4;
+ });
+ var l=p>.5;if(l!==lit){lit=l;hero.classList.toggle('lit',l);big.classList.toggle('lit',l);big.setAttribute('aria-checked',l)}
+ var n=p>.96?2:p>.05?1:0;
+ if(n!==said){said=n;cap.innerHTML=['往右推，<b>下班</b>','再推，<b>東西要出來了</b>','好用的東西，沒道理只有我知道<br><small>抓來甩甩看，點一下直接玩</small>'][n]}
+}
+function physics(dt){
+ var energy=0;
+ bodies.forEach(function(b){
+  if(held!==b){
+   if(still){b.x=b.hx;b.y=b.hy;b.vx=b.vy=b.a=b.va=0}
+   else{b.vx+=((b.hx-b.x)*34-b.vx*3.6)*dt;b.vy+=((b.hy-b.y)*34-b.vy*3.6)*dt;b.x+=b.vx*dt;b.y+=b.vy*dt}
+  }
+  if(!still){b.va+=(-b.a*60-b.va*4.2+b.vx*1.1)*dt;b.a=clamp(b.a+b.va*dt,-55,55)}
+  var mx=b.r*.7,my=b.r*.7;
+  if(b.x<mx){b.x=mx;b.vx=Math.abs(b.vx)*.6}if(b.x>G.tw-mx){b.x=G.tw-mx;b.vx=-Math.abs(b.vx)*.6}
+  if(b.y<my-30){b.y=my-30;b.vy=Math.abs(b.vy)*.6}if(b.y>G.th-my+20){b.y=G.th-my+20;b.vy=-Math.abs(b.vy)*.6}
+ });
+ if(clamp(cur)>.9)for(var i=0;i<bodies.length;i++)for(var j=i+1;j<bodies.length;j++){
+  var a=bodies[i],c=bodies[j],dx=c.x-a.x,dy=c.y-a.y,d=Math.hypot(dx,dy)||1,min=(a.r+c.r)*.92;
+  if(d<min){var nx=dx/d,ny=dy/d,push=min-d,wa=held===a?0:held===c?1:.5,wc=1-wa;
+   a.x-=nx*push*wa;a.y-=ny*push*wa;c.x+=nx*push*wc;c.y+=ny*push*wc;
+   var rv=(c.vx-a.vx)*nx+(c.vy-a.vy)*ny;
+   if(rv<0){var im=-rv*.85;a.vx-=nx*im*(wa*1.6);a.vy-=ny*im*(wa*1.6);c.vx+=nx*im*(wc*1.6);c.vy+=ny*im*(wc*1.6);a.va-=rv*.5;c.va+=rv*.5}}
+ }
+ bodies.forEach(function(b){energy+=Math.abs(b.vx)+Math.abs(b.vy)+Math.abs(b.va)+Math.abs(b.a)+(held===b?99:Math.abs(b.hx-b.x)+Math.abs(b.hy-b.y))*.5});
+ return energy;
+}
+function tick(t){
+ var dt=Math.min(.032,(t-last)/1000||.016);last=t;
+ if(still){cur=to;vel=0}
+ else if(drag){cur+=(to-cur)*(1-Math.exp(-dt*34));vel=0}
+ else{vel+=((to-cur)*150-vel*18)*dt;cur+=vel*dt}
+ var end=Math.abs(to-cur)<.0015&&Math.abs(vel)<.02;if(end){cur=to;vel=0}
+ P.x+=(P.tx-P.x)*Math.min(1,dt*9);P.y+=(P.ty-P.y)*Math.min(1,dt*9);
+ var e=physics(dt),par=Math.abs(P.tx-P.x)+Math.abs(P.ty-P.y)>.004;
+ paint();raf=(!end||e>6||par||held)?requestAnimationFrame(tick):0;
+}
+function run(){if(!raf){last=performance.now();raf=requestAnimationFrame(tick)}}
+function go(v){to=v;run()}
+function wire(el,span,tap){
+ var x0=null,p0,moved,was;
+ el.addEventListener('pointerdown',function(e){if(e.button||e.target.closest('.it'))return;x0=e.clientX;p0=clamp(cur);was=to>.5?1:0;moved=false;touched=true;if(tap)el.classList.add('press')});
+ el.addEventListener('pointermove',function(e){if(x0===null)return;var dx=e.clientX-x0;
+  if(!moved&&Math.abs(dx)<6)return;
+  if(!moved){moved=true;drag=true;try{el.setPointerCapture(e.pointerId)}catch(_){}}
+  go(clamp(p0+dx/span()))});
+ el.addEventListener('pointerup',function(){if(x0===null)return;x0=null;el.classList.remove('press');drag=false;
+  if(moved)go(to>=.5?1:0);else if(tap)go(was?0:1)});
+ el.addEventListener('pointercancel',function(){if(x0===null)return;x0=null;el.classList.remove('press');drag=false;go(was)});
+}
+wire(big,function(){return G.travel},true);
+wire(stage,function(){return Math.min(G.w,innerWidth)*(desk.matches?.3:.66)},false);
+big.addEventListener('click',function(e){if(e.detail===0){touched=true;go(to>.5?0:1)}});
+big.addEventListener('keydown',function(e){var k={ArrowRight:1,ArrowUp:1,ArrowLeft:0,ArrowDown:0}[e.key];if(k!==undefined){e.preventDefault();touched=true;go(k)}});
+stage.addEventListener('dragstart',function(e){e.preventDefault()});
+function open(b){var li=$(b.el.getAttribute('href').slice(1));if(!li)return;(li.id==='ai'?li.querySelector('.nc'):li).scrollIntoView({behavior:still?'auto':'smooth',block:'center'});li.classList.remove('ping');setTimeout(function(){li.classList.add('ping');var t=li.querySelector('[data-toy]');if(t)t.focus({preventScroll:true})},still?0:520)}
+bodies.forEach(function(b){
+ var el=b.el,x0=null,y0,ox,oy,moved,hist;
+ el.addEventListener('pointerdown',function(e){if(e.button)return;e.stopPropagation();touched=true;x0=e.clientX;y0=e.clientY;ox=b.x;oy=b.y;moved=false;hist=[[e.timeStamp,x0,y0]];el.classList.add('press');held=b;b.vx=b.vy=0;run()});
+ el.addEventListener('pointermove',function(e){if(x0===null)return;var dx=e.clientX-x0,dy=e.clientY-y0;
+  if(!moved&&Math.hypot(dx,dy)<7)return;
+  if(!moved){moved=true;b.front=true;try{el.setPointerCapture(e.pointerId)}catch(_){}}
+  var nx=ox+dx,ny=oy+dy;b.va+=(nx-b.x)*.9;b.x=nx;b.y=ny;hist.push([e.timeStamp,e.clientX,e.clientY]);if(hist.length>5)hist.shift();run()});
+ function up(e,cancel){if(x0===null)return;x0=null;held=null;el.classList.remove('press');
+  if(moved&&!cancel){var h=hist[0],ms=Math.max(16,e.timeStamp-h[0]),m=1900;b.vx=Math.max(-m,Math.min(m,(e.clientX-h[1])/ms*1000));b.vy=Math.max(-m,Math.min(m,(e.clientY-h[2])/ms*1000))}
+  run()}
+ el.addEventListener('pointerup',function(e){up(e,false)});
+ el.addEventListener('pointercancel',function(e){up(e,true)});
+ el.addEventListener('click',function(e){e.preventDefault();if(!moved)open(b);moved=false});
+ el.addEventListener('dragstart',function(e){e.preventDefault()});
+});
+function lean(x,y){if(still)return;P.tx=Math.max(-1,Math.min(1,x));P.ty=Math.max(-1,Math.min(1,y));run()}
+hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();lean((e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1)});
+['pointerup','pointercancel'].forEach(function(k){hero.addEventListener(k,function(e){if(e.pointerType!=='mouse')lean(0,0)},true)});
+hero.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')lean(0,0)});
+var D0=window.DeviceOrientationEvent,base=null;
+if(D0&&typeof D0.requestPermission!=='function'&&window.matchMedia('(pointer:coarse)').matches)addEventListener('deviceorientation',function(e){
+ if(e.gamma===null||scrollY>innerHeight)return;if(!base)base=[e.gamma,e.beta];
+ var x=(e.gamma-base[0])/18,y=(e.beta-base[1])/18;if(Math.abs(x-P.tx)+Math.abs(y-P.ty)>.03)lean(x,y)});
+addEventListener('resize',function(){measure();paint()});
+function boot(){measure();bodies.forEach(function(b){b.x=b.hx;b.y=b.hy});H.classList.remove('dark0');paint()}
+boot();
+if(D.fonts&&D.fonts.ready)D.fonts.ready.then(function(){measure();paint()});
+if(!still)setTimeout(function(){if(touched||D.hidden||scrollY>innerHeight*.4)return;go(.24);setTimeout(function(){if(!touched)go(0)},520)},1100);
+
+var keys=$('keys');
+if(still||!window.IntersectionObserver)keys.classList.add('in');
+else{var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){keys.classList.add('in');io.disconnect()}},{threshold:.6});io.observe(keys)}
+
+function slide(el,o){
+ var x0=null,y0,moved;
+ el.addEventListener('pointerdown',function(e){if(e.button||e.target.closest('button'))return;if(o.can&&!o.can(e))return;x0=e.clientX;y0=e.clientY;moved=false;el.classList.add('press')});
+ el.addEventListener('pointermove',function(e){if(x0===null)return;
+  if(!moved){if(Math.abs(e.clientX-x0)<6)return;moved=true;el.classList.add('used');try{el.setPointerCapture(e.pointerId)}catch(_){}if(o.start)o.start(e,x0,y0)}
+  o.move(e,x0,y0)});
+ el.addEventListener('pointerup',function(e){if(x0===null)return;x0=null;el.classList.remove('press');el.classList.add('used');if(moved){if(o.end)o.end(e)}else if(o.tap)o.tap(e)});
+ el.addEventListener('pointercancel',function(){if(x0===null)return;x0=null;el.classList.remove('press');if(o.cancel)o.cancel()});
+}
+function range(el,v0,step,set,inset){
+ var v=v0,at=function(e){var r=el.getBoundingClientRect(),m=r.width*(inset||0)+(inset?15:0);return clamp((e.clientX-r.left-m)/(r.width-2*m))};
+ function put(n){v=clamp(n);el.style.setProperty('--v',v);set(v)}
+ slide(el,{move:function(e){put(at(e))},tap:function(e){put(at(e))}});
+ el.addEventListener('keydown',function(e){var k={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];
+  if(k){e.preventDefault();el.classList.add('used');put(v+k*step)}else if(e.key==='Home'){e.preventDefault();put(0)}else if(e.key==='End'){e.preventDefault();put(1)}});
+ put(v0);
+ return put;
+}
+all('[data-toy]').forEach(function(el){
+ var k=el.getAttribute('data-toy'),out=el.querySelector('[data-out]'),ob=el.querySelector('.oh b'),os=el.querySelector('.oh small'),had=false;
+ function aha(on){if(on===had)return;had=on;el.classList.toggle('aha',on);if(on&&!still&&el.classList.contains('used')&&navigator.vibrate&&navigator.userActivation&&navigator.userActivation.hasBeenActive)navigator.vibrate(18)}
+ function say(a,b){ob.textContent=a;os.textContent=b}
+ if(k==='photo'){var rv=el.querySelector('.rv'),inn=rv.firstChild,cut=el.querySelector('.cut');
+  range(el,still?1:.2,.1,function(v){var d=((1-v)*100).toFixed(2);rv.style.transform='translateX(-'+d+'%)';inn.style.transform='translateX('+d+'%)';cut.style.transform='translateX('+(v*100).toFixed(2)+'%)';
+   el.setAttribute('aria-valuenow',Math.round(v*100));aha(v>=.95)})}
+ if(k==='time'){var parts=all('[data-at]',el);
+  range(el,still?1:0,1/38,function(v){var y=Math.round(1984+38*v);out.textContent=y;el.setAttribute('aria-valuenow',y);
+   parts.forEach(function(g){var t=clamp((v-g.getAttribute('data-at')+.02)/.1);g.style.opacity=t;g.style.transform=g.getAttribute('class')==='up'?'scaleY('+(.2+.8*t)+')':''});aha(v>=.97)},.08)}
+ if(k==='labor'){var coin=all('.pile.you i',el),age=el.querySelector('[data-age]');
+  var money=function(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+$)/g,',')};
+  range(el,still?1:.5,.1,function(v){var a=Math.round(60+10*v),pc=(a-65)*4,m=money(18600*(100+pc)/100),n=10+pc/10;
+   age.textContent=a;out.textContent=m;coin.forEach(function(c,i){c.classList.toggle('off',i>=Math.round(n))});
+   el.setAttribute('aria-valuenow',a);el.setAttribute('aria-valuetext',a+' 歲開始領，每月 '+m+' 元');
+   if(a===70)say('哦！多 3,720','活過 95 歲才追上');if(a===60)say('哇，少 3,720','活過 85 歲才虧到');aha(a===70||a===60)},.08)}
+ if(k==='night'){
+  var N=JSON.parse($('nightdata').textContent),cur_=0,v_=0,
+   q_=function(s){return el.querySelector(s)},clk=q_('[data-clk]'),who=q_('[data-who]'),chg=q_('[data-chg]'),pc=q_('[data-pct]'),ohs=q_('[data-oh]'),ref=q_('[data-ref]'),box=q_('[data-candles]'),
+   cells=all('.cells i',el),room=q_('.room'),roomT=q_('[data-room]'),dusk=q_('.dusk'),dawn=q_('.dawn'),stars=q_('.stars'),moon=q_('.moon'),sun=q_('.sun'),cds=all('.cd',el),openG=q_('[data-open]'),openT=q_('[data-opent]'),kc=q_('.kc'),other=D.querySelector('[data-other]'),btns=all('.nights button'),seen={},wasOpen=false,put_;
+  var endOf=function(n){return (n.k[12][3]/n.k[5][0]-1)*100},word=function(e){return (e>=0?'漲 ':'跌 ')+Math.abs(e).toFixed(1)+'%'};
+  var sm=function(a,b,x){var t=clamp((x-a)/(b-a));return t*t*(3-2*t)};
+  var draw=function(v){
+   v_=v;var h=18+13*v,n=N[cur_],w=el.clientWidth,base=n.k[5][0],price=n.k[0][0];
+   cds.forEach(function(g,i){var t=clamp(h-18-i);g.style.opacity=t>0?1:0;g.style.transform='scaleY('+(.12+.88*t).toFixed(3)+')';if(t>0)price=n.k[i][0]+(n.k[i][3]-n.k[i][0])*t});
+   var hh=Math.min(31,Math.floor(h+1e-6)),mm=hh>=31?0:Math.floor((h-hh)*6+1e-6)*10;
+   clk.textContent=('0'+hh%24).slice(-2)+':'+('0'+Math.max(0,mm)).slice(-2);
+   var asleep=h>=23&&h<30.999,done=h>=30.95;
+   who.textContent=done?'起床':h>=23?'你睡了':h>=22?'準備睡了':h>=19?'吃飯、滑手機':'剛下班';
+   room.className='room'+(asleep?' sleep':' lit'+(done?'':' eve'));roomT.textContent=asleep?'燈關了，你在睡':done?'天亮了':'燈還亮著';
+   var op=h>=n.o;openG.classList.toggle('on',op);if(op&&!wasOpen&&!still&&el.classList.contains('used')){kc.classList.remove('ring');void el.offsetWidth;kc.classList.add('ring')}wasOpen=op;
+   var r=(price/base-1)*100,on=h>=23.02;chg.className='chg '+(on?(r>=0?'up':'dn'):'off');pc.textContent=(r>=0?'+':'−')+Math.abs(r).toFixed(1)+'%';
+   ref.style.opacity=h>=23?.75:0;
+   var sc=Math.floor(h-18+1e-6);cells.forEach(function(c,i){c.classList.toggle('on',i<sc)});
+   dusk.style.opacity=(1-sm(18.6,20.8,h)).toFixed(3);dawn.style.opacity=sm(29,31,h).toFixed(3);stars.style.opacity=(sm(19,21,h)*(1-sm(29,30.6,h))).toFixed(3);
+   var mt=clamp((h-19)/11),mo=sm(19,20,h)*(1-sm(29.3,30.4,h));
+   moon.style.opacity=mo.toFixed(3);moon.style.transform='translate('+(w-30-mt*14).toFixed(1)+'px,'+(62-Math.sin(Math.PI*mt)*34).toFixed(1)+'px)';
+   var rise=sm(29.6,31,h),set=1-sm(18,19.6,h),so=Math.max(rise,set);
+   sun.style.opacity=so.toFixed(3);sun.style.transform='translate('+(w-30).toFixed(1)+'px,'+(rise>set?92-62*rise:40+60*(1-set)).toFixed(1)+'px)';
+   el.setAttribute('aria-valuenow',h.toFixed(1));el.setAttribute('aria-valuetext',clk.textContent+(on?'，睡著後 '+pc.textContent:''));
+   var end=(n.k[12][3]/base-1)*100;ohs.textContent='它'+(end>=0?'漲':'跌')+'了 '+Math.abs(end).toFixed(1)+'%';
+   aha(v>=.985);
+   if(v>=.985){seen[cur_]=1;btns[cur_].querySelector('b').textContent=word(end)}
+   var up=-1;N.forEach(function(x,i){if(up<0&&endOf(x)>=0)up=i});other.hidden=!(v>=.985&&end<0&&up>=0&&!seen[up]);other.dataset.to=up;
+  };
+  put_=range(el,still?1:0,1/13,draw,.05);
+  var pick=function(i){
+   cur_=i;btns.forEach(function(x,j){x.setAttribute('aria-pressed',j===i)});
+   box.innerHTML=N[i].g;cds=all('.cd',el);ref.style.transform='translateY('+N[i].b+'px)';
+   openG.style.transform='translateX('+(N[i].o-18)*24+'px)';openT.textContent=(N[i].o<22?'21:30':'22:30')+' 開盤';wasOpen=false;
+   aha(false);void el.offsetWidth;put_(still?1:0)};
+  btns.forEach(function(b){b.addEventListener('click',function(){pick(+b.getAttribute('data-n'))})});
+  other.addEventListener('click',function(){pick(+other.dataset.to);el.scrollIntoView({behavior:still?'auto':'smooth',block:'start'});el.focus({preventScroll:true})});
+  addEventListener('resize',function(){draw(v_)});
+ }
+ if(k==='send'){
+  var pic=el.querySelector('.pic'),hint=el.querySelector('.hint'),dx=0,dy=0,sx,sy;
+  var again=D.createElement('button');again.type='button';again.className='again';again.textContent='再傳一次';el.appendChild(again);
+  var move=function(x,y){dx=x;dy=y;pic.style.transform=x||y?'translate('+x.toFixed(1)+'px,'+y.toFixed(1)+'px) rotate('+(x/14).toFixed(1)+'deg)':''};
+  var done=function(on){pic.classList.remove('drag');el.classList.remove('hot');
+   if(on){var sc=el.querySelector('.scr').getBoundingClientRect(),r=el.getBoundingClientRect();move(sc.left-r.left+sc.width/2-pic.offsetLeft-pic.offsetWidth/2,sc.top-r.top+sc.height/2-pic.offsetTop-pic.offsetHeight/2)}else move(0,0);
+   aha(on);again.hidden=!on;hint.hidden=on};
+  var over=function(){var a=pic.getBoundingClientRect(),b=el.querySelector('.pc').getBoundingClientRect(),cx=a.left+a.width/2,cy=a.top+a.height/2;return cx>b.left-10&&cx<b.right&&cy>b.top-30&&cy<b.bottom+30};
+  slide(el,{can:function(){return !had},
+   start:function(){pic.classList.add('drag');sx=dx;sy=dy},
+   move:function(e,x0,y0){move(Math.max(-pic.offsetLeft,Math.min(el.clientWidth-pic.offsetLeft-pic.offsetWidth,sx+e.clientX-x0)),Math.max(-pic.offsetTop,Math.min(el.clientHeight-pic.offsetTop-pic.offsetHeight,sy+e.clientY-y0)));el.classList.toggle('hot',over())},
+   end:function(){done(over())},cancel:function(){done(false)},tap:function(){done(true)}});
+  again.addEventListener('click',function(){done(false);el.focus({preventScroll:true})});
+  el.addEventListener('keydown',function(e){if(e.target===el&&(e.key==='Enter'||e.key===' '||e.key==='ArrowRight')){e.preventDefault();el.classList.add('used');done(true)}});
+  done(still);
+ }
+ if(k==='size'){
+  var svg=el.querySelector('svg'),tw=el.querySelector('.tw'),C=[122,124],S=[48,124],pos=(still?C:S).slice(),from,name='荷蘭';
+  var SAY={'荷蘭':['哦！差不多大','台灣跟整個荷蘭'],'比利時':['哦！比它還大','台灣比整個比利時大'],'瑞士':['哦！快一樣大','台灣跟整個瑞士']};
+  var unit=function(){var r=svg.getBoundingClientRect();return Math.min(r.width/200,r.height/250)};
+  var near=function(){return Math.abs(pos[0]-C[0])<28&&Math.abs(pos[1]-C[1])<30};
+  var put=function(x,y){pos=[clamp(x,24,176),clamp(y,90,140)];tw.removeAttribute('transform');tw.style.transform='translate('+pos[0].toFixed(1)+'px,'+pos[1].toFixed(1)+'px)';
+   out.textContent=near()?'疊在 '+name+' 上':name;say(SAY[name][0],SAY[name][1])};
+  var drop=function(){el.classList.remove('drag');if(near())put(C[0],C[1]);aha(near())};
+  slide(el,{start:function(){from=pos.slice();el.classList.add('drag');aha(false)},move:function(e,x0,y0){var u=unit();put(from[0]+(e.clientX-x0)/u,from[1]+(e.clientY-y0)/u)},end:drop,cancel:drop,
+   tap:function(e){var r=svg.getBoundingClientRect(),u=unit();put((e.clientX-r.left-(r.width-200*u)/2)/u,(e.clientY-r.top-(r.height-250*u)/2)/u);drop()}});
+  el.addEventListener('keydown',function(e){var k={ArrowRight:[8,0],ArrowLeft:[-8,0],ArrowUp:[0,-8],ArrowDown:[0,8]}[e.key];
+   if(k&&e.target===el){e.preventDefault();el.classList.add('used');put(pos[0]+k[0],pos[1]+k[1]);aha(near())}});
+  all('.chips button',el).forEach(function(b){b.addEventListener('click',function(){name=b.getAttribute('data-c');el.classList.add('used');
+   all('.chips button',el).forEach(function(x){x.setAttribute('aria-pressed',x===b)});all('.land',el).forEach(function(p){p.classList.toggle('no',p.getAttribute('data-c')!==name)});
+   aha(false);void el.offsetWidth;put(pos[0],pos[1]);aha(near())})});
+  put(pos[0],pos[1]);aha(near());
+ }
+});
+
+var stick=$('stick');
+if(window.IntersectionObserver){var seen=new Set(),io2=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)seen.add(x.target);else seen.delete(x.target)});stick.classList.toggle('show',!seen.size)});
+ all('header.hero,main .lbtn,footer').forEach(function(x){io2.observe(x)})}
+
+var q=$('q'),L=all('#grid .tool[data-k]'),nx=D.querySelector('.next'),c=$('cnt'),n=$('none'),w=$('w'),c0=c.textContent;
 function norm(s){return s.toLowerCase().replace(/[\s,，、。.「」\-_]+/g,' ').trim()}
-function go(){var s=norm(q.value),t=s.split(' ').filter(Boolean),f=s.replace(/ /g,''),hit=[];
-L.forEach(function(e){var k=e.getAttribute('data-k'),j=k.replace(/ /g,''),ok=!f||j.indexOf(f)>-1||t.every(function(x){return j.indexOf(x)>-1});e.hidden=!ok;if(ok)hit.push(e)});
-if(!hit.length&&f.length>1){var g=[];for(var i=0;i<f.length-1;i++)g.push(f.substr(i,2));var best=0,sc=L.map(function(e){var j=e.getAttribute('data-k').replace(/ /g,''),m=g.filter(function(x){return j.indexOf(x)>-1}).length/g.length;best=Math.max(best,m);return m});if(best>=.3)L.forEach(function(e,i){e.hidden=sc[i]<best;if(!e.hidden)hit.push(e)})}
-nx.hidden=!!f;n.hidden=!!hit.length;w.textContent=q.value.trim();c.textContent=f?(hit.length?'找到 '+hit.length+' 個':'沒找到'):c0}
-q.addEventListener('input',go);document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();go();q.blur()});
-var b=document.getElementById('cp'),t=document.getElementById('cpt');b.addEventListener('click',function(){var id='@638ynqpl';function ok(){t.textContent='複製好了';setTimeout(function(){t.textContent='複製 ID'},2500)}
-function old(){var a=document.createElement('textarea');a.value=id;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();var r=document.execCommand('copy');a.remove();r?ok():t.textContent='長按左邊的 ID 複製'}
-navigator.clipboard&&isSecureContext?navigator.clipboard.writeText(id).then(ok,old):old()})})();
+function find(){var s=norm(q.value),t=s.split(' ').filter(Boolean),f=s.replace(/ /g,''),hit=[];
+ L.forEach(function(e){var k=e.getAttribute('data-k'),j=k.replace(/ /g,''),ok=!f||j.indexOf(f)>-1||t.every(function(x){return j.indexOf(x)>-1});e.hidden=!ok;if(ok)hit.push(e)});
+ if(!hit.length&&f.length>1){var g=[];for(var i=0;i<f.length-1;i++)g.push(f.substr(i,2));var best=0,sc=L.map(function(e){var j=e.getAttribute('data-k').replace(/ /g,''),m=g.filter(function(x){return j.indexOf(x)>-1}).length/g.length;best=Math.max(best,m);return m});if(best>=.3)L.forEach(function(e,i){e.hidden=sc[i]<best;if(!e.hidden)hit.push(e)})}
+ nx.hidden=!!f;n.hidden=!!hit.length;w.textContent=q.value.trim();c.textContent=f?(hit.length?'找到 '+hit.length+' 個':'沒找到'):c0}
+q.addEventListener('input',find);$('f').addEventListener('submit',function(e){e.preventDefault();find();q.blur()});
+
+all('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+ var id=b.getAttribute('data-copy'),t=b.querySelector('[aria-live]');
+ function say(ok){t.textContent=ok?'複製好了':'長按 ID 複製';setTimeout(function(){t.textContent='複製 ID'},2500)}
+ function old(){var a=D.createElement('textarea'),ok=false;a.value=id;a.setAttribute('readonly','');a.style.cssText='position:fixed;top:0;opacity:0';D.body.appendChild(a);a.select();try{ok=D.execCommand('copy')}catch(_){}a.remove();say(ok)}
+ navigator.clipboard&&window.isSecureContext?navigator.clipboard.writeText(id).then(function(){say(true)},old):old();
+})});
+})();
 </script>
 </body>
 </html>
