@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jiankaihuang902-afk.github.io/sitemap.xml

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>愷哥｜看盤講義＋工具包</title>
+<meta name="description" content="四本看盤講義、9 個看盤和選股的免費工具。">
+<meta name="theme-color" content="#4A4243">
+<meta property="og:type" content="website">
+<meta property="og:title" content="愷哥｜看盤講義＋工具包">
+<meta property="og:description" content="四本看盤講義、9 個看盤和選股的免費工具。">
+<meta property="og:image" content="https://jiankaihuang902-afk.github.io/assets/kit/og.jpg?v=12292339">
+<link rel="icon" href="assets/icon.png?v=12292339">
+<link rel="preload" as="font" type="font/woff" href="assets/head.woff?v=12292339" crossorigin>
+<style>
+@font-face{font-family:"KAI Head";src:url("assets/head.woff?v=12292339") format("woff");font-weight:900;font-display:swap}
+:root{--mist:#E6DEDD;--studio:#B3AAA9;--deep:#4A4243;--ink:#141213;--cream:#F6E7CF;--on:#FF7A1A;--line:#06C755;--soft:#5A5051;
+--head:"KAI Head","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--body:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;--pad:20px;
+--panel:radial-gradient(120% 95% at 70% 12%,#A89D9C 0,#766B6A 46%,#4A4243 100%)}
+*{box-sizing:border-box}
+html{background:var(--mist);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,p,ul,ol{margin:0;padding:0;font-weight:inherit;font-size:inherit}
+ul,ol{list-style:none}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+i{font-style:normal;display:inline-block}
+.h,h1,h2,h3,b{font-family:var(--head);font-weight:900}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--pad)}
+[id]{scroll-margin-top:20px}
+:focus-visible{outline:4px solid var(--ink);outline-offset:4px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lb{font-family:var(--head);font-weight:900;color:var(--on);font-size:20px;line-height:1.2;letter-spacing:.04em}
+.ttl{font-family:var(--head);font-weight:900;color:#fff;line-height:1.14}
+.ttl span{display:block}
+.ttl::after{content:"";display:block;height:.13em;margin-top:.26em;border-radius:1em;background:var(--on)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:7px 7px 7px 24px;border-radius:99px;background:var(--on);color:var(--ink);font-family:var(--head);font-weight:900;font-size:20px;line-height:1.2;cursor:pointer;border:0;text-align:left;position:relative}
+.sw small{font-size:15px;font-family:var(--body);font-weight:600;overflow-wrap:anywhere}
+.kn{flex:none;position:relative;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(20,18,19,.3)}
+.kn svg{position:absolute;left:52%;top:44%;width:36px;height:45px;overflow:visible;transition:transform .12s}
+.tr{flex:none;display:block;width:78px;height:44px;padding:4px;border-radius:99px;background:var(--on)}
+.tr .kn{display:block;width:36px;height:36px;margin-left:auto}
+.tr .kn svg{width:31px;height:39px}
+.ln{background:var(--line);min-height:68px;padding:8px 12px 8px 24px;font-size:26px}
+.ln .tr{box-shadow:0 0 0 4px var(--ink)}
+.mini{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-family:var(--head);font-weight:900;font-size:17px;line-height:1.3;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:left}
+.mini .tr{width:46px;height:26px;padding:3px}
+.mini .kn{width:20px;height:20px}
+.mini .kn svg{width:19px;height:24px}
+.sw:active .kn svg,.mini:active .kn svg{transform:translate(-3px,-3px) scale(.9)}
+@media (hover:hover){.sw:hover .kn svg,.mini:hover .kn svg{transform:translate(-2px,-2px)}}
+
+.warn{font-weight:700;color:var(--ink)}
+footer{padding:34px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:15px;line-height:1.75;color:var(--soft)}
+footer p+p{margin-top:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (min-width:900px){:root{--pad:40px}}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(80% 120% at 84% 34%,#CFC6C4 0,#8E8382 44%,#5A5051 78%,#4A4243 100%)}
+.hero .wrap{position:relative;min-height:326px;padding-top:18px;padding-bottom:24px}
+.kai{position:absolute;right:14px;top:22px;width:178px;height:170px;overflow:visible;filter:drop-shadow(0 3px 5px rgba(20,18,19,.3))}
+.him{position:absolute;right:-10px;top:52px;height:440px;width:auto;max-width:none;filter:drop-shadow(-10px 8px 18px rgba(20,18,19,.4))}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:128px;background:linear-gradient(180deg,rgba(74,66,67,0),#4A4243 74%)}
+.txt{position:relative;z-index:2}
+.txt .lb{margin-top:2px}
+h1{margin-top:8px;font-size:min(9.6vw,58px)}
+h1.ttl{width:fit-content}
+.txt .d{margin-top:14px;font-size:17px;line-height:1.5}
+.nav{display:flex;flex-wrap:wrap;gap:2px 22px;padding:14px 0 0}
+.nav .mini{font-size:20px;min-height:48px}
+.sec{padding-top:40px}
+.sec>h2{font-size:min(9.6vw,46px);line-height:1.2}
+.sec>.d{margin-top:4px;color:var(--soft)}
+.books{margin-top:14px}
+.book{display:grid;grid-template-columns:126px 1fr;gap:0 18px;padding:22px 0 24px;border-top:3px solid var(--ink)}
+.cvr{grid-row:1/3;align-self:start}
+.cvr img{width:100%;height:auto;border-radius:4px;box-shadow:0 6px 14px rgba(20,18,19,.28)}
+.lv{font-size:16px;line-height:1.3;color:var(--soft)}
+.lv b{font-size:20px;color:var(--ink);margin-right:8px}
+.book h3{margin-top:5px;font-size:25px;line-height:1.25;text-wrap:balance}
+.book .one{margin-top:6px;line-height:1.5}
+.book .sw{margin-top:14px;align-self:end}
+.bn{padding-top:16px;border-top:3px solid var(--ink);font-size:16px;color:var(--soft)}
+.list{margin-top:16px}
+.tl{display:flex;flex-direction:column;padding:22px 0 26px;border-top:3px solid var(--ink)}
+.tl h3{font-size:25px;line-height:1.3}
+.tl .one{font-size:18px;line-height:1.5;font-weight:700}
+.tl .how{margin-top:10px}
+.tl .nt{margin-top:8px;font-size:15px;line-height:1.65;color:var(--soft)}
+.tl .go{margin-top:auto;padding-top:16px}
+footer{margin-top:34px;border-top:3px solid var(--ink)}
+@media (max-width:359px){.book{grid-template-columns:96px 1fr;gap:0 14px}}
+@media (min-width:900px){
+.hero .wrap{min-height:480px;padding-top:44px}
+.kai{right:40px;top:40px;width:470px;height:380px}
+.him{right:150px;top:84px;height:760px}
+.hero::after{display:none}
+.txt .lb{font-size:26px;margin-top:20px}.txt .d{font-size:20px}
+.nav .mini{font-size:24px}.nav{gap:8px 34px;padding-top:22px}
+.sec{padding-top:64px}
+.books,.list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.book{grid-template-columns:170px 1fr}
+}
+</style>
+</head>
+<body>
+<header class="hero dark"><div class="wrap">
+<svg class="kai" viewBox="0 0 256 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D9C5A6"/></linearGradient></defs><path fill="url(#kg)" fill-rule="evenodd" d="M0 0H31V37L57 0H95L61 45L98 100H60L39 66L31 77V100H0ZM139 0H179L216 100H182L176 81H142L136 100H102ZM159 27L168 58H150ZM225 0H256V100H225Z"/></svg>
+<img class="him" src="assets/kai.webp?v=12292339" width="465" height="1056" alt="愷哥本人，黑色短髮、黑色皮衣">
+<div class="txt">
+<p class="lb">免費拿</p>
+<h1 class="ttl"><span>四本講義</span><span>9 個工具</span></h1>
+<p class="d">不用辦帳號，<br>看到什麼拿什麼。</p>
+<nav class="nav" aria-label="跳到"><a class="mini" href="#ta"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>講義</span></a><a class="mini" href="#watch"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看盤</span></a><a class="mini" href="#pick"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>選股</span></a></nav>
+</div>
+</div></header>
+<main>
+<section class="wrap sec" id="ta" aria-labelledby="hb">
+<h2 id="hb">看盤講義</h2>
+<p class="d">共 175 頁。圖拿比特幣當例子，看股票也是同一套。</p>
+<ol class="books">
+<li class="book"><a class="cvr" href="assets/handout/kai-01.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b1.webp?v=12292339" width="360" height="495" alt=""></a><div><p class="lv"><b>小白</b>43 頁</p><h3>轉帳與下單</h3><p class="one">App 第一次打開，看哪裡</p></div><a class="sw" href="assets/handout/kai-01.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開小白講義：轉帳與下單"><span>打開<br><small>PDF 3.3 MB</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></li>
+<li class="book"><a class="cvr" href="assets/handout/kai-02.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b2.webp?v=12292339" width="360" height="495" alt=""></a><div><p class="lv"><b>初階</b>41 頁</p><h3>一筆交易的成本</h3><p class="one">K 線從第一根開始認</p></div><a class="sw" href="assets/handout/kai-02.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開初階講義：一筆交易的成本"><span>打開<br><small>PDF 0.6 MB</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></li>
+<li class="book"><a class="cvr" href="assets/handout/kai-03.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b3.webp?v=12292339" width="360" height="495" alt=""></a><div><p class="lv"><b>中階</b>46 頁</p><h3>突破與假突破</h3><p class="one">真的突破，還是騙你的</p></div><a class="sw" href="assets/handout/kai-03.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開中階講義：突破與假突破"><span>打開<br><small>PDF 0.7 MB</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></li>
+<li class="book"><a class="cvr" href="assets/handout/kai-04.pdf?openExternalBrowser=1" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="assets/kit/b4.webp?v=12292339" width="360" height="495" alt=""></a><div><p class="lv"><b>高階</b>45 頁</p><h3>策略失靈了嗎？</h3><p class="one">策略失靈，要查哪裡</p></div><a class="sw" href="assets/handout/kai-04.pdf?openExternalBrowser=1" target="_blank" rel="noopener" aria-label="打開高階講義：策略失靈了嗎？"><span>打開<br><small>PDF 0.7 MB</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></li>
+</ol>
+</section>
+<section class="wrap sec" id="watch" aria-labelledby="h-watch"><h2 id="h-watch">看盤工具</h2><p class="d">大盤、K 線、法人</p>
+<ul class="list"><li class="tl"><h3>台股熱圖</h3><p class="one">整個台股，一張圖看完</p><p class="how">一格是一家公司，格子越大，市值越大。裡面寫的是代號和今天漲跌幾趴。</p><p class="nt">它綠色是漲、紅色是跌，跟台灣相反。</p><div class="go"><a class="sw" href="https://tw.tradingview.com/heatmap/stock/#%7B%22dataSource%22%3A%22AllTW%22%2C%22blockColor%22%3A%22change%22%2C%22blockSize%22%3A%22market_cap_basic%22%2C%22grouping%22%3A%22sector%22%7D" target="_blank" rel="noopener" aria-label="打開台股熱圖"><span>打開網站<br><small>TradingView　tw.tradingview.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>TradingView 圖表</h3><p class="one">打代號，K 線就出來</p><p class="how">點左上角那格代號，打 2330，選 TWSE 的就是台積電。旁邊的 D 是日線，點它可以換週線。</p><p class="nt">不登入就能看。看久了會跳註冊框，重新整理就回來。</p><div class="go"><a class="sw" href="https://tw.tradingview.com/chart/" target="_blank" rel="noopener" aria-label="打開TradingView 圖表"><span>打開網站<br><small>TradingView　tw.tradingview.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>三大法人買賣超</h3><p class="one">外資、投信、自營商，買了誰</p><p class="how">選日期和分類，按「查詢」。先看到的是外資，往左滑還有投信和自營商。</p><p class="nt">單位是「股」，1,000 股才是一張。這張表只有上市的。</p><div class="go"><a class="sw" href="https://www.twse.com.tw/zh/trading/foreign/t86.html" target="_blank" rel="noopener" aria-label="打開三大法人買賣超"><span>打開網站<br><small>證交所　twse.com.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li></ul></section>
+<section class="wrap sec" id="pick" aria-labelledby="h-pick"><h2 id="h-pick">選股工具</h2><p class="d">篩條件、查產業、查除息</p>
+<ul class="list"><li class="tl"><h3>Stock Screener</h3><p class="one">收盤後，幫台股打分數</p><p class="how">點上面那排的 Minervini，剩下的就是篩過的。每一檔右上角的數字是分數。</p><p class="nt">篩出來只是符合條件，不是推薦。整頁英文，最上面綠框是資料日期。</p><div class="go"><a class="sw" href="https://xang1234.github.io/stock-screener/#/scan?market=TW" target="_blank" rel="noopener" aria-label="打開Stock Screener"><span>打開網站<br><small>開源專案　xang1234.github.io</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>產業價值鏈資訊平台</h3><p class="one">同一個產業，上下游有誰</p><p class="how">在最上面的框打代號或公司名稱，就查得到它在哪一段。先打開的這頁是半導體。</p><p class="nt">照電腦排的版，手機打橫比較好看。</p><div class="go"><a class="sw" href="https://ic.tpex.org.tw/introduce.php?ic=D000" target="_blank" rel="noopener" aria-label="打開產業價值鏈資訊平台"><span>打開網站<br><small>櫃買中心　ic.tpex.org.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>本益比、殖利率表（上市）</h3><p class="one">每天算好，不用自己按</p><p class="how">「分類」選產業再按「查詢」，跟同一個產業的比才準。</p><p class="nt">上櫃的不在這張，看下一個。</p><div class="go"><a class="sw" href="https://www.twse.com.tw/zh/trading/historical/bwibbu-day.html" target="_blank" rel="noopener" aria-label="打開本益比、殖利率表（上市）"><span>打開網站<br><small>證交所　twse.com.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>本益比、殖利率表（上櫃）</h3><p class="one">上櫃的，看這張</p><p class="how">選日期和產業類別，下面的表就會換。往左滑看殖利率和股價淨值比。</p><p class="nt">日期是民國年，115 年就是 2026 年。</p><div class="go"><a class="sw" href="https://www.tpex.org.tw/zh-tw/mainboard/trading/info/daily-pe.html" target="_blank" rel="noopener" aria-label="打開本益比、殖利率表（上櫃）"><span>打開網站<br><small>櫃買中心　tpex.org.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>除權除息預告表</h3><p class="one">哪天除息，先查好</p><p class="how">「每頁」改成「全部」，再點「除權除息日期」那一欄，就照日期排。</p><p class="nt">除息日當天才買，這次領不到。</p><div class="go"><a class="sw" href="https://www.twse.com.tw/zh/announcement/ex-right/twt48u.html" target="_blank" rel="noopener" aria-label="打開除權除息預告表"><span>打開網站<br><small>證交所　twse.com.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+<li class="tl"><h3>集保戶股權分散表</h3><p class="one">大戶多，還是散戶多</p><p class="how">打證券代號，按「查詢」，就列出每一級持股各有幾個人。</p><p class="nt">一週更新一次，只留最近一年。</p><div class="go"><a class="sw" href="https://www.tdcc.com.tw/portal/zh/smWeb/qryStock" target="_blank" rel="noopener" aria-label="打開集保戶股權分散表"><span>打開網站<br><small>集保結算所　tdcc.com.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li></ul></section>
+</main>
+<footer><div class="wrap">
+<p>12/29 每個網址都打開看過。打不開就長按按鈕，複製網址貼到 Safari 或 Chrome。工具都是別人做的，畫面和數字以對方網站為準。</p>
+<p class="warn">不是投資建議｜過去績效不代表未來成效｜僅供參考｜本作品僅分享工具內容</p>
+<p>© 愷哥</p>
+</div></footer>
+</body>
+</html>

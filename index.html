@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>愷哥 AI工具分享｜每天一個免費工具，幫你下班</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="愷哥 AI工具分享：影片裡的免費工具都在這裡，照片變清楚、手機傳電腦、勞保試算。每個都寫好三步怎麼用。">
+<meta name="theme-color" content="#4A4243">
+<link rel="canonical" href="https://jiankaihuang902-afk.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="愷哥 AI工具分享">
+<meta property="og:title" content="愷哥 AI工具分享｜每天一個免費工具，幫你下班">
+<meta property="og:description" content="好用的東西，沒道理只有我知道。">
+<meta property="og:image" content="https://jiankaihuang902-afk.github.io/assets/og.jpg?v=12292339">
+<meta property="og:url" content="https://jiankaihuang902-afk.github.io/">
+<link rel="icon" href="assets/icon.png?v=12292339">
+<link rel="preload" as="font" type="font/woff" href="assets/head.woff?v=12292339" crossorigin>
+<link rel="preload" as="image" href="assets/kai.webp?v=12292339">
+<style>
+@font-face{font-family:"KAI Head";src:url("assets/head.woff?v=12292339") format("woff");font-weight:900;font-display:swap}
+:root{--mist:#E6DEDD;--studio:#B3AAA9;--deep:#4A4243;--ink:#141213;--cream:#F6E7CF;--on:#FF7A1A;--line:#06C755;--soft:#5A5051;
+--head:"KAI Head","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--body:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;--pad:20px;
+--panel:radial-gradient(120% 95% at 70% 12%,#A89D9C 0,#766B6A 46%,#4A4243 100%)}
+*{box-sizing:border-box}
+html{background:var(--mist);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 17px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,p,ul,ol{margin:0;padding:0;font-weight:inherit;font-size:inherit}
+ul,ol{list-style:none}
+p{text-wrap:pretty}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+i{font-style:normal;display:inline-block}
+.h,h1,h2,h3,b{font-family:var(--head);font-weight:900}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:var(--pad)}
+[id]{scroll-margin-top:20px}
+:focus-visible{outline:4px solid var(--ink);outline-offset:4px;border-radius:6px}
+.dark :focus-visible{outline-color:#fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.lb{font-family:var(--head);font-weight:900;color:var(--on);font-size:20px;line-height:1.2;letter-spacing:.04em}
+.ttl{font-family:var(--head);font-weight:900;color:#fff;line-height:1.14}
+.ttl span{display:block}
+.ttl::after{content:"";display:block;height:.13em;margin-top:.26em;border-radius:1em;background:var(--on)}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:58px;padding:7px 7px 7px 24px;border-radius:99px;background:var(--on);color:var(--ink);font-family:var(--head);font-weight:900;font-size:20px;line-height:1.2;cursor:pointer;border:0;text-align:left;position:relative}
+.sw small{font-size:15px;font-family:var(--body);font-weight:600;overflow-wrap:anywhere}
+.kn{flex:none;position:relative;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(20,18,19,.3)}
+.kn svg{position:absolute;left:52%;top:44%;width:36px;height:45px;overflow:visible;transition:transform .12s}
+.tr{flex:none;display:block;width:78px;height:44px;padding:4px;border-radius:99px;background:var(--on)}
+.tr .kn{display:block;width:36px;height:36px;margin-left:auto}
+.tr .kn svg{width:31px;height:39px}
+.ln{background:var(--line);min-height:68px;padding:8px 12px 8px 24px;font-size:26px}
+.ln .tr{box-shadow:0 0 0 4px var(--ink)}
+.mini{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-family:var(--head);font-weight:900;font-size:17px;line-height:1.3;background:none;border:0;padding:0;color:inherit;cursor:pointer;text-align:left}
+.mini .tr{width:46px;height:26px;padding:3px}
+.mini .kn{width:20px;height:20px}
+.mini .kn svg{width:19px;height:24px}
+.sw:active .kn svg,.mini:active .kn svg{transform:translate(-3px,-3px) scale(.9)}
+@media (hover:hover){.sw:hover .kn svg,.mini:hover .kn svg{transform:translate(-2px,-2px)}}
+
+.warn{font-weight:700;color:var(--ink)}
+footer{padding:34px 0 calc(40px + env(safe-area-inset-bottom,0px));font-size:15px;line-height:1.75;color:var(--soft)}
+footer p+p{margin-top:10px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (min-width:900px){:root{--pad:40px}}
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;max-height:880px;overflow:hidden;container-type:size;color:#fff;background:radial-gradient(130% 62% at 62% 30%,#D3CAC9 0,#A39998 42%,#5E5354 82%,#4A4243 100%)}
+.kai{position:absolute;left:14px;right:14px;width:calc(100% - 28px);top:62px;height:31vh;height:31cqh;overflow:visible;filter:drop-shadow(0 3px 5px rgba(20,18,19,.3))}
+.him{position:absolute;left:62%;top:calc(62px + 5vh);top:calc(62px + 5cqh);height:76vh;height:76cqh;width:auto;max-width:none;transform:translateX(-46%);filter:drop-shadow(-12px 10px 22px rgba(20,18,19,.4))}
+.hero::after{content:"";position:absolute;inset:38% 0 0;background:linear-gradient(180deg,rgba(74,66,67,0) 0,rgba(74,66,67,.82) 46%,#4A4243 78%)}
+.top{position:absolute;z-index:2;inset:0 0 auto;display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 20px;color:var(--ink)}
+.top b{font-size:18px}
+.say{position:absolute;z-index:2;left:20px;right:20px;bottom:22px}
+.say h1{margin-top:6px;font-size:min(10.6vw,46px)}
+.say h1::after{height:6px;margin-top:10px}
+.say .ln{margin-top:18px}
+.say .sub{margin-top:12px;font-size:16px;line-height:1.4}
+@keyframes flip{from{transform:translateX(-34px)}}
+@keyframes warm{from{background-color:#8B807F}}
+@keyframes lit{from{filter:drop-shadow(0 3px 5px rgba(20,18,19,.3)) brightness(.66) saturate(.2)}}
+.say .tr{animation:warm .25s .55s both}
+.say .tr .kn{animation:flip .25s .5s both cubic-bezier(.3,.9,.4,1)}
+.kai{animation:lit .5s .7s both}
+
+.tools{padding:44px 0 10px}
+h2{font-size:min(9.6vw,52px);line-height:1.18}
+.ask{margin-top:18px}
+.ask label{display:block;font-family:var(--head);font-weight:900;font-size:18px}
+.ask input{width:100%;height:60px;margin-top:8px;padding:0 20px;border:3px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);font:600 18px/1 var(--body);-webkit-appearance:none;appearance:none}
+.ask input::placeholder{color:#756A6A;opacity:1}
+.cnt{margin-top:10px;font-size:15px;color:var(--soft)}
+.grid{display:grid;gap:52px;margin-top:26px}
+.tool{display:flex;flex-direction:column}
+.cv{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:18px;min-height:284px;margin-inline:calc(var(--pad)*-1);padding:18px var(--pad) 22px;overflow:hidden;background:var(--panel);container-type:inline-size}
+.big{font-family:var(--head);font-weight:900;color:var(--cream);line-height:1;white-space:nowrap;letter-spacing:-.02em;font-size:var(--b);filter:drop-shadow(0 2px 3px rgba(20,18,19,.28))}
+.cv .ttl{margin-top:5px;font-size:36px;width:fit-content}
+.nm{margin-top:18px;font-family:var(--head);font-weight:900;font-size:23px;line-height:1.3}
+.one{margin-top:4px;font-size:18px;line-height:1.55}
+.st{margin-top:14px;counter-reset:s}
+.st li{position:relative;padding:9px 0 9px 42px;line-height:1.5;counter-increment:s;border-top:2px solid rgba(20,18,19,.14)}
+.st li::before{content:counter(s);position:absolute;left:4px;top:4px;font:900 24px/1.4 var(--head)}
+.nt{margin-top:8px;font-size:15px;line-height:1.65;color:var(--soft)}
+.go{margin-top:auto;padding-top:18px}
+.go .mini{margin-top:10px}
+.next .go{margin-top:0}
+.none{margin-top:26px;padding:26px 0 6px;max-width:560px}
+.none p+p{margin-top:8px}
+.none .ln{margin-top:18px}
+[hidden]{display:none!important}
+
+.add{margin-top:56px;padding:46px 0 50px;color:#fff;background:radial-gradient(90% 80% at 78% 18%,#857A79 0,#5A5051 52%,#4A4243 100%)}
+.add h2{color:#fff}
+.say3{margin-top:24px}
+.say3 li{display:grid;grid-template-columns:156px 1fr;gap:14px;align-items:center;padding:14px 0;border-top:2px solid rgba(255,255,255,.22);line-height:1.45}
+.say3 b{font-size:26px;line-height:1.2;color:var(--cream);white-space:nowrap}
+.add .ln{margin-top:24px}
+.id{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:16px;font-size:16px}
+.id b{font-size:18px}
+
+.me{padding:44px 0 6px}
+.me dl{margin:16px 0 0}
+.me dl div{display:grid;grid-template-columns:4.2rem 1fr;gap:12px;padding:12px 0;border-top:2px solid rgba(20,18,19,.14)}
+.me dt{font-family:var(--head);font-weight:900;font-size:20px;line-height:1.5}
+.me dd{margin:0;overflow-wrap:anywhere}
+.me dd b{font-size:20px}
+.me p{margin-top:12px}
+
+@media (max-width:359px){.say3 li{grid-template-columns:132px 1fr}.say3 b{font-size:22px}}
+@media (min-width:640px){
+.grid{grid-template-columns:repeat(2,1fr);gap:56px 32px}
+.cv{margin-inline:0;padding:20px 24px 24px;min-height:300px}
+.say h1{font-size:min(6.4vw,46px)}.say{max-width:520px}
+}
+@media (min-width:900px){
+.hero{--kw:min(47vw,680px);min-height:620px;max-height:900px;background:radial-gradient(62% 92% at 74% 42%,#D3CAC9 0,#9B9190 46%,#5E5354 86%,#4A4243 100%)}
+.hero::after{display:none}
+.top{height:84px;padding:0 max(40px,calc(50vw - 560px));color:#fff}
+.top b{font-size:21px}.top .mini{color:var(--ink)}
+.kai{left:auto;right:max(40px,calc(50vw - 640px));width:var(--kw);top:13cqh;height:70cqh}
+.him{left:auto;right:max(40px,calc(50vw - 640px));top:19cqh;height:96cqh;transform:translateX(calc(var(--kw)*-.38 + 54%))}
+.say{left:max(40px,calc(50vw - 560px));right:auto;bottom:auto;top:50%;transform:translateY(-46%);width:min(33.5vw,484px);max-width:none}
+.say .lb{font-size:28px}
+.say h1{margin-top:10px;font-size:min(4.1vw,60px)}
+.say h1::after{height:10px;margin-top:18px}
+.say .ln{margin-top:34px;min-height:82px;font-size:min(2.6vw,32px);padding-inline:min(2.4vw,32px) 18px}
+.say .sub{margin-top:18px;font-size:19px}
+.tools{padding-top:72px}
+.lead{display:grid;grid-template-columns:1fr 460px;gap:40px;align-items:end}
+.ask{margin-top:0}
+.grid{grid-template-columns:repeat(3,1fr);gap:64px 36px;margin-top:40px}
+.add{margin-top:84px;padding:78px 0 84px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.say3{margin-top:0}
+.say3 li{grid-template-columns:216px 1fr;gap:20px;padding:22px 0;font-size:19px}
+.say3 b{font-size:36px}
+.me{padding:70px 0 10px}
+.me .in{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.me dl{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<header class="hero dark">
+<svg class="kai" viewBox="0 0 256 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="kg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF0DC"/><stop offset=".5" stop-color="#F6E7CF"/><stop offset="1" stop-color="#D9C5A6"/></linearGradient></defs><path fill="url(#kg)" fill-rule="evenodd" d="M0 0H31V37L57 0H95L61 45L98 100H60L39 66L31 77V100H0ZM139 0H179L216 100H182L176 81H142L136 100H102ZM159 27L168 58H150ZM225 0H256V100H225Z"/></svg>
+<img class="him" src="assets/kai.webp?v=12292339" width="465" height="1056" alt="愷哥本人，黑色短髮、黑色皮衣，側身看著鏡頭" fetchpriority="high">
+<div class="top"><b>愷哥-AI工具分享</b><a class="mini" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener" aria-label="追蹤愷哥的 IG"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>IG</span></a></div>
+<div class="say">
+<p class="lb">免費工具</p>
+<h1 class="ttl"><span>好用的東西，</span><span>沒道理只有我知道</span></h1>
+<a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a>
+<p class="sub">我是愷哥，每天一個，幫你下班。</p>
+</div>
+</header>
+<main>
+<section class="tools" aria-labelledby="t1"><div class="wrap">
+<div class="lead">
+<h2 id="t1">影片裡的工具，<i>自己拿</i></h2>
+<form class="ask" role="search" id="f"><label for="q">打影片裡的關鍵字</label><input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="照片、勞保、傳檔案"></form>
+</div>
+<p class="cnt" id="cnt" role="status">5 個，12/29 都打開看過，免費、不用登入。</p>
+<ul class="grid" id="grid">
+<li class="tool" data-k="模糊照片變清楚 inpaint-web 糊掉的照片放大 4 倍，還能把路人塗掉。 照片放大 模糊 清晰 糊 修圖 高清 去路人 塗掉 inpaint 放大 inpaintweb.lxfater.com"><div class="cv"><p class="big" style="--b:min(53.9cqw,118px)">4 倍</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>模糊照片</span><span>變清楚</span></h3></div></div><p class="nm">Inpaint-web</p><p class="one">糊掉的照片放大 4 倍，還能把路人塗掉。</p><ol class="st"><li>打開網站，選一張照片</li><li>按下面的「4 倍放大」，等它跑完</li><li>按「下載」存起來</li></ol><p class="nt">照片在你自己的電腦裡算，不用上傳。第一次要先下載約 70MB 的模型。多出來的細節是 AI 補的，證件別這樣用。介面是簡體字，右上角可以換英文。</p><div class="go"><a class="sw" href="https://inpaintweb.lxfater.com/" target="_blank" rel="noopener" aria-label="打開 Inpaint-web（inpaintweb.lxfater.com）"><span>打開網站<br><small>inpaintweb.lxfater.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhfc_gupf-O/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/28 那支影片</span></a></div></li>
+<li class="tool" data-k="38 年海上長出工廠 google earth 縮時 打地名，看那塊地從 1984 變到 2022 年。 縮時 地圖 衛星 空拍 以前 老家 工廠 海上 填海 google earth timelapse 變化 earthengine.google.com"><div class="cv"><p class="big" style="--b:min(41.4cqw,118px)">1984</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>38 年海上</span><span>長出工廠</span></h3></div></div><p class="nm">Google Earth 縮時</p><p class="one">打地名，看那塊地從 1984 變到 2022 年。</p><ol class="st"><li>按搜尋框右邊的 X，把數字清掉</li><li>打中文地名，像「淡水區」，點第一個</li><li>下面的年份會自己跑，看它怎麼變</li></ol><p class="nt">手機先按清單旁邊的小箭頭，把清單收起來。看街區很清楚，單棟房子會糊。</p><div class="go"><a class="sw" href="https://earthengine.google.com/timelapse/" target="_blank" rel="noopener" aria-label="打開 Google Earth 縮時（earthengine.google.com）"><span>打開網站<br><small>earthengine.google.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/Dhc4TeABMIY/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/27 那支影片</span></a></div></li>
+<li class="tool" data-k="勞保晚領85 歲追上 勞保局 老年年金試算 晚一年領，每月多 4%，最多多 20%。 勞保 年金 退休 老年 試算 勞退 晚領 幾歲領 勞保局 bli.gov.tw"><div class="cv"><p class="big" style="--b:min(45.3cqw,118px)">+4%</p><div><p class="lb">免費工具</p><h3 class="ttl"><span>勞保晚領</span><span>85 歲追上</span></h3></div></div><p class="nm">勞保局 老年年金試算</p><p class="one">晚一年領，每月多 4%，最多多 20%。</p><ol class="st"><li>填出生年度（民國）和打算幾歲領</li><li>填平均投保薪資，還有年資</li><li>按「試算」，看每個月領多少</li></ol><p class="nt">例如投保 4 萬、年資 30 年：60 歲領每月 14,880，65 歲 18,600，70 歲 22,320。這是勞保年金，跟勞退個人專戶是兩筆錢，實際以勞保局核定為準。</p><div class="go"><a class="sw" href="https://www.bli.gov.tw/0100398.html" target="_blank" rel="noopener" aria-label="打開 勞保局 老年年金試算（bli.gov.tw）"><span>打開網站<br><small>bli.gov.tw</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhaTYRvhGnZ/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/26 那支影片</span></a></div></li>
+<li class="tool" data-k="手機照片傳電腦 pairdrop iphone 傳 windows 也可以，不用裝程式。 傳檔案 傳照片 手機傳電腦 airdrop iphone windows android 檔案 wifi pairdrop pairdrop.net"><div class="cv"><p class="big" style="--b:min(49.0cqw,118px)">原檔</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>手機照片</span><span>傳電腦</span></h3></div></div><p class="nm">PairDrop</p><p class="one">iPhone 傳 Windows 也可以，不用裝程式。</p><ol class="st"><li>手機和電腦都打開這個網站</li><li>在手機上點電腦的圖示，選照片</li><li>電腦按「接受」</li></ol><p class="nt">兩台不在同一個 Wi-Fi，就按配對圖示，輸入六位數代碼。</p><div class="go"><a class="sw" href="https://pairdrop.net/" target="_blank" rel="noopener" aria-label="打開 PairDrop（pairdrop.net）"><span>打開網站<br><small>pairdrop.net</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhXuowOuBSm/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/25 那支影片</span></a></div></li>
+<li class="tool" data-k="台灣到底多大 the true size of 把台灣拖到別的國家上面，直接比。 台灣多大 台灣 地圖 國家 面積 比大小 大小 true size 世界地圖 thetruesize.com"><div class="cv"><p class="big" style="--b:min(24.0cqw,118px)">TAIWAN</p><div><p class="lb">免費網站</p><h3 class="ttl"><span>台灣</span><span>到底多大</span></h3></div></div><p class="nm">The True Size Of</p><p class="one">把台灣拖到別的國家上面，直接比。</p><ol class="st"><li>按右上角的 Search</li><li>打英文國名，像 Taiwan，點第一個</li><li>按住那一塊，拖到別的國家上面</li></ol><p class="nt">手機也能拖。平常的地圖會把靠近南北極的地方畫大，拖一下就看得出來。</p><div class="go"><a class="sw" href="https://thetruesize.com/" target="_blank" rel="noopener" aria-label="打開 The True Size Of（thetruesize.com）"><span>打開網站<br><small>thetruesize.com</small></span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a><a class="mini" href="https://www.instagram.com/aka__0914/reel/DhVJy40tw1D/" target="_blank" rel="noopener"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span>看 12/24 那支影片</span></a></div></li>
+<li class="tool next"><div class="cv"><p class="big" style="--b:min(28cqw,122px)">明天</p><div><p class="lb">每天一個</p><h3 class="ttl"><span>下一個，</span><span>先追蹤才看得到</span></h3></div></div>
+<div class="go"><a class="sw" href="https://www.instagram.com/aka__0914/" target="_blank" rel="noopener"><span>追蹤愷哥 IG</span><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></a></div></li>
+</ul>
+<div class="none" id="none" hidden><p class="h" style="font-size:24px;line-height:1.35">這裡還沒有「<span id="w"></span>」</p><p>加 LINE 跟我說是哪一支影片，我翻給你。</p><a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a></div>
+</div></section>
+
+<section class="add dark" id="line" aria-labelledby="t2"><div class="wrap two">
+<div>
+<h2 id="t2"><i>加 LINE，</i><i>打幾個字就給你</i></h2>
+<a class="sw ln" href="https://line.me/R/ti/p/%40638ynqpl" target="_blank" rel="noopener"><span>加愷哥 LINE</span><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span></a>
+<div class="id"><span>打不開？在 LINE 搜尋 <b>@638ynqpl</b></span><button class="mini" type="button" id="cp"><span class="tr"><span class="kn"><svg viewBox="0 0 80 100" aria-hidden="true"><path d="M6 4V82L26 64L40 95L56 88L42 58L70 57Z" fill="#fff" stroke="#141213" stroke-width="7" stroke-linejoin="round"/></svg></span></span><span id="cpt" aria-live="polite">複製 ID</span></button></div>
+</div>
+<ul class="say3">
+<li><b>打「1」</b><span>影片裡的工具，給你連結</span></li>
+<li><b>打「講義」</b><span>看盤講義四本，從零開始</span></li>
+<li><b>打「工具包」</b><span>看盤、選股的免費工具</span></li>
+</ul>
+</div></section>
+
+<section class="me" aria-labelledby="t3"><div class="wrap in">
+<h2 id="t3">認明這兩個，<i>其他都不是我</i></h2>
+<div>
+<dl><div><dt>IG</dt><dd><b>aka__0914</b></dd></div><div><dt>LINE</dt><dd><b>@638ynqpl</b><br>名字是「愷哥-AI工具分享」</dd></div></dl>
+<p>我不賣課程。看到別的帳號用我的名字，那不是我。</p>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>工具都是別人做的，畫面和數字以對方網站為準。</p>
+<p class="warn">不是投資建議｜過去績效不代表未來成效｜僅供參考｜本作品僅分享工具內容</p>
+<p>© 愷哥</p>
+</div></footer>
+<script>
+(function(){var q=document.getElementById('q'),L=[].slice.call(document.querySelectorAll('#grid .tool[data-k]')),nx=document.querySelector('.next'),c=document.getElementById('cnt'),n=document.getElementById('none'),w=document.getElementById('w'),c0=c.textContent;
+function norm(s){return s.toLowerCase().replace(/[\s,，、。.「」\-_]+/g,' ').trim()}
+function go(){var s=norm(q.value),t=s.split(' ').filter(Boolean),f=s.replace(/ /g,''),hit=[];
+L.forEach(function(e){var k=e.getAttribute('data-k'),j=k.replace(/ /g,''),ok=!f||j.indexOf(f)>-1||t.every(function(x){return j.indexOf(x)>-1});e.hidden=!ok;if(ok)hit.push(e)});
+if(!hit.length&&f.length>1){var g=[];for(var i=0;i<f.length-1;i++)g.push(f.substr(i,2));var best=0,sc=L.map(function(e){var j=e.getAttribute('data-k').replace(/ /g,''),m=g.filter(function(x){return j.indexOf(x)>-1}).length/g.length;best=Math.max(best,m);return m});if(best>=.3)L.forEach(function(e,i){e.hidden=sc[i]<best;if(!e.hidden)hit.push(e)})}
+nx.hidden=!!f;n.hidden=!!hit.length;w.textContent=q.value.trim();c.textContent=f?(hit.length?'找到 '+hit.length+' 個':'沒找到'):c0}
+q.addEventListener('input',go);document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();go();q.blur()});
+var b=document.getElementById('cp'),t=document.getElementById('cpt');b.addEventListener('click',function(){var id='@638ynqpl';function ok(){t.textContent='複製好了';setTimeout(function(){t.textContent='複製 ID'},2500)}
+function old(){var a=document.createElement('textarea');a.value=id;a.style.cssText='position:fixed;opacity:0';document.body.appendChild(a);a.select();var r=document.execCommand('copy');a.remove();r?ok():t.textContent='長按左邊的 ID 複製'}
+navigator.clipboard&&isSecureContext?navigator.clipboard.writeText(id).then(ok,old):old()})})();
+</script>
+</body>
+</html>
